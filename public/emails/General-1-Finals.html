@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=600">
+<title>Finish the semester strong</title>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#2b6b5c}a:hover{color:#14211e}
+.wrap{width:600px;min-height:2550px;box-sizing:border-box;background:#f6f4f0;font-family:Lexend,system-ui,sans-serif;color:#14211e;padding:36px 34px 40px}
+.top{display:flex;justify-content:space-between;align-items:center;font-size:15px;color:#62667a;padding-bottom:22px;border-bottom:1px solid #dedbe6}
+.top b{font-weight:600;font-size:16px;color:#14211e}
+.sec{padding:44px 0;border-bottom:1px solid #dedbe6}
+.lab{display:block;font-size:21px;line-height:1.25;font-weight:700;letter-spacing:-.01em;color:#2b6b5c}
+.lab + h2{margin-top:10px}
+.has-hero .top{margin:-30px -34px 0;padding:22px 34px;background:#2b6b5c;color:#cfe9df;border-bottom:1px solid #3f7d6e}
+.has-hero .top b{color:#fff}
+.sec.hero{margin:0 -34px;padding:32px 34px 40px;background:#2b6b5c;border-bottom:0}
+.hero .lab{color:#9fe0c9}.hero h1,.hero h2{color:#fff}.hero h1 em,.hero h2 em{color:#9fe0c9}
+.hero .lead,.hero p.t{color:#dcefe8}.hero p.t b{color:#fff}.hero .src{color:#a9d3c6}.hero a{color:#9fe0c9}
+.hero .b.r{background:#9fe0c9;color:#14211e}
+.hero .row{border-top-color:#3f7d6e;color:#fff}.hero .row span{color:#dcefe8}
+h1{margin:14px 0 0;font-size:52px;line-height:1.02;font-weight:700;letter-spacing:-.015em}
+h1 em,h2 em{font-style:normal;color:#2b6b5c}
+h2{margin:8px 0 0;font-size:36px;line-height:1.08;font-weight:700;letter-spacing:-.015em}
+.lead{margin:18px 0 0;font-size:18px;line-height:1.55;color:#3d4152}
+p.t{margin:20px 0 0;font-size:17px;line-height:1.55;color:#3d4152}
+p.t b{color:#14211e}
+.src{display:block;margin-top:10px;font-size:12px;color:#8e91a0}
+svg.g{display:block;width:100%;height:auto;margin-top:26px}
+.photo{display:block;width:100%;height:300px;object-fit:cover;border-radius:24px;margin-top:26px}
+.chat{margin-top:26px;display:flex;flex-direction:column;gap:8px}
+.b{max-width:80%;padding:12px 16px;border-radius:20px;font-size:16px;line-height:1.4;opacity:1;animation:in 11s ease-out infinite}
+.b.l{align-self:flex-start;background:#fff;border:1px solid #e3e1ea;border-bottom-left-radius:6px}
+.b.r{align-self:flex-end;background:#2b6b5c;color:#fff;border-bottom-right-radius:6px}
+.steps{margin-top:28px;display:flex;flex-direction:column}
+.st{display:grid;grid-template-columns:56px minmax(0,1fr);gap:12px;padding:16px 0;border-top:1px solid #e3e1ea}
+.st .n{font-size:38px;line-height:1;font-weight:700;color:#2b6b5c}
+.st b,.row b{display:block;font-size:19px;line-height:1.25;font-weight:600}
+.st span,.row span{display:block;margin-top:3px;font-size:15px;line-height:1.5;color:#4a4e60}
+.rows{margin-top:24px}
+.sec:not(.hero) > .rows:last-child,.sec:not(.hero) > .steps:last-child,.sec:not(.hero) > .row:last-child{margin-bottom:-44px}
+.row{display:grid;grid-template-columns:104px minmax(0,1fr);gap:20px;align-items:center;padding:16px 0;border-top:1px solid #e3e1ea;text-decoration:none;color:#14211e}
+.row svg{display:block;width:104px;height:104px}
+.row .go{color:#2b6b5c;font-weight:600}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:26px}
+.cols h3{margin:0;font-size:18px;line-height:1.3;font-weight:700}
+.ln{margin-top:8px}
+.ln div{padding:10px 0;border-top:1px solid #e3e1ea;font-size:15px;line-height:1.4;color:#3d4152}
+.ln div b{color:#14211e;font-weight:600}
+.big{font-size:20px;line-height:1.5;color:#3d4152;margin-top:22px}
+.big b{color:#14211e}
+.help{display:grid;grid-template-columns:190px minmax(0,1fr);gap:22px;align-items:center;margin-top:4px}
+.help img{width:190px;height:220px;object-fit:cover;border-radius:20px;display:block}
+.help h2{font-size:30px}
+.help p{margin:10px 0 16px;font-size:16px;line-height:1.5;color:#3d4152}
+a.cta{display:inline-flex;align-items:center;min-height:50px;padding:0 22px;border-radius:999px;background:#14211e;color:#f6f4f0;font-weight:600;font-size:16px;text-decoration:none}
+a.cta:hover{background:#2b6b5c;color:#fff}
+.help .alt{display:block;margin-top:12px;font-size:14px;font-weight:600}
+.more{margin-top:28px;font-size:15px;line-height:1.7;color:#3d4152}
+.more a{font-weight:600}
+.crisis{margin-top:30px;padding-top:22px;border-top:1px solid #dedbe6;font-size:15px;line-height:1.6;color:#3d4152}
+.crisis b{color:#14211e}
+.foot{margin-top:26px;font-size:12px;line-height:1.6;color:#8e91a0;text-align:center}
+.foot a{color:#8e91a0}
+.fine{margin:10px 0 0;font-size:11px;line-height:1.55;text-align:left}
+@keyframes in{0%{opacity:.3;transform:translateY(8px)}6%{opacity:1;transform:translateY(0)}100%{opacity:1}}
+</style>
+</head>
+<body>
+<div class="wrap has-hero">
+<div style="margin: -36px -34px 30px; padding: 18px 34px 22px; background: #e9e6df; border-bottom: 1px solid #dedbe6">
+<div style="font-size: 11px; font-weight: 600; color: #8e91a0">Inbox options · Westfield picks the sender</div>
+<div style="margin-top: 12px; font-size: 14px; font-weight: 700; color: #2b6b5c">If the Counseling Center sends it</div>
+<div style="display: grid; grid-template-columns: 84px minmax(0, 1fr); gap: 6px 12px; margin-top: 8px; font-size: 14px; line-height: 1.4">
+<span style="color: #8e91a0; font-weight: 600">From</span><span style="color: #3d4152">Westfield State Counseling Center</span>
+<span style="color: #8e91a0; font-weight: 600">Subject 1</span><span style="color: #14211e; font-weight: 700; font-size: 16px">Finish the semester strong, and rested</span>
+<span style="color: #8e91a0; font-weight: 600">Subject 2</span><span style="color: #14211e; font-weight: 700; font-size: 16px">Three habits for finals week</span>
+<span style="color: #8e91a0; font-weight: 600">Preview</span><span style="color: #62667a">Three habits that keep finals from running you down.</span>
+</div>
+<div style="margin-top: 16px; padding-top: 14px; border-top: 1px solid #d6d2c8; font-size: 14px; font-weight: 700; color: #2b6b5c">If Clear30 sends it</div>
+<div style="display: grid; grid-template-columns: 84px minmax(0, 1fr); gap: 6px 12px; margin-top: 8px; font-size: 14px; line-height: 1.4">
+<span style="color: #8e91a0; font-weight: 600">From</span><span style="color: #3d4152">Clear30</span>
+<span style="color: #8e91a0; font-weight: 600">Subject 1</span><span style="color: #14211e; font-weight: 700; font-size: 16px">Skip the all-nighter</span>
+<span style="color: #8e91a0; font-weight: 600">Subject 2</span><span style="color: #14211e; font-weight: 700; font-size: 16px">Study smarter, sleep more</span>
+<span style="color: #8e91a0; font-weight: 600">Preview</span><span style="color: #62667a">Why sleep, food and breaks help you hold on to what you learn.</span>
+</div>
+</div>
+<div class="top"><b>Westfield State Counseling Center</b><span>Finals season</span></div>
+<div class="sec hero">
+<span class="lab">Before exam week</span>
+<h1>Finish the semester <em>strong, and rested.</em></h1>
+<p class="lead">Papers, exams, projects and plans for break, all at once. A few habits now keep the last stretch from running you down.</p>
+<svg class="g" viewBox="0 0 532 290" role="img" aria-label="A study timer ring fills for 25 minutes of focus, then a short 5-minute break, on repeat">
+<circle cx="150" cy="145" r="112" fill="none" stroke="#4f8778" stroke-width="26"></circle>
+<circle cx="150" cy="145" r="112" fill="none" stroke="#9fe0c9" stroke-width="26" stroke-linecap="round" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100" transform="rotate(-90 150 145)"><animate attributeName="stroke-dashoffset" values="100;0;0;100" keyTimes="0;0.6;0.95;1" dur="8s" repeatCount="indefinite"></animate></circle>
+<circle cx="150" cy="145" r="112" fill="none" stroke="#0e7490" stroke-width="26" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.6;0.62;0.95;1" dur="8s" repeatCount="indefinite"></animate></circle>
+<g font-family="Lexend, sans-serif" text-anchor="middle">
+<text x="150" y="146" font-size="40" font-weight="700" fill="#ffffff">25<animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.6;0.62;0.95;1" dur="8s" repeatCount="indefinite"></animate></text>
+<text x="150" y="146" font-size="40" font-weight="700" fill="#a6e3f0" opacity="0">5<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.6;0.62;0.95;1" dur="8s" repeatCount="indefinite"></animate></text>
+<text x="150" y="172" font-size="14" fill="#d4ebe3">minutes</text>
+</g>
+<g font-family="Lexend, sans-serif">
+<text x="310" y="110" font-size="22" font-weight="700" fill="#9fe0c9">25 on</text>
+<text x="310" y="136" font-size="15" fill="#e6f3ee">One task. Phone in your bag.</text>
+<text x="310" y="186" font-size="22" font-weight="700" fill="#a6e3f0">5 off</text>
+<text x="310" y="212" font-size="15" fill="#e6f3ee">Stand up, stretch, refill water.</text>
+</g>
+</svg>
+<p class="t">Short breaks help you stay sharp longer. Sleep, food and breaks aren't extras. They're how your brain holds on to what you learned.</p>
+</div>
+
+<div class="sec">
+<span class="lab">Three ways to stay steady</span>
+<h2>Small habits, <em>big difference.</em></h2>
+<div class="rows">
+<div class="row">
+<svg viewBox="0 0 104 104" aria-hidden="true"><circle cx="52" cy="56" r="38" fill="none" stroke="#e3e1ea" stroke-width="10"></circle><circle cx="52" cy="56" r="38" fill="none" stroke="#2b6b5c" stroke-width="10" stroke-linecap="round" pathLength="100" stroke-dasharray="100" transform="rotate(-90 52 56)"><animate attributeName="stroke-dashoffset" values="100;0;0" keyTimes="0;0.7;1" dur="4s" repeatCount="indefinite"></animate></circle><rect x="44" y="6" width="16" height="10" rx="3" fill="#14211e"></rect></svg>
+<div><b>Study in sprints.</b><span>25 minutes on, 5 off. After four rounds, take a longer break.</span></div>
+</div>
+<div class="row">
+<svg viewBox="0 0 104 104" aria-hidden="true"><path d="M60 22 A32 32 0 1 0 84 66 A26 26 0 0 1 60 22 Z" fill="#14211e"></path><g font-family="Lexend, sans-serif" font-weight="700" fill="#2b6b5c"><text x="68" y="34" font-size="14">z<animate attributeName="opacity" values="0;1;0" dur="3s" repeatCount="indefinite"></animate><animateTransform attributeName="transform" type="translate" values="0 6;8 -6" dur="3s" repeatCount="indefinite"></animateTransform></text><text x="80" y="22" font-size="18">z<animate attributeName="opacity" values="0;1;0" dur="3s" begin="1s" repeatCount="indefinite"></animate><animateTransform attributeName="transform" type="translate" values="0 6;8 -6" dur="3s" begin="1s" repeatCount="indefinite"></animateTransform></text></g></svg>
+<div><b>Skip the all-nighter.</b><span>Sleep is when your brain files away what you studied. Protect it, especially the night before an exam.</span></div>
+</div>
+<div class="row">
+<svg viewBox="0 0 104 104" aria-hidden="true"><ellipse cx="52" cy="70" rx="40" ry="12" fill="#e3e1ea"></ellipse><path d="M16 64 Q52 104 88 64 Z" fill="#2b6b5c"></path><g fill="none" stroke="#8e91a0" stroke-width="3" stroke-linecap="round"><path d="M40 50 q-6 -10 0 -18 q6 -8 0 -18"><animate attributeName="opacity" values="0;1;0" dur="2.4s" repeatCount="indefinite"></animate></path><path d="M56 50 q-6 -10 0 -18 q6 -8 0 -18"><animate attributeName="opacity" values="0;1;0" dur="2.4s" begin="0.8s" repeatCount="indefinite"></animate></path><path d="M72 50 q-6 -10 0 -18 q6 -8 0 -18"><animate attributeName="opacity" values="0;1;0" dur="2.4s" begin="1.6s" repeatCount="indefinite"></animate></path></g></svg>
+<div><b>Eat real meals.</b><span>Snacks and energy drinks run out fast. A real meal keeps you going longer.</span></div>
+</div>
+</div>
+<div class="rows">
+<a class="row" href="https://www.westfield.ma.edu/academics/academic-support/course-achievement">
+<svg viewBox="0 0 104 104" aria-hidden="true"><path d="M52 30 C40 22 22 22 10 26 V84 C22 80 40 80 52 88 Z" fill="#2b6b5c"></path><path d="M52 30 C64 22 82 22 94 26 V84 C82 80 64 80 52 88 Z" fill="#14211e"></path><g transform="translate(52 0)"><g><path d="M0 30 C12 22 30 22 42 26 V84 C30 80 12 80 0 88 Z" fill="#9fe0c9"></path><animateTransform attributeName="transform" type="scale" values="1 1;-1 1;-1 1;1 1" keyTimes="0;0.35;0.85;1" dur="3.2s" repeatCount="indefinite"></animateTransform></g></g></svg>
+<div><b>Stuck on the material?</b><span>The Tutoring Center has free tutoring and success coaching.</span><span class="go">Parenzo 150 · Drop-ins Mon–Fri, 10–3 →</span></div>
+</a>
+</div>
+</div>
+
+<div class="sec" style="border-bottom: 0">
+<div class="help">
+<img src="./assets/cb4b252a5950015e0194b6373ca462a6.jpg" alt="A student talking with a counselor">
+<div>
+<h2>Stress piling up?</h2>
+<p>Reach out to the Counseling Center by phone or email. You don't need to have it figured out first.</p>
+<a class="cta" href="tel:4135725790">Call 413-572-5790</a>
+<a class="alt" href="mailto:counseling@westfield.ma.edu">Or email counseling@westfield.ma.edu →</a>
+</div>
+</div>
+<p class="more">Up late studying? <a href="https://www.talkcampus.com/sign-up">TalkCampus</a> is free, anonymous peer support, 24/7. Need a quick reset? Watch <a href="https://www.instagram.com/reachoutwsu/">@reachoutwsu</a> for therapy dog visits.</p>
+<div class="crisis">Need someone right now? Call or text <b>988</b>, any time. After hours on campus, University Police: <b>413-572-5262</b>.</div>
+</div>
+<div class="foot">Westfield State Counseling Center · Scanlon Hall, 2nd floor · Mon–Fri, 9–5<br>Westfield State University · 577 Western Ave, Westfield, MA 01086<br><a href="https://www.westfield.ma.edu/student-life/counseling-center">Counseling Center</a> · <a href="https://www.instagram.com/reachoutwsu/">@reachoutwsu</a> · <a href="#unsubscribe">Unsubscribe</a>
+<p class="fine">Counseling is free for full-time day students and confidential except in an immediate safety concern. Clicks, self-check scores and reach-out requests are never used for discipline.</p></div>
+</div>
+</body>
+</html>

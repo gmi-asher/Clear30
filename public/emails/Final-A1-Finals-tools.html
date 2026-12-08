@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=600">
+<title>Everything's due at once</title>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#2b6b5c}a:hover{color:#14211e}
+.wrap{width:600px;min-height:5000px;box-sizing:border-box;background:#f6f4f0;font-family:Lexend,system-ui,sans-serif;color:#14211e;padding:36px 34px 40px}
+.top{display:flex;justify-content:space-between;align-items:center;font-size:15px;color:#62667a;padding-bottom:22px;border-bottom:1px solid #dedbe6}
+.top b{font-weight:600;font-size:16px;color:#14211e}
+.sec{padding:44px 0;border-bottom:1px solid #dedbe6}
+.lab{display:block;font-size:21px;line-height:1.25;font-weight:700;letter-spacing:-.01em;color:#2b6b5c}
+.lab + h2{margin-top:10px}
+.has-hero .top{margin:-30px -34px 0;padding:22px 34px;background:#2b6b5c;color:#cfe9df;border-bottom:1px solid #3f7d6e}
+.has-hero .top b{color:#fff}
+.sec.hero{margin:0 -34px;padding:32px 34px 40px;background:#2b6b5c;border-bottom:0}
+.hero .lab{color:#9fe0c9}.hero h1,.hero h2{color:#fff}.hero h1 em,.hero h2 em{color:#9fe0c9}
+.hero .lead,.hero p.t{color:#dcefe8}.hero p.t b{color:#fff}.hero .src{color:#a9d3c6}.hero a{color:#9fe0c9}
+.hero .b.r{background:#9fe0c9;color:#14211e}
+.hero .row{border-top-color:#3f7d6e;color:#fff}.hero .row span{color:#dcefe8}
+h1{margin:14px 0 0;font-size:52px;line-height:1.02;font-weight:700;letter-spacing:-.015em}
+h1 em,h2 em{font-style:normal;color:#2b6b5c}
+h2{margin:8px 0 0;font-size:36px;line-height:1.08;font-weight:700;letter-spacing:-.015em}
+.lead{margin:18px 0 0;font-size:18px;line-height:1.55;color:#3d4152}
+p.t{margin:20px 0 0;font-size:17px;line-height:1.55;color:#3d4152}
+p.t b{color:#14211e}
+.src{display:block;margin-top:10px;font-size:12px;color:#8e91a0}
+svg.g{display:block;width:100%;height:auto;margin-top:26px}
+.photo{display:block;width:100%;height:300px;object-fit:cover;border-radius:24px;margin-top:26px}
+.chat{margin-top:26px;display:flex;flex-direction:column;gap:8px}
+.b{max-width:80%;padding:12px 16px;border-radius:20px;font-size:16px;line-height:1.4;opacity:1;animation:in 11s ease-out infinite}
+.b.l{align-self:flex-start;background:#fff;border:1px solid #e3e1ea;border-bottom-left-radius:6px}
+.b.r{align-self:flex-end;background:#2b6b5c;color:#fff;border-bottom-right-radius:6px}
+.steps{margin-top:28px;display:flex;flex-direction:column}
+.st{display:grid;grid-template-columns:56px minmax(0,1fr);gap:12px;padding:16px 0;border-top:1px solid #e3e1ea}
+.st .n{font-size:38px;line-height:1;font-weight:700;color:#2b6b5c}
+.st b,.row b{display:block;font-size:19px;line-height:1.25;font-weight:600}
+.st span,.row span{display:block;margin-top:3px;font-size:15px;line-height:1.5;color:#4a4e60}
+.rows{margin-top:24px}
+.sec:not(.hero) > .rows:last-child,.sec:not(.hero) > .steps:last-child,.sec:not(.hero) > .row:last-child{margin-bottom:-44px}
+.row{display:grid;grid-template-columns:104px minmax(0,1fr);gap:20px;align-items:center;padding:16px 0;border-top:1px solid #e3e1ea;text-decoration:none;color:#14211e}
+.row svg{display:block;width:104px;height:104px}
+.row .go{color:#2b6b5c;font-weight:600}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:26px}
+.cols h3{margin:0;font-size:18px;line-height:1.3;font-weight:700}
+.ln{margin-top:8px}
+.ln div{padding:10px 0;border-top:1px solid #e3e1ea;font-size:15px;line-height:1.4;color:#3d4152}
+.ln div b{color:#14211e;font-weight:600}
+.big{font-size:20px;line-height:1.5;color:#3d4152;margin-top:22px}
+.big b{color:#14211e}
+.help{display:grid;grid-template-columns:190px minmax(0,1fr);gap:22px;align-items:center;margin-top:4px}
+.help img{width:190px;height:220px;object-fit:cover;border-radius:20px;display:block}
+.help h2{font-size:30px}
+.help p{margin:10px 0 16px;font-size:16px;line-height:1.5;color:#3d4152}
+a.cta{display:inline-flex;align-items:center;min-height:50px;padding:0 22px;border-radius:999px;background:#14211e;color:#f6f4f0;font-weight:600;font-size:16px;text-decoration:none}
+a.cta:hover{background:#2b6b5c;color:#fff}
+.help .alt{display:block;margin-top:12px;font-size:14px;font-weight:600}
+.more{margin-top:28px;font-size:15px;line-height:1.7;color:#3d4152}
+.more a{font-weight:600}
+.crisis{margin-top:30px;padding-top:22px;border-top:1px solid #dedbe6;font-size:15px;line-height:1.6;color:#3d4152}
+.crisis b{color:#14211e}
+.foot{margin-top:26px;font-size:12px;line-height:1.6;color:#8e91a0;text-align:center}
+.foot a{color:#8e91a0}
+.fine{margin:10px 0 0;font-size:11px;line-height:1.55;text-align:left}
+@keyframes in{0%{opacity:.3;transform:translateY(8px)}6%{opacity:1;transform:translateY(0)}100%{opacity:1}}
+
+.top{margin:-30px -34px 0;padding:22px 34px;background:#2b6b5c;color:#cfe9df;border-bottom:1px solid #3f7d6e}.top b{color:#fff}
+.sec{padding:30px 0 34px;border-bottom:0}
+.sec.hero{margin:0 -34px;padding:32px 34px 40px;background:#2b6b5c}
+.hero .lab{color:#9fe0c9}.hero h1{color:#fff}.hero h1 em{color:#9fe0c9}.hero .lead{color:#dcefe8}
+.tn{color:#6a4ff0}.st .n{color:#6a4ff0}
+.sec:not(.hero) > .rows:last-child,.sec:not(.hero) > .steps:last-child,.sec:not(.hero) > .row:last-child{margin-bottom:0}</style>
+</head>
+<body>
+<div class="wrap has-hero">
+<div style="margin: -36px -34px 30px; padding: 18px 34px 22px; background: #e9e6df; border-bottom: 1px solid #dedbe6">
+<div style="font-size: 11px; font-weight: 600; color: #8e91a0">Inbox options · Westfield picks the sender</div>
+<div style="margin-top: 12px; font-size: 14px; font-weight: 700; color: #2b6b5c">If the Counseling Center sends it</div>
+<div style="display: grid; grid-template-columns: 84px minmax(0, 1fr); gap: 6px 12px; margin-top: 8px; font-size: 14px; line-height: 1.4">
+<span style="color: #8e91a0; font-weight: 600">From</span><span style="color: #3d4152">Westfield State Counseling Center</span>
+<span style="color: #8e91a0; font-weight: 600">Subject 1</span><span style="color: #14211e; font-weight: 700; font-size: 16px">Everything due at once? Four quick tools</span>
+<span style="color: #8e91a0; font-weight: 600">Subject 2</span><span style="color: #14211e; font-weight: 700; font-size: 16px">Four ways to get unstuck during finals</span>
+<span style="color: #8e91a0; font-weight: 600">Preview</span><span style="color: #62667a">Four quick tricks to clear your head and actually get started on finals.</span>
+</div>
+<div style="margin-top: 16px; padding-top: 14px; border-top: 1px solid #d6d2c8; font-size: 14px; font-weight: 700; color: #2b6b5c">If Clear30 sends it</div>
+<div style="display: grid; grid-template-columns: 84px minmax(0, 1fr); gap: 6px 12px; margin-top: 8px; font-size: 14px; line-height: 1.4">
+<span style="color: #8e91a0; font-weight: 600">From</span><span style="color: #3d4152">Clear30</span>
+<span style="color: #8e91a0; font-weight: 600">Subject 1</span><span style="color: #14211e; font-weight: 700; font-size: 16px">Brooo we gotta lock in</span>
+<span style="color: #8e91a0; font-weight: 600">Subject 2</span><span style="color: #14211e; font-weight: 700; font-size: 16px">Finals brain? Try these</span>
+<span style="color: #8e91a0; font-weight: 600">Preview</span><span style="color: #62667a">Clear your head and actually get started.</span>
+</div>
+</div>
+<div class="top"><b>Westfield State Counseling Center</b><span>Finals toolkit</span></div>
+<div class="sec hero">
+<span class="lab">Finals season</span>
+<h1>Everything's due <em>at once.</em></h1>
+<p class="lead">Three exams, two papers, and a brain replaying all of it at 1 a.m.? Here are four quick tricks to clear your head and actually get started.</p>
+<svg class="g" viewBox="0 0 532 440" role="img" aria-label="A phone lock screen at 1:07 a.m. as notifications pop up one after another: chem exam Tuesday, lab report due Wednesday, history paper Thursday, group project meeting Thursday night" style="margin-bottom: -40px">
+<defs><linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3b2a96"></stop><stop offset="1" stop-color="#6a4ff0"></stop></linearGradient></defs>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 0;-3 0;3 0;-2 0;0 0;0 0;-3 0;3 0;-2 0;0 0;0 0;-3 0;3 0;-2 0;0 0;0 0;-3 0;3 0;-2 0;0 0;0 0" keyTimes="0.0;0.08;0.09;0.1;0.11;0.12;0.22;0.23;0.24;0.25;0.26;0.36;0.37;0.38;0.39;0.4;0.5;0.51;0.52;0.53;0.54;1.0" dur="7s" repeatCount="indefinite"></animateTransform>
+<rect x="116" y="10" width="300" height="620" rx="50" fill="#14211e"></rect>
+<rect x="126" y="20" width="280" height="600" rx="42" fill="url(#wall)"></rect>
+<rect x="226" y="32" width="80" height="24" rx="12" fill="#000"></rect>
+<g font-family="Lexend, sans-serif" fill="#ffffff" text-anchor="middle">
+<text x="266" y="96" font-size="14" font-weight="500" opacity="0.85">Monday, December 8</text>
+<text x="266" y="160" font-size="64" font-weight="600">1:07</text>
+</g>
+<g font-family="Lexend, sans-serif">
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.08;0.12;0.92;1" dur="7s" repeatCount="indefinite"></animate><animateTransform attributeName="transform" type="translate" values="0 -14;0 -14;0 0;0 0;0 0" keyTimes="0;0.08;0.12;0.92;1" dur="7s" repeatCount="indefinite"></animateTransform><rect x="138" y="196" width="256" height="54" rx="15" fill="#ffffff" fill-opacity="0.93"></rect><rect x="149" y="208" width="30" height="30" rx="8" fill="#6a4ff0"></rect><text x="164" y="228" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">C</text><text x="189" y="220" font-size="13" font-weight="700" fill="#14211e">Chem exam</text><text x="189" y="237" font-size="11" fill="#62667a">Tuesday · 9:00 a.m.</text><text x="384" y="220" text-anchor="end" font-size="10" fill="#8e91a0">now</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.22;0.26;0.92;1" dur="7s" repeatCount="indefinite"></animate><animateTransform attributeName="transform" type="translate" values="0 -14;0 -14;0 0;0 0;0 0" keyTimes="0;0.22;0.26;0.92;1" dur="7s" repeatCount="indefinite"></animateTransform><rect x="138" y="258" width="256" height="54" rx="15" fill="#ffffff" fill-opacity="0.93"></rect><rect x="149" y="270" width="30" height="30" rx="8" fill="#9fe0c9"></rect><text x="164" y="290" text-anchor="middle" font-size="14" font-weight="700" fill="#14211e">L</text><text x="189" y="282" font-size="13" font-weight="700" fill="#14211e">Lab report due</text><text x="189" y="299" font-size="11" fill="#62667a">Wednesday · 11:59 p.m.</text><text x="384" y="282" text-anchor="end" font-size="10" fill="#8e91a0">now</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.36;0.4;0.92;1" dur="7s" repeatCount="indefinite"></animate><animateTransform attributeName="transform" type="translate" values="0 -14;0 -14;0 0;0 0;0 0" keyTimes="0;0.36;0.4;0.92;1" dur="7s" repeatCount="indefinite"></animateTransform><rect x="138" y="320" width="256" height="54" rx="15" fill="#ffffff" fill-opacity="0.93"></rect><rect x="149" y="332" width="30" height="30" rx="8" fill="#14211e"></rect><text x="164" y="352" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">H</text><text x="189" y="344" font-size="13" font-weight="700" fill="#14211e">History paper</text><text x="189" y="361" font-size="11" fill="#62667a">Thursday · 5 pages</text><text x="384" y="344" text-anchor="end" font-size="10" fill="#8e91a0">now</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.5;0.54;0.92;1" dur="7s" repeatCount="indefinite"></animate><animateTransform attributeName="transform" type="translate" values="0 -14;0 -14;0 0;0 0;0 0" keyTimes="0;0.5;0.54;0.92;1" dur="7s" repeatCount="indefinite"></animateTransform><rect x="138" y="382" width="256" height="54" rx="15" fill="#ffffff" fill-opacity="0.93"></rect><rect x="149" y="394" width="30" height="30" rx="8" fill="#b9acfa"></rect><text x="164" y="414" text-anchor="middle" font-size="14" font-weight="700" fill="#14211e">G</text><text x="189" y="406" font-size="13" font-weight="700" fill="#14211e">Group project meeting</text><text x="189" y="423" font-size="11" fill="#62667a">Thursday · 7:00 p.m.</text><text x="384" y="406" text-anchor="end" font-size="10" fill="#8e91a0">now</text></g>
+</g>
+</g>
+</svg>
+</div>
+
+<div class="sec">
+<span class="lab"><span class="tn">Tool 1</span> · For when your to-do list feels endless</span>
+<h2>Dump it. Then <em>sort it.</em></h2>
+<p class="t">Write every single thing on one page, then give each a column. A list on paper is finite. A list in your head feels infinite.</p>
+<svg class="g" viewBox="0 0 532 230" role="img" aria-label="A jumble of tasks sorting themselves into three columns: do next, schedule, let go">
+<g font-family="Lexend, sans-serif" font-size="15" font-weight="700"><text x="20" y="24" fill="#2b6b5c">Do next</text><text x="196" y="24" fill="#6a4ff0">Schedule</text><text x="372" y="24" fill="#8e91a0">Let go</text></g>
+<g font-family="Lexend, sans-serif" font-size="13" font-weight="500">
+<g><animateTransform attributeName="transform" type="translate" values="210 120;210 120;0 0;0 0;210 120" keyTimes="0;0.15;0.4;0.9;1" dur="7s" repeatCount="indefinite"></animateTransform><rect x="20" y="44" width="150" height="40" rx="12" fill="#2b6b5c"></rect><text x="36" y="69" fill="#fff">Chem exam Tue</text></g>
+<g><animateTransform attributeName="transform" type="translate" values="300 30;300 30;0 0;0 0;300 30" keyTimes="0;0.15;0.42;0.9;1" dur="7s" repeatCount="indefinite"></animateTransform><rect x="20" y="94" width="150" height="40" rx="12" fill="#2b6b5c"></rect><text x="36" y="119" fill="#fff">Lab report</text></g>
+<g><animateTransform attributeName="transform" type="translate" values="120 60;120 60;0 0;0 0;120 60" keyTimes="0;0.15;0.44;0.9;1" dur="7s" repeatCount="indefinite"></animateTransform><rect x="20" y="144" width="150" height="40" rx="12" fill="#2b6b5c"></rect><text x="36" y="169" fill="#fff">Email my prof</text></g>
+<g><animateTransform attributeName="transform" type="translate" values="-150 70;-150 70;0 0;0 0;-150 70" keyTimes="0;0.15;0.46;0.9;1" dur="7s" repeatCount="indefinite"></animateTransform><rect x="196" y="44" width="150" height="40" rx="12" fill="#6a4ff0"></rect><text x="212" y="69" fill="#fff">History paper</text></g>
+<g><animateTransform attributeName="transform" type="translate" values="140 -40;140 -40;0 0;0 0;140 -40" keyTimes="0;0.15;0.48;0.9;1" dur="7s" repeatCount="indefinite"></animateTransform><rect x="196" y="94" width="150" height="40" rx="12" fill="#6a4ff0"></rect><text x="212" y="119" fill="#fff">Group project</text></g>
+<g><animateTransform attributeName="transform" type="translate" values="-90 -100;-90 -100;0 0;0 0;-90 -100" keyTimes="0;0.15;0.5;0.9;1" dur="7s" repeatCount="indefinite"></animateTransform><rect x="196" y="144" width="150" height="40" rx="12" fill="#6a4ff0"></rect><text x="212" y="169" fill="#fff">Study guide</text></g>
+<g><animateTransform attributeName="transform" type="translate" values="-300 0;-300 0;0 0;0 0;-300 0" keyTimes="0;0.15;0.52;0.9;1" dur="7s" repeatCount="indefinite"></animateTransform><rect x="372" y="44" width="150" height="40" rx="12" fill="#e3e1ea"></rect><text x="388" y="69" fill="#62667a">Clean my room</text><line x1="384" y1="64" x2="384" y2="64" stroke="#62667a" stroke-width="2"><animate attributeName="x2" values="384;384;500;500;384" keyTimes="0;0.6;0.7;0.9;1" dur="7s" repeatCount="indefinite"></animate></line></g>
+<g><animateTransform attributeName="transform" type="translate" values="-200 -60;-200 -60;0 0;0 0;-200 -60" keyTimes="0;0.15;0.54;0.9;1" dur="7s" repeatCount="indefinite"></animateTransform><rect x="372" y="94" width="150" height="40" rx="12" fill="#e3e1ea"></rect><text x="388" y="119" fill="#62667a">Reply to every text</text><line x1="384" y1="114" x2="384" y2="114" stroke="#62667a" stroke-width="2"><animate attributeName="x2" values="384;384;512;512;384" keyTimes="0;0.62;0.72;0.9;1" dur="7s" repeatCount="indefinite"></animate></line></g>
+<g><animateTransform attributeName="transform" type="translate" values="-330 -90;-330 -90;0 0;0 0;-330 -90" keyTimes="0;0.15;0.56;0.9;1" dur="7s" repeatCount="indefinite"></animateTransform><rect x="372" y="144" width="150" height="40" rx="12" fill="#e3e1ea"></rect><text x="388" y="169" fill="#62667a">Rewrite all notes</text><line x1="384" y1="164" x2="384" y2="164" stroke="#62667a" stroke-width="2"><animate attributeName="x2" values="384;384;500;500;384" keyTimes="0;0.64;0.74;0.9;1" dur="7s" repeatCount="indefinite"></animate></line></g>
+</g>
+<g font-family="Lexend, sans-serif" font-size="12" fill="#62667a"><text x="20" y="210">Due in 72 hours</text><text x="196" y="210">Give it a day + time</text><text x="372" y="210">Not this week</text></g>
+</svg>
+<div class="rows">
+<a class="row" href="https://www.westfield.ma.edu/academics/academic-support/course-achievement">
+<svg viewBox="0 0 104 104" aria-hidden="true"><path d="M52 30 C40 22 22 22 10 26 V84 C22 80 40 80 52 88 Z" fill="#2b6b5c"></path><path d="M52 30 C64 22 82 22 94 26 V84 C82 80 64 80 52 88 Z" fill="#14211e"></path><g transform="translate(52 0)"><g><path d="M0 30 C12 22 30 22 42 26 V84 C30 80 12 80 0 88 Z" fill="#9fe0c9"></path><animateTransform attributeName="transform" type="scale" values="1 1;-1 1;-1 1;1 1" keyTimes="0;0.35;0.85;1" dur="3.2s" repeatCount="indefinite"></animateTransform></g></g></svg>
+<div><b>Tutoring Center</b><span>Success coaches help you sort a long list into a plan. Free tutoring, too.</span><span class="go">Parenzo 150 · Drop-ins Mon–Fri, 10–3 →</span></div>
+</a>
+</div>
+</div>
+
+<div class="sec">
+<span class="lab"><span class="tn">Tool 2</span> · For when one worry won't let go</span>
+<h2>Catch it. Check it. <em>Change it.</em></h2>
+<svg class="g" viewBox="0 0 532 360" role="img" aria-label="A thought, 'If I bomb this exam the whole semester is ruined,' gets crossed out, checked, and rewritten as 'This exam is a quarter of my grade. A bad day would hurt, not ruin me.'">
+<g font-family="Lexend, sans-serif" font-size="13" font-weight="700" fill="#8e91a0"><text x="0" y="20">Catch</text></g>
+<rect x="0" y="32" width="400" height="84" rx="22" fill="#fff" stroke="#dedbe6" stroke-width="2"></rect>
+<g font-family="Lexend, sans-serif" font-size="18" font-weight="600" fill="#14211e"><text x="22" y="66">"If I bomb this exam, the whole</text><text x="22" y="94">semester is ruined."</text></g>
+<g stroke="#6a4ff0" stroke-width="4" stroke-linecap="round">
+<line x1="20" y1="60" x2="20" y2="60"><animate attributeName="x2" values="20;20;378;378;20" keyTimes="0;0.12;0.22;0.95;1" dur="9s" repeatCount="indefinite"></animate></line>
+<line x1="20" y1="88" x2="20" y2="88"><animate attributeName="x2" values="20;20;200;200;20" keyTimes="0;0.2;0.26;0.95;1" dur="9s" repeatCount="indefinite"></animate></line>
+</g>
+<g font-family="Lexend, sans-serif" font-size="13" font-weight="700" fill="#8e91a0"><text x="0" y="152">Check</text></g>
+<g font-family="Lexend, sans-serif" font-size="16" fill="#14211e">
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.28;0.32;0.95;1" dur="9s" repeatCount="indefinite"></animate><circle cx="10" cy="180" r="6" fill="#6a4ff0"></circle><text x="26" y="186">What's the actual evidence?</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.36;0.4;0.95;1" dur="9s" repeatCount="indefinite"></animate><circle cx="10" cy="210" r="6" fill="#6a4ff0"></circle><text x="26" y="216">What would I tell a friend?</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.44;0.48;0.95;1" dur="9s" repeatCount="indefinite"></animate><circle cx="10" cy="240" r="6" fill="#6a4ff0"></circle><text x="26" y="246">What's most likely, not worst?</text></g>
+</g>
+<g font-family="Lexend, sans-serif" font-size="13" font-weight="700" fill="#8e91a0"><text x="532" y="272" text-anchor="end">Change</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.55;0.6;0.95;1" dur="9s" repeatCount="indefinite"></animate>
+<rect x="112" y="282" width="420" height="78" rx="22" fill="#2b6b5c"></rect>
+<g font-family="Lexend, sans-serif" font-size="17" font-weight="600" fill="#fff"><text x="134" y="314">"It's a quarter of my grade. A bad day</text><text x="134" y="340">would hurt, not ruin me. I've studied."</text></g>
+</g>
+</svg>
+<p class="t">This is the core move in cognitive behavioral therapy (CBT), one of the most studied approaches for anxiety.</p>
+</div>
+
+<div class="sec">
+<span class="lab"><span class="tn">Tool 3</span> · For when you can't make yourself start</span>
+<h2>Picture the win. Then <em>plan for the snag.</em></h2>
+<svg class="g" viewBox="0 0 532 120" role="img" aria-label="Four steps lighting up in turn: wish, outcome, obstacle, plan">
+<line x1="66" y1="50" x2="466" y2="50" stroke="#e3e1ea" stroke-width="6"></line>
+<line x1="66" y1="50" x2="66" y2="50" stroke="#2b6b5c" stroke-width="6"><animate attributeName="x2" values="66;466;466;66" keyTimes="0;0.7;0.95;1" dur="6s" repeatCount="indefinite"></animate></line>
+<g font-family="Lexend, sans-serif" font-size="28" font-weight="700" text-anchor="middle">
+<g><circle cx="66" cy="50" r="38" fill="#2b6b5c"></circle><text x="66" y="60" fill="#fff">W</text></g>
+<g><circle cx="199" cy="50" r="38" fill="#e3e1ea"><animate attributeName="fill" values="#e3e1ea;#e3e1ea;#6a4ff0;#6a4ff0;#e3e1ea" keyTimes="0;0.2;0.24;0.95;1" dur="6s" repeatCount="indefinite"></animate></circle><text x="199" y="60" fill="#fff">O</text></g>
+<g><circle cx="332" cy="50" r="38" fill="#e3e1ea"><animate attributeName="fill" values="#e3e1ea;#e3e1ea;#14211e;#14211e;#e3e1ea" keyTimes="0;0.44;0.48;0.95;1" dur="6s" repeatCount="indefinite"></animate></circle><text x="332" y="60" fill="#fff">O</text></g>
+<g><circle cx="466" cy="50" r="38" fill="#e3e1ea"><animate attributeName="fill" values="#e3e1ea;#e3e1ea;#2b6b5c;#2b6b5c;#e3e1ea" keyTimes="0;0.68;0.72;0.95;1" dur="6s" repeatCount="indefinite"></animate></circle><text x="466" y="60" fill="#fff">P</text></g>
+</g>
+<g font-family="Lexend, sans-serif" font-size="14" font-weight="600" fill="#14211e" text-anchor="middle"><text x="66" y="112">Wish</text><text x="199" y="112">Outcome</text><text x="332" y="112">Obstacle</text><text x="466" y="112">Plan</text></g>
+</svg>
+<div class="ln" style="margin-top: 22px">
+<div><b>Wish:</b> "A B or better in chem."</div>
+<div><b>Outcome:</b> picture walking out, done and relieved. Really feel it for a minute.</div>
+<div><b>Obstacle:</b> name an obvious one. "When it gets hard, I open my phone."</div>
+<div><b>Plan:</b> "If I reach for my phone, I'll put it in my bag and do one more problem."</div>
+</div>
+<p class="t">Psychologist Gabriele Oettingen found that pairing a goal with its likely obstacle works better than positive thinking alone.</p>
+<div class="rows">
+<a class="row" href="https://westfield.mywconline.com">
+<svg viewBox="0 0 104 104" aria-hidden="true"><rect x="14" y="12" width="76" height="82" rx="8" fill="#fff" stroke="#e3e1ea" stroke-width="2"></rect><path d="M26 32 H78 M26 48 H70" stroke="#e3e1ea" stroke-width="4" stroke-linecap="round"></path><path d="M26 70 q8 -12 16 0 t16 0 t16 0" fill="none" stroke="#2b6b5c" stroke-width="5" stroke-linecap="round" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100"><animate attributeName="stroke-dashoffset" values="100;0;0" keyTimes="0;0.6;1" dur="3s" repeatCount="indefinite"></animate></path></svg>
+<div><b>Reading and Writing Center</b><span>Stuck on a paper? Book a session and work through it with someone.</span><span class="go">Book a time →</span></div>
+</a>
+</div>
+</div>
+
+<div class="sec">
+<span class="lab"><span class="tn">Tool 4</span> · For nerves right before an exam</span>
+<h2>Call it <em>excitement.</em></h2>
+<p class="t">Nerves and excitement feel almost the same in your body. It might sound corny, but labeling the nerves as excitement can change how you perform.</p>
+<svg class="g" viewBox="0 0 532 300" role="img" aria-label="One racing heart, two labels. Calling it nervous makes it feel like a threat. Calling it excited makes it feel like energy">
+<g transform="translate(266 62)"><path d="M0 34 C -30 12, -40 -4, -36 -18 C -32 -32, -12 -36, 0 -20 C 12 -36, 32 -32, 36 -18 C 40 -4, 30 12, 0 34 Z" fill="#d62828"><animateTransform attributeName="transform" type="scale" values="1;1.14;1;1.1;1" keyTimes="0;0.1;0.2;0.3;1" dur="0.9s" repeatCount="indefinite"></animateTransform></path></g>
+<text x="266" y="128" text-anchor="middle" font-family="Lexend, sans-serif" font-size="14" fill="#62667a">Racing heart · Sweaty hands · Butterflies</text>
+<path d="M240 142 C 190 160, 140 170, 120 196" fill="none" stroke="#c9c6d6" stroke-width="4" stroke-linecap="round"></path>
+<path d="M292 142 C 342 160, 392 170, 412 196" fill="none" stroke="#2b6b5c" stroke-width="4" stroke-linecap="round" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100"><animate attributeName="stroke-dashoffset" values="100;0;0;100" keyTimes="0;0.3;0.9;1" dur="4s" repeatCount="indefinite"></animate></path>
+<rect x="20" y="200" width="200" height="56" rx="28" fill="#e3e1ea"></rect>
+<text x="120" y="235" text-anchor="middle" font-family="Lexend, sans-serif" font-size="18" font-weight="600" fill="#62667a">"I'm so nervous."</text>
+<text x="120" y="284" text-anchor="middle" font-family="Lexend, sans-serif" font-size="14" fill="#8e91a0">Feels like a threat</text>
+<rect x="312" y="200" width="200" height="56" rx="28" fill="#2b6b5c"><animate attributeName="opacity" values="0.75;1;0.75" dur="2s" repeatCount="indefinite"></animate></rect>
+<text x="412" y="235" text-anchor="middle" font-family="Lexend, sans-serif" font-size="18" font-weight="700" fill="#fff">"I'm excited."</text>
+<text x="412" y="284" text-anchor="middle" font-family="Lexend, sans-serif" font-size="14" font-weight="600" fill="#2b6b5c">Feels like energy</text>
+</svg>
+<svg class="g" viewBox="0 0 532 170" role="img" aria-label="In a Harvard study, people told to try to get excited before a math test scored about 8 percent higher than people told to try to remain calm">
+<text x="0" y="18" font-family="Lexend, sans-serif" font-size="15" font-weight="700" fill="#14211e">Math test scores in a Harvard study</text>
+<g font-family="Lexend, sans-serif" font-size="14" fill="#3d4152"><text x="0" y="56">Told to "try to remain calm"</text><text x="0" y="124">Told to "try to get excited"</text></g>
+<rect x="0" y="66" width="400" height="26" rx="13" fill="#c9c6d6"></rect>
+<rect x="0" y="134" width="432" height="26" rx="13" fill="#2b6b5c"></rect>
+<text x="532" y="155" text-anchor="end" font-family="Lexend, sans-serif" font-size="26" font-weight="700" fill="#2b6b5c">+8%</text>
+</svg>
+<div class="steps">
+<div class="st"><span class="n">1</span><div><b>Notice your heart racing.</b><span>Don't fight it. It's your body getting ready.</span></div></div>
+<div class="st"><span class="n">2</span><div><b>Say "I'm excited."</b><span>Unconventional, but it really does help. Out loud or in your head. Not "I'm calm," which your body won't buy.</span></div></div>
+<div class="st"><span class="n">3</span><div><b>Flip the page.</b><span>Let the energy go into the first question.</span></div></div>
+</div>
+</div>
+
+<div class="sec" style="border-bottom: 0">
+<div class="help">
+<img src="./assets/cb4b252a5950015e0194b6373ca462a6.jpg" alt="A student talking with a counselor">
+<div>
+<h2>Want backup for finals?</h2>
+<p>The Counseling Center can walk you through these tools and help with whatever's piling up. Reach out by phone or email.</p>
+<a class="cta" href="tel:4135725790">Call 413-572-5790</a>
+<a class="alt" href="mailto:counseling@westfield.ma.edu">Or email counseling@westfield.ma.edu →</a>
+</div>
+</div>
+<p class="more"><a href="https://www.talkcampus.com/sign-up">TalkCampus</a> has peer support and a clinical helpline, 24/7.</p>
+<div class="crisis">Need someone right now? Call or text <b>988</b>, any time. After hours on campus, University Police: <b>413-572-5262</b>.</div>
+</div>
+<div class="foot">Westfield State Counseling Center · Scanlon Hall, 2nd floor · Mon–Fri, 9–5<br>Westfield State University · 577 Western Ave, Westfield, MA 01086<br><a href="https://www.westfield.ma.edu/student-life/counseling-center/wellness-services">Stress coaching</a> · <a href="https://www.instagram.com/reachoutwsu/">@reachoutwsu</a> · <a href="#unsubscribe">Unsubscribe</a>
+<p class="fine">Sources: Brooks, "Get excited: Reappraising pre-performance anxiety as excitement," Journal of Experimental Psychology: General (2014); Oettingen, research on mental contrasting and WOOP. Counseling is free for full-time day students and confidential except in an immediate safety concern. Clicks, self-check scores and reach-out requests are never used for discipline.</p></div>
+</div>
+</body>
+</html>

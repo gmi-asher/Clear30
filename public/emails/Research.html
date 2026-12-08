@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=600">
+<title>What students are asking</title>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#2b6b5c}a:hover{color:#1d4d42}
+.wrap{width:1240px;min-height:4500px;box-sizing:border-box;padding:56px 56px 64px;background:#e4eef0;font-family:Lexend,system-ui,sans-serif;color:#1c2422;display:flex;flex-direction:column;gap:40px}
+.k{font-size:13px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:#2b6b5c}
+h1{margin:10px 0 0;font-size:64px;line-height:1.02;font-weight:700;letter-spacing:-.02em;color:#141414}
+.sub{margin:16px 0 0;font-size:19px;line-height:1.6;color:#2a3230;max-width:860px}
+.stats{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+.st{background:#fff;border-radius:24px;padding:22px 20px;display:flex;flex-direction:column;gap:8px}
+.st b{font-size:44px;line-height:1;font-weight:700;color:#2b6b5c;letter-spacing:-.02em}
+.st span{font-size:14px;line-height:1.45;color:#2a3230}
+.st small{font-size:11px;line-height:1.4;color:#5f6b69}
+.sh{display:flex;align-items:baseline;justify-content:space-between;gap:20px;border-bottom:2px solid #c7dadd;padding-bottom:12px}
+.sh h2{margin:0;font-size:34px;font-weight:700;color:#141414}
+.sh p{margin:0;font-size:15px;color:#4a5856}
+.qs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.q{background:#fff;border-radius:26px;padding:24px 26px;display:flex;flex-direction:column;gap:12px}
+.qt{display:flex;justify-content:space-between;align-items:flex-start;gap:14px}
+.q h3{margin:0;font-size:23px;line-height:1.3;font-weight:700;color:#141414}
+.bd{flex:none;border-radius:999px;padding:5px 11px;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.built{background:#e4f0e1;color:#245a2e}.new{background:#f8d9c4;color:#7a3a12}
+.src{font-size:13px;color:#5f6b69}
+.row{display:grid;grid-template-columns:110px minmax(0,1fr);gap:10px;font-size:15px;line-height:1.5;color:#2a3230}
+.row b{font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#2b6b5c;padding-top:2px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{background:#e3efee;border-radius:999px;padding:4px 10px;font-size:12px;font-weight:600;color:#1d4d42}
+.bars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.br{background:#14302b;color:#f4f8f6;border-radius:26px;padding:24px 24px;display:flex;flex-direction:column;gap:10px}
+.br .n{font-size:40px;font-weight:700;color:#9fe0c9;line-height:1}
+.br h3{margin:0;font-size:20px;font-weight:700;color:#fff}
+.br p{margin:0;font-size:15px;line-height:1.55;color:#d5e6e0}
+.br p b{color:#fff}
+.ev{background:#fff;border-radius:26px;overflow:hidden}
+.er{display:grid;grid-template-columns:110px minmax(0,1fr) 320px;gap:20px;align-items:center;padding:18px 26px;border-bottom:1px solid #e3ecec}
+.er:last-child{border-bottom:0}
+.lv{justify-self:start;border-radius:999px;padding:5px 12px;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.solid{background:#d6eed9;color:#245a2e}.mixed{background:#fbecc9;color:#6b4a07}.early{background:#e3ecf4;color:#1d4a6e}
+.er p{margin:0;font-size:16px;line-height:1.5;color:#1c2422}
+.er small{font-size:13px;line-height:1.45;color:#5f6b69}
+.take{background:linear-gradient(160deg,#cfeadf,#d7eaf0);border-radius:26px;padding:26px 30px;font-size:18px;line-height:1.6;color:#173c33}
+.take b{color:#0f2f27}
+.next{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.nx{background:#fff;border:2px dashed #9ccfc5;border-radius:24px;padding:22px 20px;display:flex;flex-direction:column;gap:8px}
+.nx .g{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#7a3a12}
+.nx h3{margin:0;font-size:19px;line-height:1.3;font-weight:700;color:#141414}
+.nx p{margin:0;font-size:14px;line-height:1.5;color:#3a4442}
+.srcs{background:#fff;border-radius:24px;padding:24px 28px;columns:2;column-gap:40px;font-size:13px;line-height:1.6;color:#3a4442}
+.srcs p{margin:0 0 8px;break-inside:avoid}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div>
+<span class="k">Research · November 2026</span>
+<h1>What students are actually asking.</h1>
+<p class="sub">Reddit threads, Google search trends and national student surveys, worked backwards into emails that genuinely help and give students an easy way into the Westfield State Counseling Center.</p>
+</div>
+
+<div class="stats">
+<div class="st"><b>37%</b><span>of college students have moderate to severe depression symptoms</span><small>Healthy Minds Study 2024–25, 84,000+ students</small></div>
+<div class="st"><b>32%</b><span>have moderate to severe anxiety symptoms</span><small>Healthy Minds Study 2024–25</small></div>
+<div class="st"><b>52%</b><span>report high levels of loneliness</span><small>Healthy Minds Study 2024–25</small></div>
+<div class="st"><b>27%</b><span>strongly agree they know where to get help in a crisis</span><small>Inside Higher Ed Student Voice survey</small></div>
+<div class="st"><b>~1 in 2</b><span>students with a mental health condition haven't used any services</span><small>Inside Higher Ed Student Voice survey</small></div>
+</div>
+
+<div class="sh"><h2>The questions, in their words</h2><p>Paraphrased from public posts; no usernames.</p></div>
+<div class="qs">
+<div class="q"><div class="qt"><h3>"Is this just normal college stress, or am I being dramatic?"</h3><span class="bd new">New idea</span></div>
+<span class="src">r/Anxiety, plus many "is my problem bad enough for therapy?" threads</span>
+<div class="row"><b>What helps</b><span>A clear line between everyday stress and something more (two weeks or longer, sleep or eating changes, skipping class), plus explicit permission to come in.</span></div>
+<div class="row"><b>Email</b><span>"There's no minimum." A quick "is it more than stress?" checklist.</span></div>
+<div class="chips"><span>Counseling: no goal needed</span><span>Same-day sessions</span></div></div>
+
+<div class="q"><div class="qt"><h3>"I've missed classes and I'm drowning. Is it too late?"</h3><span class="bd new">New idea</span></div>
+<span class="src">r/college, r/ufl. Top replies: email the professor before the deadline, see an advisor fast, ask about withdrawal options.</span>
+<div class="row"><b>What helps</b><span>Acting before deadlines pass, a ready-to-send email to the professor, and knowing the options (extension, incomplete, late withdrawal).</span></div>
+<div class="row"><b>Email</b><span>"Fell behind? The email to send your professor tonight." Template plus options.</span></div>
+<div class="chips"><span>Academic advisor</span><span>Dean of Students</span><span>Counseling</span></div></div>
+
+<div class="q"><div class="qt"><h3>"Does campus counseling actually help? What's it like?"</h3><span class="bd built">Built · Both 3</span></div>
+<span class="src">r/yorku and similar school subs. Replies that persuade are personal: "it helped me, it's free, go in person."</span>
+<div class="row"><b>What helps</b><span>A concrete walkthrough of a first visit, and knowing you can switch counselors.</span></div>
+<div class="chips"><span>First visit</span><span>Switch counselors anytime</span></div></div>
+
+<div class="q"><div class="qt"><h3>"How do I even make the call?"</h3><span class="bd built">Built · Anxiety 3</span></div>
+<span class="src">Phone anxiety is a constant thread in anxiety communities</span>
+<div class="row"><b>What helps</b><span>Scripts and a pre-written email. A vendor survey found only 16% of students would have gone to their counseling center on their own, so the handoff matters more than awareness.</span></div>
+<div class="chips"><span>Call script</span><span>One-tap email</span></div></div>
+
+<div class="q"><div class="qt"><h3>"I've been here three weeks and have no friends."</h3><span class="bd new">New idea</span></div>
+<span class="src">r/yorku first-year post; 52% of students report high loneliness</span>
+<div class="row"><b>What helps</b><span>Normalizing it with the number, and one low-stakes, structured way to meet people this week.</span></div>
+<div class="row"><b>Email</b><span>"Over half of students feel lonely. Here's the easiest place to start."</span></div>
+<div class="chips"><span>Clubs on Presence</span><span>Bandana Project</span><span>TalkCampus</span></div></div>
+
+<div class="q"><div class="qt"><h3>"Is it okay that I might need medication?"</h3><span class="bd new">New idea</span></div>
+<span class="src">r/Anxiety: shame about meds, fear the doctor won't take it seriously. Searches for anxiety medication spiked after 2020.</span>
+<div class="row"><b>What helps</b><span>Plain facts on how it works at Westfield: talk to a counselor first, who can refer you to psychiatric services.</span></div>
+<div class="row"><b>Email</b><span>"Wondering about medication? Here's how it works here."</span></div>
+<div class="chips"><span>Counseling</span><span>Psychiatric referral</span></div></div>
+
+<div class="q"><div class="qt"><h3>"Is weed helping my anxiety, or making it worse?"</h3><span class="bd built">Built · Co-occurring</span></div>
+<span class="src">r/leaves: "it was actually making it worse." Plenty of others say it helps.</span>
+<div class="row"><b>What helps</b><span>Honest, mixed evidence plus a 3-week self-experiment to get their own answer.</span></div>
+<div class="chips"><span>Counseling for both</span><span>Self-check</span></div></div>
+
+<div class="q"><div class="qt"><h3>"How long does withdrawal last? Should I just smoke again?"</h3><span class="bd built">Built · Cannabis 2</span></div>
+<span class="src">r/DecidingToBeBetter. Replies suggest weed may have been masking anxiety and point to a doctor or therapist.</span>
+<div class="row"><b>What helps</b><span>A day-by-day timeline so the hard days are expected, not alarming.</span></div>
+<div class="chips"><span>Substance-use support</span><span>Health Services</span></div></div>
+</div>
+
+<div class="sh"><h2>Why they don't come in, and what every email must do</h2><p>Healthy Minds 2024–25 barriers, plus Student Voice and vendor data</p></div>
+<div class="bars">
+<div class="br"><span class="n">23%</span><h3>"No time"</h3><p>Lead with small, fast options: <b>same-day sessions</b> and <b>30-minute stress coaching</b>.</p></div>
+<div class="br"><span class="n">22%</span><h3>"Can't afford it"</h3><p>Say <b>free</b> early and plainly, in the first screen, not the footer.</p></div>
+<div class="br"><span class="n">18%</span><h3>"I'll handle it myself"</h3><p>Offer self-directed tools first (<b>self-checks, experiments, TalkCampus</b>), then counseling as the next step.</p></div>
+<div class="br"><span class="n">27%</span><h3>Know where to go in a crisis</h3><p>Same <b>crisis block</b>, in the same place, in every email, so it's familiar before it's needed.</p></div>
+<div class="br"><span class="n">16%</span><h3>Would go on their own</h3><p>Awareness isn't enough. Give a <b>handoff</b>: pre-written email, call script, "bring a friend."</p></div>
+<div class="br"><span class="n">0</span><h3>Minimum to qualify</h3><p>Say it outright: <b>no wrong reason</b> to come in, and <b>no goal</b> needed to start.</p></div>
+</div>
+
+<div class="sh"><h2>Weed and mood: what the evidence supports</h2><p>Being honest about uncertainty builds trust with students who use</p></div>
+<div class="ev">
+<div class="er"><span class="lv solid">Solid</span><p>About half of regular users get withdrawal; it peaks around days 2–6 and includes anxiety, irritability and poor sleep.</p><small>Connor et al., Addiction, 2022 (clinical review)</small></div>
+<div class="er"><span class="lv solid">Solid</span><p>Young people using high-potency cannabis were more than twice as likely to report new psychotic experiences.</p><small>Hines et al., Addiction, 2024 (~14,000 participants)</small></div>
+<div class="er"><span class="lv mixed">Mixed</span><p>Teen cannabis use was linked to 37% higher odds of depression in young adulthood, but not to developing anxiety.</p><small>Gobbi et al., JAMA Psychiatry, 2019 (meta-analysis, observational)</small></div>
+<div class="er"><span class="lv early">Early</span><p>College students who use cannabis to cope with stress show a stronger link between stress and depression.</p><small>Glodosky &amp; Cuttler, Addictive Behaviors, 2020 (one-time survey, n=988)</small></div>
+<div class="er"><span class="lv early">Early</span><p>Four weeks of abstinence didn't worsen mood; people who used to cope may improve more (a trend, not a firm finding).</p><small>Cooke et al., Frontiers in Psychiatry, 2021 (randomized, n=179, mean age ~19–20)</small></div>
+</div>
+<div class="take"><b>Takeaway:</b> don't tell students weed causes their anxiety. Tell them what's known, admit what isn't, and give them a way to test it for themselves, with the Counseling Center as backup. That's the version they'll believe.</div>
+
+<div class="sh"><h2>Next to build</h2><p>Four new emails that came out of this research</p></div>
+<div class="next">
+<div class="nx"><span class="g">Anxiety · Depression</span><h3>There's no minimum.</h3><p>A "more than stress?" checklist and permission to come in.</p></div>
+<div class="nx"><span class="g">Both · All students</span><h3>Fell behind? The email to send your professor tonight.</h3><p>Template plus options; confirm Westfield's incomplete and withdrawal rules first.</p></div>
+<div class="nx"><span class="g">All students</span><h3>Over half of students feel lonely.</h3><p>The number, then one easy place to start this week.</p></div>
+<div class="nx"><span class="g">Anxiety · Both</span><h3>Wondering about medication?</h3><p>How it works at Westfield: counselor first, then a psychiatric referral.</p></div>
+</div>
+
+<div class="srcs">
+<p><a href="https://sph.umich.edu/news/2025posts/college-student-mental-health-third-consecutive-year-improvement.html">Healthy Minds Study 2024–25 (University of Michigan)</a></p>
+<p><a href="https://insidehighered.com/node/114601">Inside Higher Ed Student Voice survey</a></p>
+<p><a href="https://www.bettermynd.com/resources/what-595-students-taught-us">BetterMynd 2025–26 student survey (vendor data, 595 students)</a></p>
+<p><a href="https://www.ksat.com/news/local/2026/04/30/feeling-overwhelmed-or-burned-out-youre-not-alone-google-data-shows/">Google Trends: "feel overwhelmed" and "feel stressed" at record highs, March 2026</a></p>
+<p><a href="https://www.semrush.com/news/244604-mental-health-study-social-anxiety-searches-soar-2000-in-the-past-four-years/">Semrush mental health search study, 2023</a></p>
+<p><a href="https://pubmed.ncbi.nlm.nih.gov/34791767/">Connor et al., Clinical management of cannabis withdrawal, 2022</a></p>
+<p><a href="https://bristol.ac.uk/alspac/news/2024/cannabis---psychotic-episodes.html">Hines et al., high-THC cannabis and psychotic experiences, 2024</a></p>
+<p><a href="https://pharmaceutical-journal.com/article/news/cannabis-use-in-adolescence-linked-to-depression-in-young-adulthood">Gobbi et al., JAMA Psychiatry, 2019</a></p>
+<p><a href="https://www.psypost.org/using-cannabis-to-cope-with-stress-might-exacerbate-depression-symptoms/">Glodosky &amp; Cuttler, Addictive Behaviors, 2020</a></p>
+<p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8280499">Cooke et al., Frontiers in Psychiatry, 2021</a></p>
+<p>Reddit threads read via public archives: r/Anxiety, r/college, r/ufl, r/yorku, r/leaves, r/DecidingToBeBetter</p>
+</div>
+</div>
+</body>
+</html>

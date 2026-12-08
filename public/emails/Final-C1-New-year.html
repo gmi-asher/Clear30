@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=600">
+<title>New year: take a break, or quit?</title>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#2b6b5c}a:hover{color:#14211e}
+.wrap{width:600px;min-height:4150px;box-sizing:border-box;background:#f6f4f0;font-family:Lexend,system-ui,sans-serif;color:#14211e;padding:36px 34px 40px}
+.top{display:flex;justify-content:space-between;align-items:center;font-size:15px;color:#62667a;padding-bottom:22px;border-bottom:1px solid #dedbe6}
+.top b{font-weight:600;font-size:16px;color:#14211e}
+.sec{padding:44px 0;border-bottom:1px solid #dedbe6}
+.lab{display:block;font-size:21px;line-height:1.25;font-weight:700;letter-spacing:-.01em;color:#2b6b5c}
+.lab + h2{margin-top:10px}
+.has-hero .top{margin:-30px -34px 0;padding:22px 34px;background:#2b6b5c;color:#cfe9df;border-bottom:1px solid #3f7d6e}
+.has-hero .top b{color:#fff}
+.sec.hero{margin:0 -34px;padding:32px 34px 40px;background:#2b6b5c;border-bottom:0}
+.hero .lab{color:#9fe0c9}.hero h1,.hero h2{color:#fff}.hero h1 em,.hero h2 em{color:#9fe0c9}
+.hero .lead,.hero p.t{color:#dcefe8}.hero p.t b{color:#fff}.hero .src{color:#a9d3c6}.hero a{color:#9fe0c9}
+.hero .b.r{background:#9fe0c9;color:#14211e}
+.hero .row{border-top-color:#3f7d6e;color:#fff}.hero .row span{color:#dcefe8}
+h1{margin:14px 0 0;font-size:52px;line-height:1.02;font-weight:700;letter-spacing:-.015em}
+h1 em,h2 em{font-style:normal;color:#2b6b5c}
+h2{margin:8px 0 0;font-size:36px;line-height:1.08;font-weight:700;letter-spacing:-.015em}
+.lead{margin:18px 0 0;font-size:18px;line-height:1.55;color:#3d4152}
+p.t{margin:20px 0 0;font-size:17px;line-height:1.55;color:#3d4152}
+p.t b{color:#14211e}
+.src{display:block;margin-top:10px;font-size:12px;color:#8e91a0}
+svg.g{display:block;width:100%;height:auto;margin-top:26px}
+.photo{display:block;width:100%;height:300px;object-fit:cover;border-radius:24px;margin-top:26px}
+.chat{margin-top:26px;display:flex;flex-direction:column;gap:8px}
+.b{max-width:80%;padding:12px 16px;border-radius:20px;font-size:16px;line-height:1.4;opacity:1;animation:in 11s ease-out infinite}
+.b.l{align-self:flex-start;background:#fff;border:1px solid #e3e1ea;border-bottom-left-radius:6px}
+.b.r{align-self:flex-end;background:#2b6b5c;color:#fff;border-bottom-right-radius:6px}
+.steps{margin-top:28px;display:flex;flex-direction:column}
+.st{display:grid;grid-template-columns:56px minmax(0,1fr);gap:12px;padding:16px 0;border-top:1px solid #e3e1ea}
+.st .n{font-size:38px;line-height:1;font-weight:700;color:#2b6b5c}
+.st b,.row b{display:block;font-size:19px;line-height:1.25;font-weight:600}
+.st span,.row span{display:block;margin-top:3px;font-size:15px;line-height:1.5;color:#4a4e60}
+.rows{margin-top:24px}
+.sec:not(.hero) > .rows:last-child,.sec:not(.hero) > .steps:last-child,.sec:not(.hero) > .row:last-child{margin-bottom:-44px}
+.row{display:grid;grid-template-columns:104px minmax(0,1fr);gap:20px;align-items:center;padding:16px 0;border-top:1px solid #e3e1ea;text-decoration:none;color:#14211e}
+.row svg{display:block;width:104px;height:104px}
+.row .go{color:#2b6b5c;font-weight:600}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:26px}
+.cols h3{margin:0;font-size:18px;line-height:1.3;font-weight:700}
+.ln{margin-top:8px}
+.ln div{padding:10px 0;border-top:1px solid #e3e1ea;font-size:15px;line-height:1.4;color:#3d4152}
+.ln div b{color:#14211e;font-weight:600}
+.big{font-size:20px;line-height:1.5;color:#3d4152;margin-top:22px}
+.big b{color:#14211e}
+.help{display:grid;grid-template-columns:190px minmax(0,1fr);gap:22px;align-items:center;margin-top:4px}
+.help img{width:190px;height:220px;object-fit:cover;border-radius:20px;display:block}
+.help h2{font-size:30px}
+.help p{margin:10px 0 16px;font-size:16px;line-height:1.5;color:#3d4152}
+a.cta{display:inline-flex;align-items:center;min-height:50px;padding:0 22px;border-radius:999px;background:#14211e;color:#f6f4f0;font-weight:600;font-size:16px;text-decoration:none}
+a.cta:hover{background:#2b6b5c;color:#fff}
+.help .alt{display:block;margin-top:12px;font-size:14px;font-weight:600}
+.more{margin-top:28px;font-size:15px;line-height:1.7;color:#3d4152}
+.more a{font-weight:600}
+.crisis{margin-top:30px;padding-top:22px;border-top:1px solid #dedbe6;font-size:15px;line-height:1.6;color:#3d4152}
+.crisis b{color:#14211e}
+.foot{margin-top:26px;font-size:12px;line-height:1.6;color:#8e91a0;text-align:center}
+.foot a{color:#8e91a0}
+.fine{margin:10px 0 0;font-size:11px;line-height:1.55;text-align:left}
+@keyframes in{0%{opacity:.3;transform:translateY(8px)}6%{opacity:1;transform:translateY(0)}100%{opacity:1}}
+
+.sec > .steps:last-child{margin-bottom:-44px}</style>
+</head>
+<body>
+<div class="wrap has-hero">
+<div style="margin: -36px -34px 30px; padding: 18px 34px 22px; background: #e9e6df; border-bottom: 1px solid #dedbe6">
+<div style="font-size: 11px; font-weight: 600; color: #8e91a0">Inbox options · Westfield picks the sender</div>
+<div style="margin-top: 12px; font-size: 14px; font-weight: 700; color: #2b6b5c">If the Counseling Center sends it</div>
+<div style="display: grid; grid-template-columns: 84px minmax(0, 1fr); gap: 6px 12px; margin-top: 8px; font-size: 14px; line-height: 1.4">
+<span style="color: #8e91a0; font-weight: 600">From</span><span style="color: #3d4152">Westfield State Counseling Center</span>
+<span style="color: #8e91a0; font-weight: 600">Subject 1</span><span style="color: #14211e; font-weight: 700; font-size: 16px">New year: take a break, or quit?</span>
+<span style="color: #8e91a0; font-weight: 600">Subject 2</span><span style="color: #14211e; font-weight: 700; font-size: 16px">Starting the year with a reset?</span>
+<span style="color: #8e91a0; font-weight: 600">Preview</span><span style="color: #62667a">Three ways to reset, how to pick one, and how to make it stick.</span>
+</div>
+<div style="margin-top: 16px; padding-top: 14px; border-top: 1px solid #d6d2c8; font-size: 14px; font-weight: 700; color: #2b6b5c">If Clear30 sends it</div>
+<div style="display: grid; grid-template-columns: 84px minmax(0, 1fr); gap: 6px 12px; margin-top: 8px; font-size: 14px; line-height: 1.4">
+<span style="color: #8e91a0; font-weight: 600">From</span><span style="color: #3d4152">Clear30</span>
+<span style="color: #8e91a0; font-weight: 600">Subject 1</span><span style="color: #14211e; font-weight: 700; font-size: 16px">Tolerance season is here</span>
+<span style="color: #8e91a0; font-weight: 600">Subject 2</span><span style="color: #14211e; font-weight: 700; font-size: 16px">A t-break for your New Year's list?</span>
+<span style="color: #8e91a0; font-weight: 600">Preview</span><span style="color: #62667a">How you can start this new year on the right foot.</span>
+</div>
+</div>
+<div class="top"><b>Westfield State Counseling Center</b><span>New year</span></div>
+<div class="sec hero">
+<span class="lab">Thinking about a reset?</span>
+<h1>New year: take a break, or <em>quit?</em></h1>
+<p class="lead">If a T-break is a resolution, here are a few simple ways to get started, and how to make it stick.</p>
+<svg class="g" viewBox="0 0 532 300" role="img" aria-label="Snow falling on a vape pen left behind in the snow. Footprints walk away from it toward a calendar page that reads January 1, day one">
+<path d="M8 240 Q 10 214 60 212 Q 160 200 266 214 Q 380 226 472 206 Q 524 200 526 232 Q 526 262 266 264 Q 8 266 8 240 Z" fill="#fff" stroke="#4f8778" stroke-width="2"></path>
+<g transform="rotate(-10 100 214)"><rect x="56" y="206" width="84" height="16" rx="8" fill="#14211e"></rect><rect x="136" y="208" width="18" height="12" rx="4" fill="#62667a"></rect><circle cx="70" cy="214" r="3.5" fill="#d62828"><animate attributeName="opacity" values="1;0.2;1;0.2;0;0;1" keyTimes="0;0.1;0.2;0.3;0.4;0.95;1" dur="9s" repeatCount="indefinite"></animate></circle></g>
+<ellipse cx="102" cy="226" rx="0" ry="0" fill="#fff" stroke="#f0eef4" stroke-width="2"><animate attributeName="rx" values="0;0;66;66;0" keyTimes="0;0.15;0.75;0.92;1" dur="9s" repeatCount="indefinite"></animate><animate attributeName="ry" values="0;0;24;24;0" keyTimes="0;0.15;0.75;0.92;1" dur="9s" repeatCount="indefinite"></animate></ellipse>
+<g fill="#4f8778"><ellipse cx="176" cy="238" rx="9" ry="5" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.1;0.13;0.92;1" dur="9s" repeatCount="indefinite"></animate></ellipse><ellipse cx="206" cy="252" rx="9" ry="5" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.17;0.2;0.92;1" dur="9s" repeatCount="indefinite"></animate></ellipse><ellipse cx="236" cy="238" rx="9" ry="5" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.24;0.27;0.92;1" dur="9s" repeatCount="indefinite"></animate></ellipse><ellipse cx="266" cy="252" rx="9" ry="5" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.31;0.34;0.92;1" dur="9s" repeatCount="indefinite"></animate></ellipse><ellipse cx="296" cy="238" rx="9" ry="5" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.38;0.41;0.92;1" dur="9s" repeatCount="indefinite"></animate></ellipse><ellipse cx="326" cy="252" rx="9" ry="5" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.45;0.48;0.92;1" dur="9s" repeatCount="indefinite"></animate></ellipse><ellipse cx="356" cy="238" rx="9" ry="5" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.52;0.55;0.92;1" dur="9s" repeatCount="indefinite"></animate></ellipse><ellipse cx="386" cy="252" rx="9" ry="5" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.59;0.62;0.92;1" dur="9s" repeatCount="indefinite"></animate></ellipse></g>
+<g transform="translate(410 70)">
+<rect x="0" y="0" width="104" height="128" rx="16" fill="#fff" stroke="#14211e" stroke-width="4"></rect>
+<path d="M2 16 Q2 2 16 2 H88 Q102 2 102 16 V36 H2 Z" fill="#14211e"></path>
+<rect x="24" y="-10" width="8" height="22" rx="4" fill="#14211e"></rect><rect x="72" y="-10" width="8" height="22" rx="4" fill="#14211e"></rect>
+<text x="52" y="28" text-anchor="middle" font-family="Lexend, sans-serif" font-size="14" font-weight="600" fill="#fff">January</text>
+<text x="52" y="104" text-anchor="middle" font-family="Lexend, sans-serif" font-size="60" font-weight="700" fill="#14211e">1</text>
+</g>
+<g fill="#b9c6cc"><circle cx="339" cy="-10" r="2.5"><animate attributeName="cy" values="-10;290" dur="8.0s" begin="-0.4s" repeatCount="indefinite"></animate><animate attributeName="cx" values="339;349;339" dur="8.0s" begin="-0.4s" repeatCount="indefinite"></animate></circle><circle cx="104" cy="-10" r="3"><animate attributeName="cy" values="-10;290" dur="8.9s" begin="-8.1s" repeatCount="indefinite"></animate><animate attributeName="cx" values="104;114;104" dur="8.9s" begin="-8.1s" repeatCount="indefinite"></animate></circle><circle cx="227" cy="-10" r="2"><animate attributeName="cy" values="-10;290" dur="6.4s" begin="-2.7s" repeatCount="indefinite"></animate><animate attributeName="cx" values="227;237;227" dur="6.4s" begin="-2.7s" repeatCount="indefinite"></animate></circle><circle cx="254" cy="-10" r="2"><animate attributeName="cy" values="-10;290" dur="8.8s" begin="-0.5s" repeatCount="indefinite"></animate><animate attributeName="cx" values="254;264;254" dur="8.8s" begin="-0.5s" repeatCount="indefinite"></animate></circle><circle cx="134" cy="-10" r="2.5"><animate attributeName="cy" values="-10;290" dur="9.2s" begin="-5.4s" repeatCount="indefinite"></animate><animate attributeName="cx" values="134;144;134" dur="9.2s" begin="-5.4s" repeatCount="indefinite"></animate></circle><circle cx="71" cy="-10" r="4"><animate attributeName="cy" values="-10;290" dur="8.9s" begin="-0.4s" repeatCount="indefinite"></animate><animate attributeName="cx" values="71;81;71" dur="8.9s" begin="-0.4s" repeatCount="indefinite"></animate></circle><circle cx="234" cy="-10" r="2"><animate attributeName="cy" values="-10;290" dur="8.8s" begin="-1.2s" repeatCount="indefinite"></animate><animate attributeName="cx" values="234;244;234" dur="8.8s" begin="-1.2s" repeatCount="indefinite"></animate></circle><circle cx="437" cy="-10" r="2.5"><animate attributeName="cy" values="-10;290" dur="8.7s" begin="-5.0s" repeatCount="indefinite"></animate><animate attributeName="cx" values="437;447;437" dur="8.7s" begin="-5.0s" repeatCount="indefinite"></animate></circle><circle cx="193" cy="-10" r="2"><animate attributeName="cy" values="-10;290" dur="8.9s" begin="-5.7s" repeatCount="indefinite"></animate><animate attributeName="cx" values="193;203;193" dur="8.9s" begin="-5.7s" repeatCount="indefinite"></animate></circle><circle cx="389" cy="-10" r="2"><animate attributeName="cy" values="-10;290" dur="8.7s" begin="-0.5s" repeatCount="indefinite"></animate><animate attributeName="cx" values="389;399;389" dur="8.7s" begin="-0.5s" repeatCount="indefinite"></animate></circle><circle cx="69" cy="-10" r="4"><animate attributeName="cy" values="-10;290" dur="7.0s" begin="-4.8s" repeatCount="indefinite"></animate><animate attributeName="cx" values="69;79;69" dur="7.0s" begin="-4.8s" repeatCount="indefinite"></animate></circle><circle cx="445" cy="-10" r="3"><animate attributeName="cy" values="-10;290" dur="8.3s" begin="-7.7s" repeatCount="indefinite"></animate><animate attributeName="cx" values="445;455;445" dur="8.3s" begin="-7.7s" repeatCount="indefinite"></animate></circle><circle cx="378" cy="-10" r="3"><animate attributeName="cy" values="-10;290" dur="7.2s" begin="-1.3s" repeatCount="indefinite"></animate><animate attributeName="cx" values="378;388;378" dur="7.2s" begin="-1.3s" repeatCount="indefinite"></animate></circle><circle cx="257" cy="-10" r="2"><animate attributeName="cy" values="-10;290" dur="8.9s" begin="-4.7s" repeatCount="indefinite"></animate><animate attributeName="cx" values="257;267;257" dur="8.9s" begin="-4.7s" repeatCount="indefinite"></animate></circle><circle cx="359" cy="-10" r="3.5"><animate attributeName="cy" values="-10;290" dur="7.4s" begin="-7.3s" repeatCount="indefinite"></animate><animate attributeName="cx" values="359;369;359" dur="7.4s" begin="-7.3s" repeatCount="indefinite"></animate></circle><circle cx="128" cy="-10" r="4"><animate attributeName="cy" values="-10;290" dur="8.1s" begin="-6.1s" repeatCount="indefinite"></animate><animate attributeName="cx" values="128;138;128" dur="8.1s" begin="-6.1s" repeatCount="indefinite"></animate></circle><circle cx="163" cy="-10" r="3.5"><animate attributeName="cy" values="-10;290" dur="8.1s" begin="-7.8s" repeatCount="indefinite"></animate><animate attributeName="cx" values="163;173;163" dur="8.1s" begin="-7.8s" repeatCount="indefinite"></animate></circle><circle cx="87" cy="-10" r="4"><animate attributeName="cy" values="-10;290" dur="8.9s" begin="-7.8s" repeatCount="indefinite"></animate><animate attributeName="cx" values="87;97;87" dur="8.9s" begin="-7.8s" repeatCount="indefinite"></animate></circle><circle cx="329" cy="-10" r="3"><animate attributeName="cy" values="-10;290" dur="9.5s" begin="-5.6s" repeatCount="indefinite"></animate><animate attributeName="cx" values="329;339;329" dur="9.5s" begin="-5.6s" repeatCount="indefinite"></animate></circle><circle cx="475" cy="-10" r="2"><animate attributeName="cy" values="-10;290" dur="10.2s" begin="-9.6s" repeatCount="indefinite"></animate><animate attributeName="cx" values="475;485;475" dur="10.2s" begin="-9.6s" repeatCount="indefinite"></animate></circle><circle cx="493" cy="-10" r="2"><animate attributeName="cy" values="-10;290" dur="6.3s" begin="-4.4s" repeatCount="indefinite"></animate><animate attributeName="cx" values="493;503;493" dur="6.3s" begin="-4.4s" repeatCount="indefinite"></animate></circle><circle cx="464" cy="-10" r="3"><animate attributeName="cy" values="-10;290" dur="9.6s" begin="-8.5s" repeatCount="indefinite"></animate><animate attributeName="cx" values="464;474;464" dur="9.6s" begin="-8.5s" repeatCount="indefinite"></animate></circle><circle cx="363" cy="-10" r="2"><animate attributeName="cy" values="-10;290" dur="10.7s" begin="-3.8s" repeatCount="indefinite"></animate><animate attributeName="cx" values="363;373;363" dur="10.7s" begin="-3.8s" repeatCount="indefinite"></animate></circle><circle cx="127" cy="-10" r="3.5"><animate attributeName="cy" values="-10;290" dur="6.3s" begin="-4.8s" repeatCount="indefinite"></animate><animate attributeName="cx" values="127;137;127" dur="6.3s" begin="-4.8s" repeatCount="indefinite"></animate></circle><circle cx="140" cy="-10" r="2.5"><animate attributeName="cy" values="-10;290" dur="8.0s" begin="-7.3s" repeatCount="indefinite"></animate><animate attributeName="cx" values="140;150;140" dur="8.0s" begin="-7.3s" repeatCount="indefinite"></animate></circle><circle cx="516" cy="-10" r="2"><animate attributeName="cy" values="-10;290" dur="6.8s" begin="-2.7s" repeatCount="indefinite"></animate><animate attributeName="cx" values="516;526;516" dur="6.8s" begin="-2.7s" repeatCount="indefinite"></animate></circle></g>
+<g font-family="Lexend, sans-serif" font-size="15" font-weight="600" text-anchor="middle"><text x="102" y="292" fill="#ffb3b3">Last year's habit</text><text x="462" y="292" fill="#9fe0c9">Day one</text></g>
+</svg>
+</div>
+
+<div class="sec">
+<span class="lab">Three ways to reset</span>
+<h2>None is the "right" one.</h2>
+<svg class="g" viewBox="0 0 532 270" role="img" aria-label="One path splitting three ways: a break with an end date, cutting back with your own rules, or quitting with no end date">
+<path id="l1" d="M20 135 C 70 135, 80 50, 140 50 L 330 50" fill="none" stroke="#2b6b5c" stroke-width="8" stroke-linecap="round"></path>
+<path d="M330 50 L 516 50" fill="none" stroke="#2b6b5c" stroke-width="8" stroke-linecap="round" stroke-dasharray="2 16" opacity="0.6"></path>
+<path d="M330 50 V 14 L 356 22 L 330 30" fill="#2b6b5c" stroke="#2b6b5c" stroke-width="3" stroke-linejoin="round"></path>
+<path id="l2" d="M20 135 L 516 135" fill="none" stroke="#14211e" stroke-width="8" stroke-linecap="round" stroke-dasharray="60 18"></path>
+<path id="l3" d="M20 135 C 70 135, 80 220, 140 220 L 506 220" fill="none" stroke="#d62828" stroke-width="8" stroke-linecap="round"></path>
+<path d="M500 206 L 520 220 L 500 234" fill="none" stroke="#d62828" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"></path>
+<circle cx="20" cy="135" r="14" fill="#14211e"></circle>
+<circle r="10" fill="#fff" stroke="#2b6b5c" stroke-width="5"><animateMotion dur="5s" repeatCount="indefinite"><mpath href="#l1"></mpath></animateMotion></circle>
+<circle r="10" fill="#fff" stroke="#14211e" stroke-width="5"><animateMotion dur="5s" begin="0.4s" repeatCount="indefinite"><mpath href="#l2"></mpath></animateMotion></circle>
+<circle r="10" fill="#fff" stroke="#d62828" stroke-width="5"><animateMotion dur="5s" begin="0.8s" repeatCount="indefinite"><mpath href="#l3"></mpath></animateMotion></circle>
+<g font-family="Lexend, sans-serif" font-size="16" font-weight="700">
+<text x="150" y="34" fill="#2b6b5c">Take a break</text>
+<text x="150" y="118" fill="#14211e">Cutting back</text>
+<text x="150" y="204" fill="#a61b1b">Quit</text>
+</g>
+<g font-family="Lexend, sans-serif" font-size="13" fill="#62667a">
+<text x="364" y="30">End date, then decide</text>
+<text x="290" y="118">Your rules, your limits</text>
+<text x="200" y="254">No end date</text>
+</g>
+</svg>
+<div class="ln" style="margin-top: 22px">
+<div><b style="color: #2b6b5c">Break</b> fits if you mostly like how you use, but it's crept up. Two to four weeks off lowers your tolerance. About four weeks gets it close to normal.</div>
+<div><b>Cutting back</b> fits if a couple of habits are starting to cost you. Not before class, weekends only, or flower instead of pens.</div>
+<div><b style="color: #a61b1b">Quit</b> fits if breaks haven't stuck, it's tangled up with your mood, or you just don't want it in your life.</div>
+</div>
+</div>
+
+<div class="sec">
+<span class="lab">Not sure which?</span>
+<h2>Start with three weeks.</h2>
+<svg class="g" viewBox="0 0 532 150" role="img" aria-label="January 1 to 21 filling in day by day. Days 2 to 6 are the hard part. Days 7 to 14 are easing, though mood can lag. On January 21 you decide fresh">
+<defs><clipPath id="fill"><rect x="14" y="40" width="0" height="50"><animate attributeName="width" values="0;504;504;0" keyTimes="0;0.7;0.95;1" dur="7s" repeatCount="indefinite"></animate></rect></clipPath></defs>
+<g fill="#e3e1ea">
+<rect x="14" y="44" width="20" height="40" rx="6"></rect><rect x="38" y="44" width="20" height="40" rx="6"></rect><rect x="62" y="44" width="20" height="40" rx="6"></rect><rect x="86" y="44" width="20" height="40" rx="6"></rect><rect x="110" y="44" width="20" height="40" rx="6"></rect><rect x="134" y="44" width="20" height="40" rx="6"></rect><rect x="158" y="44" width="20" height="40" rx="6"></rect><rect x="182" y="44" width="20" height="40" rx="6"></rect><rect x="206" y="44" width="20" height="40" rx="6"></rect><rect x="230" y="44" width="20" height="40" rx="6"></rect><rect x="254" y="44" width="20" height="40" rx="6"></rect><rect x="278" y="44" width="20" height="40" rx="6"></rect><rect x="302" y="44" width="20" height="40" rx="6"></rect><rect x="326" y="44" width="20" height="40" rx="6"></rect><rect x="350" y="44" width="20" height="40" rx="6"></rect><rect x="374" y="44" width="20" height="40" rx="6"></rect><rect x="398" y="44" width="20" height="40" rx="6"></rect><rect x="422" y="44" width="20" height="40" rx="6"></rect><rect x="446" y="44" width="20" height="40" rx="6"></rect><rect x="470" y="44" width="20" height="40" rx="6"></rect><rect x="494" y="44" width="20" height="40" rx="6"></rect>
+</g>
+<g clip-path="url(#fill)">
+<g fill="#9fe0c9"><rect x="158" y="44" width="20" height="40" rx="6"></rect><rect x="182" y="44" width="20" height="40" rx="6"></rect><rect x="206" y="44" width="20" height="40" rx="6"></rect><rect x="230" y="44" width="20" height="40" rx="6"></rect><rect x="254" y="44" width="20" height="40" rx="6"></rect><rect x="278" y="44" width="20" height="40" rx="6"></rect><rect x="302" y="44" width="20" height="40" rx="6"></rect><rect x="326" y="44" width="20" height="40" rx="6"></rect></g>
+<g fill="#2b6b5c"><rect x="14" y="44" width="20" height="40" rx="6"></rect><rect x="350" y="44" width="20" height="40" rx="6"></rect><rect x="374" y="44" width="20" height="40" rx="6"></rect><rect x="398" y="44" width="20" height="40" rx="6"></rect><rect x="422" y="44" width="20" height="40" rx="6"></rect><rect x="446" y="44" width="20" height="40" rx="6"></rect><rect x="470" y="44" width="20" height="40" rx="6"></rect></g>
+<g fill="#d62828"><rect x="38" y="44" width="20" height="40" rx="6"></rect><rect x="62" y="44" width="20" height="40" rx="6"></rect><rect x="86" y="44" width="20" height="40" rx="6"></rect><rect x="110" y="44" width="20" height="40" rx="6"></rect><rect x="134" y="44" width="20" height="40" rx="6"></rect></g>
+<rect x="494" y="44" width="20" height="40" rx="6" fill="#14211e"></rect>
+</g>
+<path d="M38 100 V 108 H 154 V 100" fill="none" stroke="#d62828" stroke-width="2"></path><path d="M158 100 V 108 H 346 V 100" fill="none" stroke="#4f8778" stroke-width="2"></path>
+<g font-family="Lexend, sans-serif" font-size="14" font-weight="600"><text x="14" y="28" fill="#14211e">Jan 1</text><text x="514" y="28" text-anchor="end" fill="#14211e">Jan 21</text><text x="96" y="130" text-anchor="middle" fill="#a61b1b">Days 2–6</text><text x="252" y="130" text-anchor="middle" fill="#2b6b5c">Days 7–14</text><text x="514" y="114" text-anchor="end" fill="#14211e">Decide fresh</text></g>
+<text x="96" y="146" text-anchor="middle" font-family="Lexend, sans-serif" font-size="12" fill="#62667a">The hard part</text><text x="252" y="146" text-anchor="middle" font-family="Lexend, sans-serif" font-size="12" fill="#62667a">Easing, mood can lag</text>
+</svg>
+<p class="t">Three weeks gets you past the worst of withdrawal, so you see clearly. Sleep can take a bit longer. By the end, many people know if they want to cut back, quit, or go back to how it was.</p>
+</div>
+
+<div class="sec">
+<span class="lab">Make it last past January 15</span>
+<h2>Decide the hard moment <em>now.</em></h2>
+<svg class="g" viewBox="0 0 532 200" role="img" aria-label="A phone note being typed: If it's 10 p.m. and I want to smoke, then I'll shower and put on a show">
+<rect x="66" y="10" width="400" height="180" rx="24" fill="#fff" stroke="#e3e1ea" stroke-width="2"></rect>
+<text x="96" y="46" font-family="Lexend, sans-serif" font-size="13" font-weight="600" fill="#8e91a0">Notes</text>
+<defs><clipPath id="type1"><rect x="96" y="60" width="0" height="40"><animate attributeName="width" values="0;0;360;360;0" keyTimes="0;0.05;0.35;0.95;1" dur="8s" repeatCount="indefinite"></animate></rect></clipPath><clipPath id="type2"><rect x="96" y="104" width="0" height="70"><animate attributeName="width" values="0;0;360;360;0" keyTimes="0;0.4;0.7;0.95;1" dur="8s" repeatCount="indefinite"></animate></rect></clipPath></defs>
+<text x="96" y="88" font-family="Lexend, sans-serif" font-size="20" font-weight="600" fill="#14211e" clip-path="url(#type1)">If it's 10 p.m. and I want to smoke,</text>
+<g clip-path="url(#type2)" font-family="Lexend, sans-serif" font-size="20" font-weight="600" fill="#2b6b5c"><text x="96" y="130">then I'll take a shower and</text><text x="96" y="158">put on a show.</text></g>
+</svg>
+<p class="t">Pre-made decisions beat willpower. Pick your hardest moment and write the if-then. Then:</p>
+<div class="steps">
+<div class="st"><span class="n">1</span><div><b>Add friction.</b><span>Toss the cart, give the pen to a friend, delete the delivery app.</span></div></div>
+<div class="st"><span class="n">2</span><div><b>Tell one person.</b><span>Not for pressure. Just so someone knows why you're cranky on day four.</span></div></div>
+<div class="st"><span class="n">3</span><div><b>Plan for days 2–6.</b><span>Easy meals, a set bedtime, something to do with your hands.</span></div></div>
+<div class="st"><span class="n">4</span><div><b>A slip isn't a reset to zero.</b><span>One night doesn't erase two weeks. Adjust the plan and keep going.</span></div></div>
+</div>
+<div class="rows">
+<a class="row" href="https://www.westfield.ma.edu/student-life/fitness-centers/ely-fitness-center">
+<svg viewBox="0 0 104 104" aria-hidden="true"><line x1="10" y1="96" x2="94" y2="96" stroke="#e3e1ea" stroke-width="3"></line><g><animateTransform attributeName="transform" type="translate" values="0 34;0 0;0 34" dur="2s" repeatCount="indefinite"></animateTransform><rect x="24" y="40" width="56" height="8" rx="4" fill="#14211e"></rect><rect x="14" y="26" width="14" height="36" rx="4" fill="#2b6b5c"></rect><rect x="76" y="26" width="14" height="36" rx="4" fill="#2b6b5c"></rect></g></svg>
+<div><b>New routine for the 10 p.m. slot</b><span>The Ely Fitness Center in the Campus Center has group fitness classes.</span><span class="go">Bring your Westfield ID →</span></div>
+</a>
+<a class="row" href="https://www.westfield.ma.edu/node/2321">
+<svg viewBox="0 0 104 104" aria-hidden="true"><rect x="20" y="14" width="64" height="84" rx="8" fill="#fff" stroke="#14211e" stroke-width="4"></rect><rect x="38" y="7" width="28" height="14" rx="5" fill="#14211e"></rect><g stroke="#e3e1ea" stroke-width="4" stroke-linecap="round"><line x1="52" y1="42" x2="72" y2="42"></line><line x1="52" y1="62" x2="72" y2="62"></line><line x1="52" y1="82" x2="72" y2="82"></line></g><g fill="none" stroke="#2b6b5c" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M29 42 l5 5 l10 -11" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.1;0.15;0.92;1" dur="4s" repeatCount="indefinite"></animate></path><path d="M29 62 l5 5 l10 -11" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.3;0.35;0.92;1" dur="4s" repeatCount="indefinite"></animate></path><path d="M29 82 l5 5 l10 -11" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.5;0.55;0.92;1" dur="4s" repeatCount="indefinite"></animate></path></g></svg>
+<div><b>Substance-use assessment</b><span>A free, confidential talk with a counselor about where you're at. No lecture.</span><span class="go">Counseling Center →</span></div>
+</a>
+</div>
+</div>
+
+<div class="sec" style="border-bottom: 0">
+<div class="help">
+<img src="./assets/cb4b252a5950015e0194b6373ca462a6.jpg" alt="A student talking with a counselor">
+<div>
+<h2>Want a plan, or a check-in?</h2>
+<p>Planning a break, quitting, or just want a second opinion? The Counseling Center can help. Reach out when classes start.</p>
+<a class="cta" href="tel:4135725790">Call 413-572-5790</a>
+<a class="alt" href="mailto:counseling@westfield.ma.edu">Or email counseling@westfield.ma.edu →</a>
+</div>
+</div>
+<p class="more">Still home? <a href="https://www.talkcampus.com/sign-up">TalkCampus</a> works from anywhere, 24/7. MA Substance Use Helpline: <b>800-327-5050</b>. Outside Massachusetts, the SAMHSA National Helpline is <b>800-662-4357</b>, free and 24/7.</p>
+<div class="crisis">Need someone right now? Call or text <b>988</b>, from anywhere in the US. On campus after hours, University Police: <b>413-572-5262</b>.</div>
+</div>
+<div class="foot">Westfield State Counseling Center · Scanlon Hall, 2nd floor · Mon–Fri, 9–5<br>Westfield State University · 577 Western Ave, Westfield, MA 01086<br><a href="https://www.westfield.ma.edu/node/2321">Substance use resources</a> · <a href="https://www.instagram.com/reachoutwsu/">@reachoutwsu</a> · <a href="#unsubscribe">Unsubscribe</a>
+<p class="fine">Withdrawal timing: Budney et al., Journal of Abnormal Psychology (2003) and American Journal of Psychiatry (2004); Connor et al., "Clinical management of cannabis withdrawal," Addiction (2022). Tolerance: D'Souza et al. (2015). If-then plans: Gollwitzer &amp; Sheeran (2006). Counseling is free for full-time day students and confidential except in an immediate safety concern. Clicks, self-check scores and reach-out requests are never used for discipline.</p></div>
+</div>
+</body>
+</html>

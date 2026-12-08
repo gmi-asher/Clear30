@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=600">
+<title>Why 4:30 p.m. feels like midnight</title>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#2b6b5c}a:hover{color:#14211e}
+.wrap{width:600px;min-height:2900px;box-sizing:border-box;background:#f6f4f0;font-family:Lexend,system-ui,sans-serif;color:#14211e;padding:36px 34px 40px}
+.top{display:flex;justify-content:space-between;align-items:center;font-size:15px;color:#62667a;padding-bottom:22px;border-bottom:1px solid #dedbe6}
+.top b{font-weight:600;font-size:16px;color:#14211e}
+.sec{padding:44px 0;border-bottom:1px solid #dedbe6}
+.lab{display:block;font-size:21px;line-height:1.25;font-weight:700;letter-spacing:-.01em;color:#2b6b5c}
+.lab + h2{margin-top:10px}
+.has-hero .top{margin:-30px -34px 0;padding:22px 34px;background:#2b6b5c;color:#cfe9df;border-bottom:1px solid #3f7d6e}
+.has-hero .top b{color:#fff}
+.sec.hero{margin:0 -34px;padding:32px 34px 40px;background:#2b6b5c;border-bottom:0}
+.hero .lab{color:#9fe0c9}.hero h1,.hero h2{color:#fff}.hero h1 em,.hero h2 em{color:#9fe0c9}
+.hero .lead,.hero p.t{color:#dcefe8}.hero p.t b{color:#fff}.hero .src{color:#a9d3c6}.hero a{color:#9fe0c9}
+.hero .b.r{background:#9fe0c9;color:#14211e}
+.hero .row{border-top-color:#3f7d6e;color:#fff}.hero .row span{color:#dcefe8}
+h1{margin:14px 0 0;font-size:52px;line-height:1.02;font-weight:700;letter-spacing:-.015em}
+h1 em,h2 em{font-style:normal;color:#2b6b5c}
+h2{margin:8px 0 0;font-size:36px;line-height:1.08;font-weight:700;letter-spacing:-.015em}
+.lead{margin:18px 0 0;font-size:18px;line-height:1.55;color:#3d4152}
+p.t{margin:20px 0 0;font-size:17px;line-height:1.55;color:#3d4152}
+p.t b{color:#14211e}
+.src{display:block;margin-top:10px;font-size:12px;color:#8e91a0}
+svg.g{display:block;width:100%;height:auto;margin-top:26px}
+.photo{display:block;width:100%;height:300px;object-fit:cover;border-radius:24px;margin-top:26px}
+.chat{margin-top:26px;display:flex;flex-direction:column;gap:8px}
+.b{max-width:80%;padding:12px 16px;border-radius:20px;font-size:16px;line-height:1.4;opacity:1;animation:in 11s ease-out infinite}
+.b.l{align-self:flex-start;background:#fff;border:1px solid #e3e1ea;border-bottom-left-radius:6px}
+.b.r{align-self:flex-end;background:#2b6b5c;color:#fff;border-bottom-right-radius:6px}
+.steps{margin-top:28px;display:flex;flex-direction:column}
+.st{display:grid;grid-template-columns:56px minmax(0,1fr);gap:12px;padding:16px 0;border-top:1px solid #e3e1ea}
+.st .n{font-size:38px;line-height:1;font-weight:700;color:#2b6b5c}
+.st b,.row b{display:block;font-size:19px;line-height:1.25;font-weight:600}
+.st span,.row span{display:block;margin-top:3px;font-size:15px;line-height:1.5;color:#4a4e60}
+.rows{margin-top:24px}
+.sec:not(.hero) > .rows:last-child,.sec:not(.hero) > .steps:last-child,.sec:not(.hero) > .row:last-child{margin-bottom:-44px}
+.row{display:grid;grid-template-columns:104px minmax(0,1fr);gap:20px;align-items:center;padding:16px 0;border-top:1px solid #e3e1ea;text-decoration:none;color:#14211e}
+.row svg{display:block;width:104px;height:104px}
+.row .go{color:#2b6b5c;font-weight:600}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:26px}
+.cols h3{margin:0;font-size:18px;line-height:1.3;font-weight:700}
+.ln{margin-top:8px}
+.ln div{padding:10px 0;border-top:1px solid #e3e1ea;font-size:15px;line-height:1.4;color:#3d4152}
+.ln div b{color:#14211e;font-weight:600}
+.big{font-size:20px;line-height:1.5;color:#3d4152;margin-top:22px}
+.big b{color:#14211e}
+.help{display:grid;grid-template-columns:190px minmax(0,1fr);gap:22px;align-items:center;margin-top:4px}
+.help img{width:190px;height:220px;object-fit:cover;border-radius:20px;display:block}
+.help h2{font-size:30px}
+.help p{margin:10px 0 16px;font-size:16px;line-height:1.5;color:#3d4152}
+a.cta{display:inline-flex;align-items:center;min-height:50px;padding:0 22px;border-radius:999px;background:#14211e;color:#f6f4f0;font-weight:600;font-size:16px;text-decoration:none}
+a.cta:hover{background:#2b6b5c;color:#fff}
+.help .alt{display:block;margin-top:12px;font-size:14px;font-weight:600}
+.more{margin-top:28px;font-size:15px;line-height:1.7;color:#3d4152}
+.more a{font-weight:600}
+.crisis{margin-top:30px;padding-top:22px;border-top:1px solid #dedbe6;font-size:15px;line-height:1.6;color:#3d4152}
+.crisis b{color:#14211e}
+.foot{margin-top:26px;font-size:12px;line-height:1.6;color:#8e91a0;text-align:center}
+.foot a{color:#8e91a0}
+.fine{margin:10px 0 0;font-size:11px;line-height:1.55;text-align:left}
+@keyframes in{0%{opacity:.3;transform:translateY(8px)}6%{opacity:1;transform:translateY(0)}100%{opacity:1}}
+</style>
+</head>
+<body>
+<div class="wrap has-hero">
+<div style="margin: -36px -34px 30px; padding: 18px 34px 22px; background: #e9e6df; border-bottom: 1px solid #dedbe6">
+<div style="font-size: 11px; font-weight: 600; color: #8e91a0">Inbox options · Westfield picks the sender</div>
+<div style="margin-top: 12px; font-size: 14px; font-weight: 700; color: #2b6b5c">If the Counseling Center sends it</div>
+<div style="display: grid; grid-template-columns: 84px minmax(0, 1fr); gap: 6px 12px; margin-top: 8px; font-size: 14px; line-height: 1.4">
+<span style="color: #8e91a0; font-weight: 600">From</span><span style="color: #3d4152">Westfield State Counseling Center</span>
+<span style="color: #8e91a0; font-weight: 600">Subject 1</span><span style="color: #14211e; font-weight: 700; font-size: 16px">Why 4:30 p.m. feels like midnight</span>
+<span style="color: #8e91a0; font-weight: 600">Subject 2</span><span style="color: #14211e; font-weight: 700; font-size: 16px">Shorter days, heavier mood?</span>
+<span style="color: #8e91a0; font-weight: 600">Preview</span><span style="color: #62667a">Less daylight really does change mood, sleep and energy. Three things that can help, starting tomorrow.</span>
+</div>
+<div style="margin-top: 16px; padding-top: 14px; border-top: 1px solid #d6d2c8; font-size: 14px; font-weight: 700; color: #2b6b5c">If Clear30 sends it</div>
+<div style="display: grid; grid-template-columns: 84px minmax(0, 1fr); gap: 6px 12px; margin-top: 8px; font-size: 14px; line-height: 1.4">
+<span style="color: #8e91a0; font-weight: 600">From</span><span style="color: #3d4152">Clear30</span>
+<span style="color: #8e91a0; font-weight: 600">Subject 1</span><span style="color: #14211e; font-weight: 700; font-size: 16px">Dark by dinnertime again</span>
+<span style="color: #8e91a0; font-weight: 600">Subject 2</span><span style="color: #14211e; font-weight: 700; font-size: 16px">Beat the winter slump</span>
+<span style="color: #8e91a0; font-weight: 600">Preview</span><span style="color: #62667a">Why less daylight hits mood and sleep, and three things that help.</span>
+</div>
+</div>
+<div class="top"><b>Westfield State Counseling Center</b><span>Winter wellness</span></div>
+<div class="sec hero">
+<span class="lab">Winter at Westfield</span>
+<h1>Why 4:30 p.m. feels like <em>midnight.</em></h1>
+<p class="lead">By December, the sun is down before most afternoon classes let out. If you've been dragging, it isn't just you, and it isn't a willpower problem.</p>
+<svg class="g" viewBox="0 0 532 344" role="img" aria-label="Two skies side by side with clocks below. The December sun sets around 4:20 p.m. while the June sun stays up until about 8:30 p.m."><defs><clipPath id="csunJ"><rect x="10" y="0" width="246" height="160" rx="18"></rect></clipPath><clipPath id="csunD"><rect x="276" y="0" width="246" height="160" rx="18"></rect></clipPath></defs><path id="sunJ" d="M60 38 Q 170 20 214 168" fill="none"></path><rect x="10" y="0" width="246" height="160" rx="18" fill="#c8f0e3"><animate attributeName="fill" values="#c8f0e3;#c8f0e3;#9fd8cf;#16263d;#16263d;#c8f0e3" keyTimes="0;0.05;0.660;0.730;0.95;1" dur="8s" repeatCount="indefinite"></animate></rect><g opacity="0"><animate attributeName="opacity" values="0;0;0;1;1;0" keyTimes="0;0.05;0.660;0.730;0.95;1" dur="8s" repeatCount="indefinite"></animate><circle cx="50" cy="30" r="2" fill="#ffffff"></circle><circle cx="102" cy="52" r="1.6" fill="#ffffff"></circle><circle cx="160" cy="24" r="2.2" fill="#ffffff"></circle><circle cx="216" cy="46" r="1.6" fill="#ffffff"></circle><circle cx="130" cy="80" r="1.4" fill="#ffffff"></circle><circle cx="40" cy="90" r="1.4" fill="#ffffff"></circle></g><g clip-path="url(#csunJ)"><g><animateMotion dur="8s" keyPoints="0;0;1;1;0" keyTimes="0;0.05;0.700;0.95;1" calcMode="linear" repeatCount="indefinite"><mpath href="#sunJ"></mpath></animateMotion><circle r="30" fill="#fff6c9" opacity="0.35"></circle><circle r="19" fill="#fff1a8"></circle></g></g><path d="M10 128 C 60 112, 100 120, 140 126 C 180 132, 220 116, 256 124 L 256 142 Q 256 160 238 160 L 28 160 Q 10 160 10 142 Z" fill="#1d4d42"></path><path id="sunD" d="M326 72 Q 400 56 436 168" fill="none"></path><rect x="276" y="0" width="246" height="160" rx="18" fill="#c8f0e3"><animate attributeName="fill" values="#c8f0e3;#c8f0e3;#9fd8cf;#16263d;#16263d;#c8f0e3" keyTimes="0;0.05;0.341;0.411;0.95;1" dur="8s" repeatCount="indefinite"></animate></rect><g opacity="0"><animate attributeName="opacity" values="0;0;0;1;1;0" keyTimes="0;0.05;0.341;0.411;0.95;1" dur="8s" repeatCount="indefinite"></animate><circle cx="316" cy="30" r="2" fill="#ffffff"></circle><circle cx="368" cy="52" r="1.6" fill="#ffffff"></circle><circle cx="426" cy="24" r="2.2" fill="#ffffff"></circle><circle cx="482" cy="46" r="1.6" fill="#ffffff"></circle><circle cx="396" cy="80" r="1.4" fill="#ffffff"></circle><circle cx="306" cy="90" r="1.4" fill="#ffffff"></circle></g><g clip-path="url(#csunD)"><g><animateMotion dur="8s" keyPoints="0;0;1;1;0" keyTimes="0;0.05;0.381;0.95;1" calcMode="linear" repeatCount="indefinite"><mpath href="#sunD"></mpath></animateMotion><circle r="30" fill="#fff6c9" opacity="0.35"></circle><circle r="19" fill="#fff1a8"></circle></g></g><path d="M276 128 C 326 112, 366 120, 406 126 C 446 132, 486 116, 522 124 L 522 142 Q 522 160 504 160 L 294 160 Q 276 160 276 142 Z" fill="#1d4d42"></path><g transform="translate(133 232)"><circle r="50" fill="#ffffff" fill-opacity="0.1" stroke="#ffffff" stroke-width="3"></circle><line x1="0" y1="-40" x2="0" y2="-31" stroke="#9fe0c9" stroke-width="3" stroke-linecap="round" transform="rotate(0)"></line><line x1="0" y1="-40" x2="0" y2="-34" stroke="#9fe0c9" stroke-width="2" stroke-linecap="round" transform="rotate(30)"></line><line x1="0" y1="-40" x2="0" y2="-34" stroke="#9fe0c9" stroke-width="2" stroke-linecap="round" transform="rotate(60)"></line><line x1="0" y1="-40" x2="0" y2="-31" stroke="#9fe0c9" stroke-width="3" stroke-linecap="round" transform="rotate(90)"></line><line x1="0" y1="-40" x2="0" y2="-34" stroke="#9fe0c9" stroke-width="2" stroke-linecap="round" transform="rotate(120)"></line><line x1="0" y1="-40" x2="0" y2="-34" stroke="#9fe0c9" stroke-width="2" stroke-linecap="round" transform="rotate(150)"></line><line x1="0" y1="-40" x2="0" y2="-31" stroke="#9fe0c9" stroke-width="3" stroke-linecap="round" transform="rotate(180)"></line><line x1="0" y1="-40" x2="0" y2="-34" stroke="#9fe0c9" stroke-width="2" stroke-linecap="round" transform="rotate(210)"></line><line x1="0" y1="-40" x2="0" y2="-34" stroke="#9fe0c9" stroke-width="2" stroke-linecap="round" transform="rotate(240)"></line><line x1="0" y1="-40" x2="0" y2="-31" stroke="#9fe0c9" stroke-width="3" stroke-linecap="round" transform="rotate(270)"></line><line x1="0" y1="-40" x2="0" y2="-34" stroke="#9fe0c9" stroke-width="2" stroke-linecap="round" transform="rotate(300)"></line><line x1="0" y1="-40" x2="0" y2="-34" stroke="#9fe0c9" stroke-width="2" stroke-linecap="round" transform="rotate(330)"></line><line y2="-24" stroke="#ffffff" stroke-width="6" stroke-linecap="round"><animateTransform attributeName="transform" type="rotate" values="0;0;255;255;360" keyTimes="0;0.05;0.700;0.95;1" dur="8s" repeatCount="indefinite"></animateTransform></line><line y2="-36" stroke="#9fe0c9" stroke-width="4" stroke-linecap="round"><animateTransform attributeName="transform" type="rotate" values="0;0;3060;3060;3240" keyTimes="0;0.05;0.700;0.95;1" dur="8s" repeatCount="indefinite"></animateTransform></line><circle r="6" fill="#ffffff"></circle></g><text x="133" y="312" text-anchor="middle" font-family="Lexend, sans-serif" font-size="17" font-weight="700" fill="#ffffff">June</text><text x="133" y="334" text-anchor="middle" font-family="Lexend, sans-serif" font-size="14" font-weight="400" fill="#d4ebe3">Sunset ~8:30 p.m.</text><g transform="translate(399 232)"><circle r="50" fill="#ffffff" fill-opacity="0.1" stroke="#ffffff" stroke-width="3"></circle><line x1="0" y1="-40" x2="0" y2="-31" stroke="#9fe0c9" stroke-width="3" stroke-linecap="round" transform="rotate(0)"></line><line x1="0" y1="-40" x2="0" y2="-34" stroke="#9fe0c9" stroke-width="2" stroke-linecap="round" transform="rotate(30)"></line><line x1="0" y1="-40" x2="0" y2="-34" stroke="#9fe0c9" stroke-width="2" stroke-linecap="round" transform="rotate(60)"></line><line x1="0" y1="-40" x2="0" y2="-31" stroke="#9fe0c9" stroke-width="3" stroke-linecap="round" transform="rotate(90)"></line><line x1="0" y1="-40" x2="0" y2="-34" stroke="#9fe0c9" stroke-width="2" stroke-linecap="round" transform="rotate(120)"></line><line x1="0" y1="-40" x2="0" y2="-34" stroke="#9fe0c9" stroke-width="2" stroke-linecap="round" transform="rotate(150)"></line><line x1="0" y1="-40" x2="0" y2="-31" stroke="#9fe0c9" stroke-width="3" stroke-linecap="round" transform="rotate(180)"></line><line x1="0" y1="-40" x2="0" y2="-34" stroke="#9fe0c9" stroke-width="2" stroke-linecap="round" transform="rotate(210)"></line><line x1="0" y1="-40" x2="0" y2="-34" stroke="#9fe0c9" stroke-width="2" stroke-linecap="round" transform="rotate(240)"></line><line x1="0" y1="-40" x2="0" y2="-31" stroke="#9fe0c9" stroke-width="3" stroke-linecap="round" transform="rotate(270)"></line><line x1="0" y1="-40" x2="0" y2="-34" stroke="#9fe0c9" stroke-width="2" stroke-linecap="round" transform="rotate(300)"></line><line x1="0" y1="-40" x2="0" y2="-34" stroke="#9fe0c9" stroke-width="2" stroke-linecap="round" transform="rotate(330)"></line><line y2="-24" stroke="#ffffff" stroke-width="6" stroke-linecap="round"><animateTransform attributeName="transform" type="rotate" values="0;0;130;130;360" keyTimes="0;0.05;0.381;0.95;1" dur="8s" repeatCount="indefinite"></animateTransform></line><line y2="-36" stroke="#9fe0c9" stroke-width="4" stroke-linecap="round"><animateTransform attributeName="transform" type="rotate" values="0;0;1560;1560;1800" keyTimes="0;0.05;0.381;0.95;1" dur="8s" repeatCount="indefinite"></animateTransform></line><circle r="6" fill="#ffffff"></circle></g><text x="399" y="312" text-anchor="middle" font-family="Lexend, sans-serif" font-size="17" font-weight="700" fill="#ffffff">December</text><text x="399" y="334" text-anchor="middle" font-family="Lexend, sans-serif" font-size="14" font-weight="600" fill="#ffffff">Sunset ~4:20 p.m.</text></svg>
+<p class="t">Less light can drag down mood, sleep and energy. <b>It's common, and small changes help.</b></p>
+</div>
+
+<div class="sec">
+<span class="lab">All three start tomorrow morning</span>
+<h2>Three things that help.</h2>
+<div class="rows">
+<div class="row">
+<svg viewBox="0 0 104 104" aria-hidden="true"><defs><clipPath id="hz"><rect x="0" y="0" width="104" height="70"></rect></clipPath></defs><g clip-path="url(#hz)"><circle cx="52" cy="70" r="24" fill="#2b6b5c"><animate attributeName="cy" values="96;52;52;96" keyTimes="0;0.5;0.85;1" dur="4s" repeatCount="indefinite"></animate></circle></g><line x1="6" y1="70" x2="98" y2="70" stroke="#14211e" stroke-width="5" stroke-linecap="round"></line><g stroke="#14211e" stroke-width="4" stroke-linecap="round"><line x1="22" y1="84" x2="82" y2="84"></line><line x1="36" y1="96" x2="68" y2="96"></line></g></svg>
+<div><b>Chase the sunrise.</b><span>Ten minutes outside before noon. Even gray winter light helps reset your body clock.</span></div>
+</div>
+<div class="row">
+<svg viewBox="0 0 104 104" aria-hidden="true"><g><animateTransform attributeName="transform" type="rotate" values="0 52 56;-8 52 56;8 52 56;-8 52 56;8 52 56;0 52 56;0 52 56" keyTimes="0;0.05;0.1;0.15;0.2;0.25;1" dur="3s" repeatCount="indefinite"></animateTransform><circle cx="26" cy="22" r="12" fill="#2b6b5c"></circle><circle cx="78" cy="22" r="12" fill="#2b6b5c"></circle><circle cx="52" cy="56" r="34" fill="#14211e"></circle><circle cx="52" cy="56" r="26" fill="#f6f4f0"></circle><path d="M52 40 V56 L62 64" fill="none" stroke="#14211e" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"></path></g></svg>
+<div><b>Skip the hibernation.</b><span>Same alarm every day, weekends included. A steady wake-up keeps your energy steadier.</span></div>
+</div>
+<div class="row">
+<svg viewBox="0 0 104 104" aria-hidden="true"><path d="M8 18 H64 Q72 18 72 26 V50 Q72 58 64 58 H28 L14 70 V58 H16 Q8 58 8 50 V26 Q8 18 16 18 Z" fill="#2b6b5c"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="4s" repeatCount="indefinite"></animate></path><path d="M96 44 H44 Q36 44 36 52 V74 Q36 82 44 82 H78 L92 94 V82 Q96 82 96 74 V52 Q96 44 88 44 Z" fill="#3d42c9" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.3;0.45;0.85;1" dur="4s" repeatCount="indefinite"></animate></path></svg>
+<div><b>Tell someone how you're feeling.</b><span>Winter can be isolating. A friend, a roommate, a coach, or the Counseling Center.</span></div>
+</div>
+</div>
+</div>
+
+<div class="sec">
+<span class="lab">Worth knowing</span>
+<svg class="g" viewBox="0 0 532 200" role="img" aria-label="95 percent of Counseling Center clients in 2024–25 said counseling was an important factor in continuing or succeeding at Westfield State" style="margin-top: 6px">
+<circle cx="96" cy="100" r="80" fill="none" stroke="#e3e1ea" stroke-width="22"></circle>
+<circle cx="96" cy="100" r="80" fill="none" stroke="#2b6b5c" stroke-width="22" stroke-linecap="round" pathLength="100" stroke-dasharray="100" stroke-dashoffset="5" transform="rotate(-90 96 100)"></circle>
+<text x="96" y="114" text-anchor="middle" font-family="Lexend, sans-serif" font-size="40" font-weight="700" fill="#14211e">95%</text>
+<g font-family="Lexend, sans-serif" font-size="19" font-weight="600" fill="#14211e"><text x="210" y="62">of students who used</text><text x="210" y="88">counseling in 2024–25 said</text><text x="210" y="114">it was an important factor</text><text x="210" y="140">in staying or succeeding</text><text x="210" y="166">at Westfield State.</text></g>
+</svg>
+</div>
+
+<div class="sec" style="border-bottom: 0">
+<div class="help">
+<img src="./assets/cb4b252a5950015e0194b6373ca462a6.jpg" alt="A student talking with a counselor in a counseling office">
+<div>
+<h2>Help is here all winter.</h2>
+<p>Low most days for two weeks or more? That's worth a check-in, and it's treatable. Reach out to the Counseling Center by phone or email.</p>
+<a class="cta" href="tel:4135725790">Call 413-572-5790</a>
+<a class="alt" href="mailto:counseling@westfield.ma.edu">Or email counseling@westfield.ma.edu →</a>
+</div>
+</div>
+<p class="more">Prefer to walk in? Scanlon Hall, 2nd floor. Want skills first? <a href="https://www.westfield.ma.edu/student-life/counseling-center/wellness-services">Free stress coaching</a>. Up at 2 a.m.? <a href="https://www.talkcampus.com/sign-up">TalkCampus</a> is there 24/7.</p>
+<div class="crisis">Need someone right now? Call or text <b>988</b>, any time. After hours on campus, University Police: <b>413-572-5262</b>.</div>
+</div>
+<div class="foot">Westfield State Counseling Center · Scanlon Hall, 2nd floor · Mon–Fri, 9–5<br>Westfield State University · 577 Western Ave, Westfield, MA 01086<br><a href="https://www.westfield.ma.edu/student-life/counseling-center">Counseling Center</a> · <a href="https://www.instagram.com/reachoutwsu/">@reachoutwsu</a> · <a href="#unsubscribe">Unsubscribe</a>
+<p class="fine">Daylight figures are approximate for Westfield, MA, on the solstices. Counseling is free for full-time day students; graduate and continuing education students can get consultation and referrals. 95% figure: Westfield State Counseling Center website, 2024–25 school year. Clicks, self-check scores and reach-out requests are never used for discipline.</p></div>
+</div>
+</body>
+</html>

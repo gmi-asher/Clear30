@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=600">
+<title>Your tolerance has a reset button</title>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#2b6b5c}a:hover{color:#14211e}
+.wrap{width:600px;min-height:6350px;box-sizing:border-box;background:#f6f4f0;font-family:Lexend,system-ui,sans-serif;color:#14211e;padding:36px 34px 40px}
+.top{display:flex;justify-content:space-between;align-items:center;font-size:15px;color:#62667a;padding-bottom:22px;border-bottom:1px solid #dedbe6}
+.top b{font-weight:600;font-size:16px;color:#14211e}
+.sec{padding:44px 0;border-bottom:1px solid #dedbe6}
+.lab{display:block;font-size:21px;line-height:1.25;font-weight:700;letter-spacing:-.01em;color:#2b6b5c}
+.lab + h2{margin-top:10px}
+.has-hero .top{margin:-30px -34px 0;padding:22px 34px;background:#2b6b5c;color:#cfe9df;border-bottom:1px solid #3f7d6e}
+.has-hero .top b{color:#fff}
+.sec.hero{margin:0 -34px;padding:32px 34px 40px;background:#2b6b5c;border-bottom:0}
+.hero .lab{color:#9fe0c9}.hero h1,.hero h2{color:#fff}.hero h1 em,.hero h2 em{color:#9fe0c9}
+.hero .lead,.hero p.t{color:#dcefe8}.hero p.t b{color:#fff}.hero .src{color:#a9d3c6}.hero a{color:#9fe0c9}
+.hero .b.r{background:#9fe0c9;color:#14211e}
+.hero .row{border-top-color:#3f7d6e;color:#fff}.hero .row span{color:#dcefe8}
+h1{margin:14px 0 0;font-size:54px;line-height:1;font-weight:700;letter-spacing:-.015em}
+h1 em,h2 em{font-style:normal;color:#2b6b5c}
+h2{margin:8px 0 0;font-size:36px;line-height:1.08;font-weight:700;letter-spacing:-.015em}
+.lead{margin:18px 0 0;font-size:18px;line-height:1.55;color:#3d4152}
+p.t{margin:20px 0 0;font-size:17px;line-height:1.55;color:#3d4152}
+p.t b{color:#14211e}
+.src{display:block;margin-top:10px;font-size:12px;color:#8e91a0}
+svg.g{display:block;width:100%;height:auto;margin-top:26px}
+
+.chat{margin-top:26px;display:flex;flex-direction:column;gap:8px}
+.b{max-width:78%;padding:12px 16px;border-radius:20px;font-size:16px;line-height:1.4;opacity:1;animation:in 11s ease-out infinite}
+.b.l{align-self:flex-start;background:#fff;border:1px solid #e3e1ea;border-bottom-left-radius:6px}
+.b.r{align-self:flex-end;background:#2b6b5c;color:#fff;border-bottom-right-radius:6px}
+
+.reel{display:block;margin-top:26px;text-decoration:none;color:#14211e}
+.reel .img{position:relative;height:440px;border-radius:24px;overflow:hidden}
+.reel img{display:block;width:100%;height:100%;object-fit:cover;object-position:center top}
+.reel svg{position:absolute;left:50%;top:58%;width:140px;height:140px;margin:-70px 0 0 -70px}
+.reel .cap{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-top:14px;font-size:16px}
+.reel .cap b{font-weight:600}
+.reel .cap span{color:#2b6b5c;font-weight:600;white-space:nowrap}
+
+.steps{margin-top:30px;display:flex;flex-direction:column}
+.st{display:grid;grid-template-columns:56px minmax(0,1fr);gap:12px;padding:16px 0;border-top:1px solid #e3e1ea}
+.st .n{font-size:38px;line-height:1;font-weight:700;color:#2b6b5c}
+.st b{display:block;font-size:19px;line-height:1.25;font-weight:600}
+.st span{display:block;margin-top:3px;font-size:15px;line-height:1.5;color:#4a4e60}
+.rows{margin-top:24px}
+.row{display:grid;grid-template-columns:104px minmax(0,1fr);gap:20px;align-items:center;padding:16px 0;border-top:1px solid #e3e1ea;text-decoration:none;color:#14211e}
+.row svg{display:block;width:104px;height:104px}
+.row b{display:block;font-size:19px;line-height:1.25;font-weight:600}
+.row span{display:block;margin-top:3px;font-size:15px;line-height:1.5;color:#4a4e60}
+.row .go{color:#2b6b5c;font-weight:600}
+.sec:not(.hero) > .rows:last-child{margin-bottom:-44px}
+
+.help{display:grid;grid-template-columns:190px minmax(0,1fr);gap:22px;align-items:center;margin-top:4px}
+.help img{width:190px;height:220px;object-fit:cover;border-radius:20px;display:block}
+.help h2{font-size:30px}
+.help p{margin:10px 0 16px;font-size:16px;line-height:1.5;color:#3d4152}
+a.cta{display:inline-flex;align-items:center;min-height:50px;padding:0 22px;border-radius:999px;background:#14211e;color:#f6f4f0;font-weight:600;font-size:16px;text-decoration:none}
+a.cta:hover{background:#2b6b5c;color:#fff}
+.help .alt{display:block;margin-top:12px;font-size:14px;font-weight:600}
+.more{margin-top:28px;font-size:15px;line-height:1.7;color:#3d4152}
+.more a{font-weight:600}
+.crisis{margin-top:30px;padding-top:22px;border-top:1px solid #dedbe6;font-size:15px;line-height:1.6;color:#3d4152}
+.crisis b{color:#14211e}
+.foot{margin-top:26px;font-size:12px;line-height:1.6;color:#8e91a0;text-align:center}
+.foot a{color:#8e91a0}
+.fine{margin:10px 0 0;font-size:11px;line-height:1.55;text-align:left}
+@keyframes in{0%{opacity:.3;transform:translateY(8px)}6%{opacity:1;transform:translateY(0)}100%{opacity:1}}
+</style>
+</head>
+<body>
+<div class="wrap has-hero">
+<div style="margin: -36px -34px 30px; padding: 18px 34px 22px; background: #e9e6df; border-bottom: 1px solid #dedbe6">
+<div style="font-size: 11px; font-weight: 600; color: #8e91a0">Inbox options · Westfield picks the sender</div>
+<div style="margin-top: 12px; font-size: 14px; font-weight: 700; color: #2b6b5c">If the Counseling Center sends it</div>
+<div style="display: grid; grid-template-columns: 84px minmax(0, 1fr); gap: 6px 12px; margin-top: 8px; font-size: 14px; line-height: 1.4">
+<span style="color: #8e91a0; font-weight: 600">From</span><span style="color: #3d4152">Westfield State Counseling Center</span>
+<span style="color: #8e91a0; font-weight: 600">Subject 1</span><span style="color: #14211e; font-weight: 700; font-size: 16px">Your tolerance has a reset button</span>
+<span style="color: #8e91a0; font-weight: 600">Subject 2</span><span style="color: #14211e; font-weight: 700; font-size: 16px">Thinking about a t-break?</span>
+<span style="color: #8e91a0; font-weight: 600">Preview</span><span style="color: #62667a">What a t-break is, what it does, and how to make one stick.</span>
+</div>
+<div style="margin-top: 16px; padding-top: 14px; border-top: 1px solid #d6d2c8; font-size: 14px; font-weight: 700; color: #2b6b5c">If Clear30 sends it</div>
+<div style="display: grid; grid-template-columns: 84px minmax(0, 1fr); gap: 6px 12px; margin-top: 8px; font-size: 14px; line-height: 1.4">
+<span style="color: #8e91a0; font-weight: 600">From</span><span style="color: #3d4152">Clear30</span>
+<span style="color: #8e91a0; font-weight: 600">Subject 1</span><span style="color: #14211e; font-weight: 700; font-size: 16px">Need more to feel the same?</span>
+<span style="color: #8e91a0; font-weight: 600">Subject 2</span><span style="color: #14211e; font-weight: 700; font-size: 16px">Tolerance creeping up? Here's the reset.</span>
+<span style="color: #8e91a0; font-weight: 600">Preview</span><span style="color: #62667a">Why it takes more over time, and what a short break actually does.</span>
+</div>
+</div>
+<div class="top"><b>Westfield State Counseling Center</b><span>T-break</span></div>
+
+<div class="sec hero">
+<span class="lab">For anyone who smokes or vapes</span>
+<h1>Your tolerance has a <em>reset button.</em></h1>
+<p class="lead">For most people, using more isn't a decision. It creeps up: needing more to feel it, or needing it to sleep. Here's what a break does, and how to make one stick.</p>
+<svg class="g" viewBox="0 0 532 322" role="img" aria-label="A tolerance gauge whose needle swings from high tolerance, where you need more to feel it, back to normal after about four weeks off">
+<text x="266" y="20" text-anchor="middle" font-family="Lexend, sans-serif" font-size="15" font-weight="700" fill="#ffffff">Your tolerance</text>
+<path d="M66 250 A200 200 0 0 1 466 250" fill="none" stroke="#4f8778" stroke-width="30" stroke-linecap="round"></path>
+<path d="M66 250 A200 200 0 0 1 466 250" fill="none" stroke="#9fe0c9" stroke-width="30" stroke-linecap="round" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100"><animate attributeName="stroke-dashoffset" values="100;100;0;0;100" keyTimes="0;0.15;0.6;0.88;1" dur="6s" repeatCount="indefinite"></animate></path>
+<g transform="translate(266 250)"><g>
+<path d="M-7 0 L0 -160 L7 0 Z" fill="#14211e"></path>
+<animateTransform attributeName="transform" type="rotate" values="-88;-88;88;88;-88" keyTimes="0;0.15;0.6;0.88;1" dur="6s" repeatCount="indefinite"></animateTransform>
+</g><circle r="16" fill="#14211e"></circle><circle r="6" fill="#2b6b5c"></circle></g>
+<text x="466" y="292" text-anchor="middle" font-family="Lexend, sans-serif" font-size="15" font-weight="600" fill="#9fe0c9">Back to normal</text>
+<text x="466" y="312" text-anchor="middle" font-family="Lexend, sans-serif" font-size="13" fill="#d4ebe3">Your baseline</text>
+<text x="66" y="292" text-anchor="middle" font-family="Lexend, sans-serif" font-size="15" font-weight="600" fill="#ffffff">High tolerance</text>
+<text x="66" y="312" text-anchor="middle" font-family="Lexend, sans-serif" font-size="13" fill="#d4ebe3">Need more to feel it</text>
+<text x="266" y="292" text-anchor="middle" font-family="Lexend, sans-serif" font-size="14" font-weight="600" fill="#d4ebe3">About 4 weeks off →</text>
+</svg>
+</div>
+
+<div class="sec">
+<span class="lab">What a t-break is and what it does</span>
+<h2>Your brain bounces back fast.</h2>
+<svg class="g" viewBox="0 0 532 260" role="img" aria-label="Twenty receptors on a cell. With daily use, some are switched off. They start coming back by day 2 off and are about normal by week 4">
+<text x="266" y="52" text-anchor="middle" font-family="Lexend, sans-serif" font-size="15" font-weight="600" fill="#14211e">Cannabinoid receptors</text>
+<path d="M25 80 V70 H507 V80" fill="none" stroke="#c9c6d6" stroke-width="2"></path>
+<rect x="16" y="124" width="500" height="18" rx="9" fill="#e3e1ea"></rect>
+<text x="266" y="162" text-anchor="middle" font-family="Lexend, sans-serif" font-size="12" fill="#8e91a0">Brain cell</text>
+<g fill="#2b6b5c">
+<circle cx="36" cy="100" r="11"></circle><circle cx="62" cy="100" r="11"></circle><circle cx="88" cy="100" r="11"></circle><circle cx="140" cy="100" r="11"></circle><circle cx="166" cy="100" r="11"></circle><circle cx="192" cy="100" r="11"></circle><circle cx="218" cy="100" r="11"></circle><circle cx="244" cy="100" r="11"></circle><circle cx="270" cy="100" r="11"></circle><circle cx="322" cy="100" r="11"></circle><circle cx="348" cy="100" r="11"></circle><circle cx="374" cy="100" r="11"></circle><circle cx="400" cy="100" r="11"></circle><circle cx="426" cy="100" r="11"></circle><circle cx="478" cy="100" r="11"></circle><circle cx="504" cy="100" r="11"></circle>
+</g>
+<g stroke="#2b6b5c" stroke-width="4">
+<line x1="36" y1="111" x2="36" y2="124"></line><line x1="62" y1="111" x2="62" y2="124"></line><line x1="88" y1="111" x2="88" y2="124"></line><line x1="140" y1="111" x2="140" y2="124"></line><line x1="166" y1="111" x2="166" y2="124"></line><line x1="192" y1="111" x2="192" y2="124"></line><line x1="218" y1="111" x2="218" y2="124"></line><line x1="244" y1="111" x2="244" y2="124"></line><line x1="270" y1="111" x2="270" y2="124"></line><line x1="322" y1="111" x2="322" y2="124"></line><line x1="348" y1="111" x2="348" y2="124"></line><line x1="374" y1="111" x2="374" y2="124"></line><line x1="400" y1="111" x2="400" y2="124"></line><line x1="426" y1="111" x2="426" y2="124"></line><line x1="478" y1="111" x2="478" y2="124"></line><line x1="504" y1="111" x2="504" y2="124"></line>
+</g>
+<g>
+<g fill="#2b6b5c" stroke="#2b6b5c" stroke-width="4"><circle cx="114" cy="100" r="11"></circle><line x1="114" y1="111" x2="114" y2="124"></line><circle cx="296" cy="100" r="11"></circle><line x1="296" y1="111" x2="296" y2="124"></line><circle cx="452" cy="100" r="11"></circle><line x1="452" y1="111" x2="452" y2="124"></line></g>
+<animate attributeName="opacity" values="0.15;0.15;0.5;0.5;1;1;0.15" keyTimes="0;0.12;0.3;0.5;0.7;0.92;1" dur="8s" repeatCount="indefinite"></animate>
+</g>
+<line x1="56" y1="196" x2="476" y2="196" stroke="#e3e1ea" stroke-width="6" stroke-linecap="round"></line>
+<line x1="56" y1="196" x2="56" y2="196" stroke="#2b6b5c" stroke-width="6" stroke-linecap="round"><animate attributeName="x2" values="56;56;266;266;476;476;56" keyTimes="0;0.12;0.3;0.5;0.7;0.92;1" dur="8s" repeatCount="indefinite"></animate></line>
+<circle cx="56" cy="196" r="11" fill="#14211e"><animate attributeName="cx" values="56;56;266;266;476;476;56" keyTimes="0;0.12;0.3;0.5;0.7;0.92;1" dur="8s" repeatCount="indefinite"></animate></circle>
+<g font-family="Lexend, sans-serif" font-size="15" font-weight="600" fill="#14211e" text-anchor="middle"><text x="56" y="232">Daily use</text><text x="266" y="232">Day 2 off</text><text x="476" y="232">Week 4</text></g>
+<g font-family="Lexend, sans-serif" font-size="13" fill="#62667a" text-anchor="middle"><text x="56" y="252">Some switched off</text><text x="266" y="252">Coming back</text><text x="476" y="252">About normal</text></g>
+</svg>
+<p class="t">A t-break is time off from weed so your tolerance can reset. Heavy use turns down your brain's cannabinoid receptors. That's tolerance. In small brain-scan studies of heavy users, receptors started coming back <b>within two days</b> and were close to normal by about <b>four weeks</b>.</p>
+<span class="src">Brain-imaging studies of heavy users: D'Souza et al., 2015; Hirvonen et al., 2012.</span>
+</div>
+
+<div class="sec">
+<span class="lab">From Instagram</span>
+<h2>Here's an excuse to scroll reels <em>(but it's actually useful).</em></h2>
+<a class="reel" href="https://www.instagram.com/reel/DalSHYnIXkl/">
+<div class="img">
+<img src="./assets/1f8047661a71afdbeb11dc0c41d75bd3.jpg" alt="A creator in a hat and sunglasses outdoors, with the caption: When you know you need a break">
+<svg viewBox="0 0 140 140" aria-hidden="true">
+<circle cx="70" cy="70" r="36" fill="none" stroke="#f6f4f0" stroke-width="3"><animate attributeName="r" values="36;64" dur="2s" repeatCount="indefinite"></animate><animate attributeName="opacity" values="0.9;0" dur="2s" repeatCount="indefinite"></animate></circle>
+<circle cx="70" cy="70" r="36" fill="#f6f4f0"></circle>
+<path d="M61 52 L90 70 L61 88 Z" fill="#14211e"></path>
+</svg>
+</div>
+<div class="cap"><b>"When you know you need a break"</b><span>Watch on Instagram →</span></div>
+</a>
+</div>
+
+<div class="sec">
+<span class="lab">Not all weed is created equal</span>
+<h2>A cart can be up to 5x stronger than flower.</h2>
+<svg class="g" viewBox="0 0 532 380" role="img" aria-label="THC levels: flower averages about 18 percent, while a vape cartridge can top 90 percent">
+<defs>
+<clipPath id="bud"><path transform="translate(146 286) rotate(0)" d="M0 0 C 24 -40, 24 -130, 0 -180 C -24 -130, -24 -40, 0 0 Z"></path><path transform="translate(146 286) rotate(30)" d="M0 0 C 22 -35, 22 -115, 0 -160 C -22 -115, -22 -35, 0 0 Z"></path><path transform="translate(146 286) rotate(-30)" d="M0 0 C 22 -35, 22 -115, 0 -160 C -22 -115, -22 -35, 0 0 Z"></path><path transform="translate(146 286) rotate(62)" d="M0 0 C 18 -26, 18 -86, 0 -120 C -18 -86, -18 -26, 0 0 Z"></path><path transform="translate(146 286) rotate(-62)" d="M0 0 C 18 -26, 18 -86, 0 -120 C -18 -86, -18 -26, 0 0 Z"></path><path transform="translate(146 286) rotate(95)" d="M0 0 C 12 -15, 12 -50, 0 -70 C -12 -50, -12 -15, 0 0 Z"></path><path transform="translate(146 286) rotate(-95)" d="M0 0 C 12 -15, 12 -50, 0 -70 C -12 -50, -12 -15, 0 0 Z"></path><rect x="143" y="282" width="6" height="40" rx="3"></rect></clipPath>
+<clipPath id="tank"><rect x="346" y="96" width="68" height="186" rx="8"></rect></clipPath>
+<linearGradient id="oil" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#2b6b5c"></stop><stop offset="1" stop-color="#9fe0c9"></stop></linearGradient>
+</defs>
+<text x="146" y="46" text-anchor="middle" font-family="Lexend, sans-serif" font-size="40" font-weight="700" fill="#14211e">18%</text>
+<text x="380" y="46" text-anchor="middle" font-family="Lexend, sans-serif" font-size="40" font-weight="700" fill="#14211e">90%+</text>
+<g clip-path="url(#bud)">
+<rect x="20" y="96" width="260" height="240" fill="#e3e1ea"></rect>
+<rect x="20" y="326" width="260" height="0" fill="#2b6b5c"><animate attributeName="y" values="326;287;287;326" keyTimes="0;0.3;0.9;1" dur="5s" repeatCount="indefinite"></animate><animate attributeName="height" values="0;39;39;0" keyTimes="0;0.3;0.9;1" dur="5s" repeatCount="indefinite"></animate></rect>
+</g>
+<g stroke="#f6f4f0" stroke-width="2" stroke-linecap="round" opacity="0.8"><line transform="translate(146 286) rotate(0)" x1="0" y1="-6" x2="0" y2="-166"></line><line transform="translate(146 286) rotate(30)" x1="0" y1="-6" x2="0" y2="-146"></line><line transform="translate(146 286) rotate(-30)" x1="0" y1="-6" x2="0" y2="-146"></line><line transform="translate(146 286) rotate(62)" x1="0" y1="-6" x2="0" y2="-106"></line><line transform="translate(146 286) rotate(-62)" x1="0" y1="-6" x2="0" y2="-106"></line><line transform="translate(146 286) rotate(95)" x1="0" y1="-6" x2="0" y2="-56"></line><line transform="translate(146 286) rotate(-95)" x1="0" y1="-6" x2="0" y2="-56"></line></g>
+<rect x="356" y="58" width="48" height="30" rx="10" fill="#14211e"></rect>
+<rect x="342" y="86" width="76" height="12" rx="3" fill="#a3a5b5"></rect>
+<rect x="346" y="96" width="68" height="186" rx="8" fill="#fff" stroke="#dedbe6" stroke-width="2"></rect>
+<g clip-path="url(#tank)">
+<rect x="346" y="282" width="68" height="0" fill="url(#oil)"><animate attributeName="y" values="282;113;113;282" keyTimes="0;0.55;0.9;1" dur="5s" repeatCount="indefinite"></animate><animate attributeName="height" values="0;169;169;0" keyTimes="0;0.55;0.9;1" dur="5s" repeatCount="indefinite"></animate></rect>
+<circle cx="364" cy="270" r="4" fill="#fff" opacity="0.7"><animate attributeName="cy" values="276;120" dur="2.6s" repeatCount="indefinite"></animate></circle>
+<circle cx="398" cy="270" r="3" fill="#fff" opacity="0.7"><animate attributeName="cy" values="276;130" dur="3.2s" begin="0.8s" repeatCount="indefinite"></animate></circle>
+</g>
+<rect x="376" y="100" width="8" height="180" rx="3" fill="#c9c6d6" opacity="0.8"></rect>
+<rect x="342" y="282" width="76" height="26" rx="4" fill="#a3a5b5"></rect>
+<rect x="352" y="308" width="56" height="20" rx="3" fill="#c3c5d1"></rect>
+<g stroke="#a3a5b5" stroke-width="2"><line x1="352" y1="313" x2="408" y2="313"></line><line x1="352" y1="318" x2="408" y2="318"></line><line x1="352" y1="323" x2="408" y2="323"></line></g>
+<text x="146" y="350" text-anchor="middle" font-family="Lexend, sans-serif" font-size="16" font-weight="600" fill="#14211e">Flower</text>
+<text x="380" y="356" text-anchor="middle" font-family="Lexend, sans-serif" font-size="16" font-weight="600" fill="#14211e">Cart / dab pen</text>
+<text x="146" y="370" text-anchor="middle" font-family="Lexend, sans-serif" font-size="13" fill="#62667a">Average</text>
+<text x="380" y="374" text-anchor="middle" font-family="Lexend, sans-serif" font-size="13" fill="#62667a">Can top 90%</text>
+</svg>
+<p class="t">Higher-THC products are linked to a higher risk of dependence, so a break can feel bigger after using the pen.</p>
+<span class="src">THC levels via NPR, 2025.</span>
+</div>
+
+<div class="sec">
+<span class="lab">The honest part</span>
+<h2>There's a rough patch, but it's short.</h2>
+<svg class="g" viewBox="0 0 532 270" role="img" aria-label="Withdrawal over three weeks: it starts within a day or two, peaks around days 2 to 6 with bad sleep, crankiness, anxiety and low appetite, can linger through days 7 to 14 as crankiness, anxiety or low mood, and is mostly back to baseline after about two weeks">
+<defs><linearGradient id="wd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d62828" stop-opacity="0.35"></stop><stop offset="1" stop-color="#d62828" stop-opacity="0"></stop></linearGradient>
+<clipPath id="wclip"><rect x="0" y="0" width="0" height="230"><animate attributeName="width" values="0;532;532;0" keyTimes="0;0.45;0.94;1" dur="7s" repeatCount="indefinite"></animate></rect></clipPath></defs>
+<line x1="30" y1="212" x2="500" y2="212" stroke="#14211e" stroke-width="2"></line>
+<line x1="30" y1="40" x2="30" y2="212" stroke="#14211e" stroke-width="2"></line><path d="M25 50 L30 40 L35 50" fill="none" stroke="#14211e" stroke-width="2" stroke-linejoin="round"></path>
+<text x="14" y="130" text-anchor="middle" transform="rotate(-90 14 130)" font-family="Lexend, sans-serif" font-size="12" font-weight="600" fill="#62667a">How rough you feel</text>
+<g stroke="#dedbe6" stroke-width="2"><line x1="30.0" y1="212" x2="30.0" y2="220"></line><line x1="77.0" y1="212" x2="77.0" y2="220"></line><line x1="147.5" y1="212" x2="147.5" y2="220"></line><line x1="241.5" y1="212" x2="241.5" y2="220"></line><line x1="335.5" y1="212" x2="335.5" y2="220"></line><line x1="500.0" y1="212" x2="500.0" y2="220"></line></g>
+<g font-family="Lexend, sans-serif" font-size="12" fill="#8e91a0" text-anchor="middle"><text x="30.0" y="238">Day 1</text><text x="77.0" y="238">3</text><text x="147.5" y="238">6</text><text x="241.5" y="238">10</text><text x="335.5" y="238">14</text><text x="500.0" y="238">21</text></g>
+<text x="265" y="262" text-anchor="middle" font-family="Lexend, sans-serif" font-size="12" font-weight="600" fill="#62667a">Days without it</text>
+<g clip-path="url(#wclip)">
+<path d="M30 210 C 50 200, 64 92, 104 78 C 132 68, 152 84, 172 104 C 206 136, 262 160, 336 186 S 460 205, 500 207 L500 212 L30 212 Z" fill="url(#wd)"></path>
+<path d="M30 210 C 50 200, 64 92, 104 78 C 132 68, 152 84, 172 104 C 206 136, 262 160, 336 186 S 460 205, 500 207" fill="none" stroke="#d62828" stroke-width="5" stroke-linecap="round"></path>
+</g>
+<circle cx="112" cy="75" r="8" fill="#d62828"></circle>
+<circle cx="112" cy="75" r="8" fill="none" stroke="#d62828" stroke-width="3"><animate attributeName="r" values="8;22" dur="1.6s" repeatCount="indefinite"></animate><animate attributeName="opacity" values="0.8;0" dur="1.6s" repeatCount="indefinite"></animate></circle>
+<text x="112" y="52" text-anchor="middle" font-family="Lexend, sans-serif" font-size="13" font-weight="700" fill="#a61b1b">Peak: days 2–6</text>
+<line x1="124" y1="75" x2="196" y2="75" stroke="#c9c6d6" stroke-width="2" stroke-dasharray="3 4"></line>
+<rect x="196" y="28" width="320" height="100" rx="18" fill="#fff" stroke="#e3e1ea" stroke-width="2"></rect>
+<g font-family="Lexend, sans-serif" font-size="14" font-weight="600" fill="#14211e">
+<path d="M224 56 A10 10 0 1 0 236 68 A8 8 0 0 1 224 56 Z" fill="#14211e"></path><text x="246" y="67">Bad sleep</text>
+<path d="M370 52 L364 63 L372 63 L366 74" fill="none" stroke="#d62828" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path><text x="384" y="67">Cranky</text>
+<g fill="none" stroke="#2b6b5c" stroke-width="3" stroke-linecap="round"><path d="M218 100 q5 -6 10 0 t10 0 t10 0"></path><path d="M218 109 q5 -6 10 0 t10 0 t10 0"></path></g><text x="256" y="109">Anxious</text>
+<circle cx="368" cy="104" r="9" fill="none" stroke="#2b6b5c" stroke-width="3"></circle><circle cx="368" cy="104" r="3" fill="#2b6b5c"></circle><text x="384" y="109">Low appetite</text>
+</g>
+<text x="352" y="150" font-family="Lexend, sans-serif" font-size="13" font-weight="700" fill="#a61b1b">Days 7–14: mood can lag</text><text x="352" y="167" font-family="Lexend, sans-serif" font-size="12" fill="#62667a">Cranky, anxious or low</text>
+</svg>
+<p class="t">It usually peaks around days 2–6. Crankiness, anxiety or low mood can hang on into week 2, and sleep can take a few weeks. About half of regular users feel some of this. It passes.</p>
+<span class="src">Budney et al., 2003 and 2004; Connor et al., Addiction, 2022.</span>
+</div>
+
+<div class="sec">
+<span class="lab">How to take a t-break that sticks</span>
+<h2>Pick an end date. <em>Any length counts.</em></h2>
+<svg class="g" viewBox="0 0 532 380" role="img" aria-label="A 28-day calendar filling in. Days 2 to 6: withdrawal usually peaks. Days 7 to 14: easing, but mood and sleep can lag. Around day 28: receptors about back to normal">
+<g font-family="Lexend, sans-serif" font-size="15" font-weight="600" text-anchor="middle">
+<g><circle cx="38" cy="34" r="24" fill="#2b6b5c"></circle><text x="38" y="39" fill="#fff">1</text><animate attributeName="opacity" values="0.2;1;1;0.2" keyTimes="0;0.06;0.9;1" dur="9s" begin="0.0s" repeatCount="indefinite"></animate></g>
+<g><circle cx="114" cy="34" r="24" fill="#d62828"></circle><text x="114" y="39" fill="#fff">2</text><animate attributeName="opacity" values="0.2;1;1;0.2" keyTimes="0;0.06;0.9;1" dur="9s" begin="0.2s" repeatCount="indefinite"></animate></g>
+<g><circle cx="190" cy="34" r="24" fill="#d62828"></circle><text x="190" y="39" fill="#fff">3</text><animate attributeName="opacity" values="0.2;1;1;0.2" keyTimes="0;0.06;0.9;1" dur="9s" begin="0.4s" repeatCount="indefinite"></animate></g>
+<g><circle cx="266" cy="34" r="24" fill="#d62828"></circle><text x="266" y="39" fill="#fff">4</text><animate attributeName="opacity" values="0.2;1;1;0.2" keyTimes="0;0.06;0.9;1" dur="9s" begin="0.6s" repeatCount="indefinite"></animate></g>
+<g><circle cx="342" cy="34" r="24" fill="#d62828"></circle><text x="342" y="39" fill="#fff">5</text><animate attributeName="opacity" values="0.2;1;1;0.2" keyTimes="0;0.06;0.9;1" dur="9s" begin="0.8s" repeatCount="indefinite"></animate></g>
+<g><circle cx="418" cy="34" r="24" fill="#d62828"></circle><text x="418" y="39" fill="#fff">6</text><animate attributeName="opacity" values="0.2;1;1;0.2" keyTimes="0;0.06;0.9;1" dur="9s" begin="1.0s" repeatCount="indefinite"></animate></g>
+<g><circle cx="494" cy="34" r="24" fill="#9fe0c9"></circle><text x="494" y="39" fill="#14211e">7</text><animate attributeName="opacity" values="0.2;1;1;0.2" keyTimes="0;0.06;0.9;1" dur="9s" begin="1.2s" repeatCount="indefinite"></animate></g>
+<g><circle cx="38" cy="98" r="24" fill="#9fe0c9"></circle><text x="38" y="103" fill="#14211e">8</text><animate attributeName="opacity" values="0.2;1;1;0.2" keyTimes="0;0.06;0.9;1" dur="9s" begin="1.4s" repeatCount="indefinite"></animate></g>
+<g><circle cx="114" cy="98" r="24" fill="#9fe0c9"></circle><text x="114" y="103" fill="#14211e">9</text><animate attributeName="opacity" values="0.2;1;1;0.2" keyTimes="0;0.06;0.9;1" dur="9s" begin="1.6s" repeatCount="indefinite"></animate></g>
+<g><circle cx="190" cy="98" r="24" fill="#9fe0c9"></circle><text x="190" y="103" fill="#14211e">10</text><animate attributeName="opacity" values="0.2;1;1;0.2" keyTimes="0;0.06;0.9;1" dur="9s" begin="1.8s" repeatCount="indefinite"></animate></g>
+<g><circle cx="266" cy="98" r="24" fill="#9fe0c9"></circle><text x="266" y="103" fill="#14211e">11</text><animate attributeName="opacity" values="0.2;1;1;0.2" keyTimes="0;0.06;0.9;1" dur="9s" begin="2.0s" repeatCount="indefinite"></animate></g>
+<g><circle cx="342" cy="98" r="24" fill="#9fe0c9"></circle><text x="342" y="103" fill="#14211e">12</text><animate attributeName="opacity" values="0.2;1;1;0.2" keyTimes="0;0.06;0.9;1" dur="9s" begin="2.2s" repeatCount="indefinite"></animate></g>
+<g><circle cx="418" cy="98" r="24" fill="#9fe0c9"></circle><text x="418" y="103" fill="#14211e">13</text><animate attributeName="opacity" values="0.2;1;1;0.2" keyTimes="0;0.06;0.9;1" dur="9s" begin="2.4s" repeatCount="indefinite"></animate></g>
+<g><circle cx="494" cy="98" r="24" fill="#9fe0c9"></circle><text x="494" y="103" fill="#14211e">14</text><animate attributeName="opacity" values="0.2;1;1;0.2" keyTimes="0;0.06;0.9;1" dur="9s" begin="2.6s" repeatCount="indefinite"></animate></g>
+<g><circle cx="38" cy="162" r="24" fill="#2b6b5c"></circle><text x="38" y="167" fill="#fff">15</text><animate attributeName="opacity" values="0.2;1;1;0.2" keyTimes="0;0.06;0.9;1" dur="9s" begin="2.8s" repeatCount="indefinite"></animate></g>
+<g><circle cx="114" cy="162" r="24" fill="#2b6b5c"></circle><text x="114" y="167" fill="#fff">16</text><animate attributeName="opacity" values="0.2;1;1;0.2" keyTimes="0;0.06;0.9;1" dur="9s" begin="3.0s" repeatCount="indefinite"></animate></g>
+<g><circle cx="190" cy="162" r="24" fill="#2b6b5c"></circle><text x="190" y="167" fill="#fff">17</text><animate attributeName="opacity" values="0.2;1;1;0.2" keyTimes="0;0.06;0.9;1" dur="9s" begin="3.2s" repeatCount="indefinite"></animate></g>
+<g><circle cx="266" cy="162" r="24" fill="#2b6b5c"></circle><text x="266" y="167" fill="#fff">18</text><animate attributeName="opacity" values="0.2;1;1;0.2" keyTimes="0;0.06;0.9;1" dur="9s" begin="3.4s" repeatCount="indefinite"></animate></g>
+<g><circle cx="342" cy="162" r="24" fill="#2b6b5c"></circle><text x="342" y="167" fill="#fff">19</text><animate attributeName="opacity" values="0.2;1;1;0.2" keyTimes="0;0.06;0.9;1" dur="9s" begin="3.6s" repeatCount="indefinite"></animate></g>
+<g><circle cx="418" cy="162" r="24" fill="#2b6b5c"></circle><text x="418" y="167" fill="#fff">20</text><animate attributeName="opacity" values="0.2;1;1;0.2" keyTimes="0;0.06;0.9;1" dur="9s" begin="3.8s" repeatCount="indefinite"></animate></g>
+<g><circle cx="494" cy="162" r="24" fill="#2b6b5c"></circle><text x="494" y="167" fill="#fff">21</text><animate attributeName="opacity" values="0.2;1;1;0.2" keyTimes="0;0.06;0.9;1" dur="9s" begin="4.0s" repeatCount="indefinite"></animate></g>
+<g><circle cx="38" cy="226" r="24" fill="#2b6b5c"></circle><text x="38" y="231" fill="#fff">22</text><animate attributeName="opacity" values="0.2;1;1;0.2" keyTimes="0;0.06;0.9;1" dur="9s" begin="4.2s" repeatCount="indefinite"></animate></g>
+<g><circle cx="114" cy="226" r="24" fill="#2b6b5c"></circle><text x="114" y="231" fill="#fff">23</text><animate attributeName="opacity" values="0.2;1;1;0.2" keyTimes="0;0.06;0.9;1" dur="9s" begin="4.4s" repeatCount="indefinite"></animate></g>
+<g><circle cx="190" cy="226" r="24" fill="#2b6b5c"></circle><text x="190" y="231" fill="#fff">24</text><animate attributeName="opacity" values="0.2;1;1;0.2" keyTimes="0;0.06;0.9;1" dur="9s" begin="4.6s" repeatCount="indefinite"></animate></g>
+<g><circle cx="266" cy="226" r="24" fill="#2b6b5c"></circle><text x="266" y="231" fill="#fff">25</text><animate attributeName="opacity" values="0.2;1;1;0.2" keyTimes="0;0.06;0.9;1" dur="9s" begin="4.8s" repeatCount="indefinite"></animate></g>
+<g><circle cx="342" cy="226" r="24" fill="#2b6b5c"></circle><text x="342" y="231" fill="#fff">26</text><animate attributeName="opacity" values="0.2;1;1;0.2" keyTimes="0;0.06;0.9;1" dur="9s" begin="5.0s" repeatCount="indefinite"></animate></g>
+<g><circle cx="418" cy="226" r="24" fill="#2b6b5c"></circle><text x="418" y="231" fill="#fff">27</text><animate attributeName="opacity" values="0.2;1;1;0.2" keyTimes="0;0.06;0.9;1" dur="9s" begin="5.2s" repeatCount="indefinite"></animate></g>
+<g><circle cx="494" cy="226" r="24" fill="#14211e"></circle><text x="494" y="231" fill="#f6f4f0">28</text><animate attributeName="opacity" values="0.2;1;1;0.2" keyTimes="0;0.06;0.9;1" dur="9s" begin="5.4s" repeatCount="indefinite"></animate></g>
+</g>
+<g font-family="Lexend, sans-serif" font-size="15"><circle cx="12" cy="296" r="8" fill="#d62828"></circle><text x="30" y="301" fill="#14211e"><tspan font-weight="700">Days 2–6:</tspan> withdrawal usually peaks</text><circle cx="12" cy="328" r="8" fill="#9fe0c9"></circle><text x="30" y="333" fill="#14211e"><tspan font-weight="700">Days 7–14:</tspan> easing, but mood and sleep can lag</text><circle cx="12" cy="360" r="8" fill="#14211e"></circle><text x="30" y="365" fill="#14211e"><tspan font-weight="700">About day 28:</tspan> receptors about back to normal</text></g>
+</svg>
+<div class="steps">
+<div class="st"><span class="n">1</span><div><b>Set the end date before you start.</b><span>A week, two weeks, a month: your call. Deciding up front means you're not renegotiating every night.</span></div></div>
+<div class="st"><span class="n">2</span><div><b>Make it inconvenient to use.</b><span>Keep it out of reach, throw it out, or lock it away.</span></div></div>
+<div class="st"><span class="n">3</span><div><b>Keep the time, swap the thing.</b><span>The 10 p.m. sesh becomes a 10 p.m. shower, walk or show.</span></div></div>
+</div>
+<div class="rows">
+<a class="row" href="https://www.westfield.ma.edu/student-life/fitness-centers/ely-fitness-center">
+<svg viewBox="0 0 104 104" aria-hidden="true"><line x1="10" y1="96" x2="94" y2="96" stroke="#e3e1ea" stroke-width="3"></line><g><animateTransform attributeName="transform" type="translate" values="0 34;0 0;0 34" dur="2s" repeatCount="indefinite"></animateTransform><rect x="24" y="40" width="56" height="8" rx="4" fill="#14211e"></rect><rect x="14" y="26" width="14" height="36" rx="4" fill="#2b6b5c"></rect><rect x="76" y="26" width="14" height="36" rx="4" fill="#2b6b5c"></rect></g></svg>
+<div><b>Fill the 10 p.m. slot</b><span>The Ely Fitness Center in the Campus Center has group fitness classes.</span><span class="go">Bring your Westfield ID →</span></div>
+</a>
+<a class="row" href="tel:8003275050">
+<svg viewBox="0 0 104 104" aria-hidden="true"><g><animateTransform attributeName="transform" type="rotate" values="0 50 54;-10 50 54;10 50 54;-10 50 54;0 50 54;0 50 54" keyTimes="0;0.08;0.16;0.24;0.32;1" dur="2.5s" repeatCount="indefinite"></animateTransform><path d="M30 22 C22 24 16 32 18 42 C24 66 40 82 64 88 C74 90 82 84 84 76 L72 64 L60 70 C50 64 42 56 36 46 L42 34 Z" fill="#14211e"></path></g><path d="M64 24 A18 18 0 0 1 80 40 M64 10 A32 32 0 0 1 94 40" fill="none" stroke="#2b6b5c" stroke-width="4" stroke-linecap="round"></path></svg>
+<div><b>MA Substance Use Helpline</b><span>Free and confidential, if you'd rather talk to someone off campus.</span><span class="go">800-327-5050 →</span></div>
+</a>
+</div>
+</div>
+
+<div class="sec">
+<span class="lab">Not ready for a full break?</span>
+<h2>Turn it down instead.</h2>
+<svg class="g" viewBox="0 0 532 296" role="img" aria-label="A graph of usage going down and to the right across four steps: nothing before 5, weekends only, flower not pens, full t-break">
+<line x1="50" y1="24" x2="50" y2="236" stroke="#14211e" stroke-width="2.5"></line>
+<line x1="50" y1="236" x2="512" y2="236" stroke="#14211e" stroke-width="2.5"></line>
+<path d="M44 34 L50 22 L56 34" fill="none" stroke="#14211e" stroke-width="2.5" stroke-linejoin="round"></path>
+<text x="20" y="130" text-anchor="middle" transform="rotate(-90 20 130)" font-family="Lexend, sans-serif" font-size="14" font-weight="700" fill="#14211e">Usage</text>
+<g stroke="#e3e1ea" stroke-width="1.5" stroke-dasharray="4 6"><line x1="110" y1="62" x2="110" y2="236"></line><line x1="230" y1="112" x2="230" y2="236"></line><line x1="350" y1="162" x2="350" y2="236"></line><line x1="470" y1="214" x2="470" y2="236"></line></g>
+<path d="M110 62 L230 112 L350 162 L470 214" fill="none" stroke="#2b6b5c" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100"><animate attributeName="stroke-dashoffset" values="100;100;0;0;100" keyTimes="0;0.08;0.62;0.94;1" dur="8s" repeatCount="indefinite"></animate></path>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.08;0.11;0.94;1" dur="8s" repeatCount="indefinite"></animate><circle cx="110" cy="62" r="9" fill="#14211e"></circle></g><g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.25;0.28;0.94;1" dur="8s" repeatCount="indefinite"></animate><circle cx="230" cy="112" r="9" fill="#14211e"></circle></g><g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.42;0.45;0.94;1" dur="8s" repeatCount="indefinite"></animate><circle cx="350" cy="162" r="9" fill="#14211e"></circle></g><g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.59;0.62;0.94;1" dur="8s" repeatCount="indefinite"></animate><circle cx="470" cy="214" r="12" fill="#2b6b5c"></circle><circle cx="470" cy="214" r="12" fill="none" stroke="#2b6b5c" stroke-width="3"><animate attributeName="r" values="12;26" dur="1.6s" repeatCount="indefinite"></animate><animate attributeName="opacity" values="0.8;0" dur="1.6s" repeatCount="indefinite"></animate></circle></g>
+<g font-family="Lexend, sans-serif" font-size="13" font-weight="600" fill="#14211e" text-anchor="middle"><text x="110" y="264">Nothing</text><text x="110" y="282">before 5</text><text x="230" y="264">Weekends</text><text x="230" y="282">only</text><text x="350" y="264">Flower,</text><text x="350" y="282">not pens</text><text x="470" y="264">Full</text><text x="470" y="282">t-break</text></g>
+</svg>
+<p class="t">Your call. Pick one setting, try it for two weeks, and notice your sleep, mood and wallet.</p>
+</div>
+
+<div class="sec" style="border-bottom: 0">
+<div class="help">
+<img src="./assets/cb4b252a5950015e0194b6373ca462a6.jpg" alt="A student talking with a counselor">
+<div>
+<h2>Want backup for your break?</h2>
+<p>The Counseling Center can help you plan a break that sticks, and check in with you when days 2–6 hit. Reach out by phone or email.</p>
+<a class="cta" href="tel:4135725790">Call 413-572-5790</a>
+<a class="alt" href="mailto:counseling@westfield.ma.edu">Or email counseling@westfield.ma.edu →</a>
+</div>
+</div>
+<p class="more">Curious where you're at? Try the private <a href="https://www.westfield.ma.edu/node/2321">2-minute self-check</a>. Up late with cravings? <a href="https://www.talkcampus.com/sign-up">TalkCampus</a> is there 24/7.</p>
+<div class="crisis">Need someone right now? Call or text <b>988</b>. MA Substance Use Helpline: <b>800-327-5050</b>. Campus police after hours: <b>413-572-5262</b>.</div>
+</div>
+
+<div class="foot">Westfield State Counseling Center · Scanlon Hall, 2nd floor · Mon–Fri, 9–5<br>Westfield State University · 577 Western Ave, Westfield, MA 01086<br><a href="https://www.westfield.ma.edu/node/2321">Substance use resources</a> · <a href="https://www.instagram.com/reachoutwsu/">@reachoutwsu</a> · <a href="#unsubscribe">Unsubscribe</a>
+<p class="fine">Sources: D'Souza et al., Biological Psychiatry: CNNI (2015); Hirvonen et al., Molecular Psychiatry (2012); Connor et al., Addiction (2022); Budney et al., Journal of Abnormal Psychology (2003) and American Journal of Psychiatry (2004); Bahji et al., JAMA Network Open (2020); Petrilli et al., Lancet Psychiatry (2022); NPR (2025). The receptor graphic illustrates those findings. Video by an independent creator, shared with his permission. Counseling is free for full-time day students and confidential except in an immediate safety concern. Clicks, self-check scores and reach-out requests are never used for discipline.</p></div>
+</div>
+</body>
+</html>

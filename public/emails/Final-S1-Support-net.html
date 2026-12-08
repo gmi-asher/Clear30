@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=600">
+<title>Your campus support net</title>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#2b6b5c}a:hover{color:#14211e}
+.wrap{width:600px;min-height:4600px;box-sizing:border-box;background:#f6f4f0;font-family:Lexend,system-ui,sans-serif;color:#14211e;padding:36px 34px 40px}
+.top{display:flex;justify-content:space-between;align-items:center;font-size:15px;color:#62667a;padding-bottom:22px;border-bottom:1px solid #dedbe6}
+.top b{font-weight:600;font-size:16px;color:#14211e}
+.sec{padding:44px 0;border-bottom:1px solid #dedbe6}
+.lab{display:block;font-size:21px;line-height:1.25;font-weight:700;letter-spacing:-.01em;color:#2b6b5c}
+.lab + h2{margin-top:10px}
+.has-hero .top{margin:-30px -34px 0;padding:22px 34px;background:#2b6b5c;color:#cfe9df;border-bottom:1px solid #3f7d6e}
+.has-hero .top b{color:#fff}
+.sec.hero{margin:0 -34px;padding:32px 34px 40px;background:#2b6b5c;border-bottom:0}
+.hero .lab{color:#9fe0c9}.hero h1,.hero h2{color:#fff}.hero h1 em,.hero h2 em{color:#9fe0c9}
+.hero .lead,.hero p.t{color:#dcefe8}.hero p.t b{color:#fff}.hero .src{color:#a9d3c6}.hero a{color:#9fe0c9}
+.hero .b.r{background:#9fe0c9;color:#14211e}
+.hero .row{border-top-color:#3f7d6e;color:#fff}.hero .row span{color:#dcefe8}
+h1{margin:14px 0 0;font-size:52px;line-height:1.02;font-weight:700;letter-spacing:-.015em}
+h1 em,h2 em{font-style:normal;color:#2b6b5c}
+h2{margin:8px 0 0;font-size:36px;line-height:1.08;font-weight:700;letter-spacing:-.015em}
+.lead{margin:18px 0 0;font-size:18px;line-height:1.55;color:#3d4152}
+p.t{margin:20px 0 0;font-size:17px;line-height:1.55;color:#3d4152}
+p.t b{color:#14211e}
+.src{display:block;margin-top:10px;font-size:12px;color:#8e91a0}
+svg.g{display:block;width:100%;height:auto;margin-top:26px}
+.photo{display:block;width:100%;height:300px;object-fit:cover;border-radius:24px;margin-top:26px}
+.chat{margin-top:26px;display:flex;flex-direction:column;gap:8px}
+.b{max-width:80%;padding:12px 16px;border-radius:20px;font-size:16px;line-height:1.4;opacity:1;animation:in 11s ease-out infinite}
+.b.l{align-self:flex-start;background:#fff;border:1px solid #e3e1ea;border-bottom-left-radius:6px}
+.b.r{align-self:flex-end;background:#2b6b5c;color:#fff;border-bottom-right-radius:6px}
+.steps{margin-top:28px;display:flex;flex-direction:column}
+.st{display:grid;grid-template-columns:56px minmax(0,1fr);gap:12px;padding:16px 0;border-top:1px solid #e3e1ea}
+.st .n{font-size:38px;line-height:1;font-weight:700;color:#2b6b5c}
+.st b,.row b{display:block;font-size:19px;line-height:1.25;font-weight:600}
+.st span,.row span{display:block;margin-top:3px;font-size:15px;line-height:1.5;color:#4a4e60}
+.rows{margin-top:24px}
+.sec:not(.hero) > .rows:last-child,.sec:not(.hero) > .steps:last-child,.sec:not(.hero) > .row:last-child{margin-bottom:-44px}
+.row{display:grid;grid-template-columns:104px minmax(0,1fr);gap:20px;align-items:center;padding:16px 0;border-top:1px solid #e3e1ea;text-decoration:none;color:#14211e}
+.row svg{display:block;width:104px;height:104px}
+.row .go{color:#2b6b5c;font-weight:600}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:26px}
+.cols h3{margin:0;font-size:18px;line-height:1.3;font-weight:700}
+.ln{margin-top:8px}
+.ln div{padding:10px 0;border-top:1px solid #e3e1ea;font-size:15px;line-height:1.4;color:#3d4152}
+.ln div b{color:#14211e;font-weight:600}
+.big{font-size:20px;line-height:1.5;color:#3d4152;margin-top:22px}
+.big b{color:#14211e}
+.help{display:grid;grid-template-columns:190px minmax(0,1fr);gap:22px;align-items:center;margin-top:4px}
+.help img{width:190px;height:220px;object-fit:cover;border-radius:20px;display:block}
+.help h2{font-size:30px}
+.help p{margin:10px 0 16px;font-size:16px;line-height:1.5;color:#3d4152}
+a.cta{display:inline-flex;align-items:center;min-height:50px;padding:0 22px;border-radius:999px;background:#14211e;color:#f6f4f0;font-weight:600;font-size:16px;text-decoration:none}
+a.cta:hover{background:#2b6b5c;color:#fff}
+.help .alt{display:block;margin-top:12px;font-size:14px;font-weight:600}
+.more{margin-top:28px;font-size:15px;line-height:1.7;color:#3d4152}
+.more a{font-weight:600}
+.crisis{margin-top:30px;padding-top:22px;border-top:1px solid #dedbe6;font-size:15px;line-height:1.6;color:#3d4152}
+.crisis b{color:#14211e}
+.foot{margin-top:26px;font-size:12px;line-height:1.6;color:#8e91a0;text-align:center}
+.foot a{color:#8e91a0}
+.fine{margin:10px 0 0;font-size:11px;line-height:1.55;text-align:left}
+@keyframes in{0%{opacity:.3;transform:translateY(8px)}6%{opacity:1;transform:translateY(0)}100%{opacity:1}}
+
+.rows.sm{margin-top:14px}.rows.sm .row{grid-template-columns:76px minmax(0,1fr);gap:18px;padding:14px 0}.rows.sm .row svg{width:76px;height:76px}.rows.sm .row b{font-size:18px}</style>
+</head>
+<body>
+<div class="wrap has-hero">
+<div style="margin: -36px -34px 30px; padding: 18px 34px 22px; background: #e9e6df; border-bottom: 1px solid #dedbe6">
+<div style="font-size: 11px; font-weight: 600; color: #8e91a0">Inbox options · Westfield picks the sender</div>
+<div style="margin-top: 12px; font-size: 14px; font-weight: 700; color: #2b6b5c">If the Counseling Center sends it</div>
+<div style="display: grid; grid-template-columns: 84px minmax(0, 1fr); gap: 6px 12px; margin-top: 8px; font-size: 14px; line-height: 1.4">
+<span style="color: #8e91a0; font-weight: 600">From</span><span style="color: #3d4152">Westfield State Counseling Center</span>
+<span style="color: #8e91a0; font-weight: 600">Subject 1</span><span style="color: #14211e; font-weight: 700; font-size: 16px">Your campus support net, all in one place</span>
+<span style="color: #8e91a0; font-weight: 600">Subject 2</span><span style="color: #14211e; font-weight: 700; font-size: 16px">Save this one: campus support</span>
+<span style="color: #8e91a0; font-weight: 600">Preview</span><span style="color: #62667a">From feeling a bit overwhelmed to needing help now, here are all the resources at your disposal.</span>
+</div>
+<div style="margin-top: 16px; padding-top: 14px; border-top: 1px solid #d6d2c8; font-size: 14px; font-weight: 700; color: #2b6b5c">If Clear30 sends it</div>
+<div style="display: grid; grid-template-columns: 84px minmax(0, 1fr); gap: 6px 12px; margin-top: 8px; font-size: 14px; line-height: 1.4">
+<span style="color: #8e91a0; font-weight: 600">From</span><span style="color: #3d4152">Clear30</span>
+<span style="color: #8e91a0; font-weight: 600">Subject 1</span><span style="color: #14211e; font-weight: 700; font-size: 16px">Every campus resource, one email</span>
+<span style="color: #8e91a0; font-weight: 600">Subject 2</span><span style="color: #14211e; font-weight: 700; font-size: 16px">Bookmark this before you need it</span>
+<span style="color: #8e91a0; font-weight: 600">Preview</span><span style="color: #62667a">From a rough week to needing help now, here's where to go.</span>
+</div>
+</div>
+<div class="top"><b>Westfield State Counseling Center</b><span>Save this one</span></div>
+<div class="sec hero">
+<span class="lab">Everything, in one place</span>
+<h1>Your campus <em>support net.</em></h1>
+<p class="lead">Everything on campus, from "kind of overwhelmed" to "I need someone right now." Save this one.</p>
+<svg class="g" viewBox="0 0 532 290" role="img" aria-label="Four rings, one inside the other: on your own time, build skills, talk to a professional, and right now at the center">
+<g fill="none" stroke-width="22">
+<circle cx="145" cy="145" r="128" stroke="#9fe0c9" opacity="0.45"></circle>
+<circle cx="145" cy="145" r="94" stroke="#9fe0c9" opacity="0.8"></circle>
+<circle cx="145" cy="145" r="60" stroke="#9fe0c9"></circle>
+</g>
+<circle cx="145" cy="145" r="30" fill="#1f8fd6"></circle>
+<circle cx="145" cy="145" r="30" fill="none" stroke="#1f8fd6" stroke-width="3"><animate attributeName="r" values="30;140" dur="3s" repeatCount="indefinite"></animate><animate attributeName="opacity" values="0.9;0" dur="3s" repeatCount="indefinite"></animate></circle>
+<circle cx="145" cy="145" r="30" fill="none" stroke="#1f8fd6" stroke-width="3"><animate attributeName="r" values="30;140" dur="3s" begin="1.5s" repeatCount="indefinite"></animate><animate attributeName="opacity" values="0.9;0" dur="3s" begin="1.5s" repeatCount="indefinite"></animate></circle>
+<g stroke="#4f8778" stroke-width="2"><line x1="270" y1="40" x2="300" y2="40"></line><line x1="236" y1="110" x2="300" y2="110"></line><line x1="204" y1="170" x2="300" y2="180"></line><line x1="172" y1="150" x2="300" y2="250"></line></g>
+<g font-family="Lexend, sans-serif">
+<text x="310" y="36" font-size="17" font-weight="700" fill="#ffffff">On your own time</text><text x="310" y="56" font-size="13" fill="#d4ebe3">No appointment</text>
+<text x="310" y="106" font-size="17" font-weight="700" fill="#ffffff">Build skills</text><text x="310" y="126" font-size="13" fill="#d4ebe3">Free, one-on-one</text>
+<text x="310" y="176" font-size="17" font-weight="700" fill="#9fe0c9">Talk to a professional</text><text x="310" y="196" font-size="13" fill="#d4ebe3">Free, confidential</text>
+<text x="310" y="246" font-size="17" font-weight="700" fill="#a8dcff">Right now</text><text x="310" y="266" font-size="13" fill="#d4ebe3">Save these numbers</text>
+</g>
+</svg>
+<p class="t">Start wherever feels right. You don't need a referral to start counseling.</p>
+</div>
+
+<div class="sec">
+<div style="display: flex; align-items: center; gap: 14px"><svg viewBox="0 0 44 44" aria-hidden="true" style="display: block; width: 44px; height: 44px; flex: none"><circle cx="22" cy="22" r="20" fill="#2b6b5c"></circle><circle cx="22" cy="22" r="15" fill="#f6f4f0"></circle><circle cx="22" cy="22" r="15" fill="#f6f4f0"></circle><circle cx="22" cy="22" r="10" fill="#e3e1ea"></circle><circle cx="22" cy="22" r="5" fill="#f6f4f0"></circle></svg><span class="lab">On your own time</span></div>
+<div class="rows sm">
+<a class="row" href="https://www.talkcampus.com/sign-up">
+<svg viewBox="0 0 104 104" aria-hidden="true"><rect x="30" y="6" width="44" height="92" rx="10" fill="#14211e"></rect><rect x="35" y="16" width="34" height="70" rx="4" fill="#f6f4f0"></rect><g><rect x="39" y="22" width="22" height="10" rx="5" fill="#c9c6d6"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.9;1" dur="4s" repeatCount="indefinite"></animate></rect><rect x="43" y="38" width="22" height="10" rx="5" fill="#2b6b5c" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.3;0.4;0.9;1" dur="4s" repeatCount="indefinite"></animate></rect><rect x="39" y="54" width="22" height="10" rx="5" fill="#c9c6d6" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.55;0.65;0.9;1" dur="4s" repeatCount="indefinite"></animate></rect></g></svg>
+<div><b>TalkCampus app</b><span>Anonymous peer support plus a clinical helpline.</span><span class="go">24/7 · Sign up →</span></div>
+</a>
+<a class="row" href="https://www.westfield.ma.edu/student-life/counseling-center/bandana-project">
+<svg viewBox="0 0 104 104" aria-hidden="true"><g><animateTransform attributeName="transform" type="rotate" values="-6 52 30;6 52 30;-6 52 30" dur="2s" repeatCount="indefinite"></animateTransform><path d="M14 30 L90 30 L52 92 Z" fill="#2b6b5c"></path><path d="M14 30 L4 22 M90 30 L100 22" stroke="#2b6b5c" stroke-width="6" stroke-linecap="round"></path><g fill="#9fe0c9"><circle cx="40" cy="44" r="4"></circle><circle cx="64" cy="44" r="4"></circle><circle cx="52" cy="62" r="4"></circle></g></g></svg>
+<div><b>The Bandana Project</b><span>A green bandana on someone's bag means a trained student volunteer who's safe to talk to.</span><span class="go">Around campus →</span></div>
+</a>
+<a class="row" href="https://www.westfield.ma.edu/student-life/counseling-center/pet-therapy">
+<svg viewBox="0 0 104 104" aria-hidden="true"><ellipse cx="52" cy="58" rx="30" ry="28" fill="#a3a5b5"></ellipse><g><animateTransform attributeName="transform" type="rotate" values="0 26 40;-14 26 40;0 26 40" dur="1.2s" repeatCount="indefinite"></animateTransform><ellipse cx="22" cy="54" rx="10" ry="20" fill="#62667a"></ellipse></g><ellipse cx="82" cy="54" rx="10" ry="20" fill="#62667a"></ellipse><circle cx="42" cy="54" r="4" fill="#14211e"></circle><circle cx="62" cy="54" r="4" fill="#14211e"></circle><ellipse cx="52" cy="68" rx="7" ry="5" fill="#14211e"></ellipse><path d="M52 73 Q52 82 58 80" fill="#d62828"><animate attributeName="opacity" values="1;0;1" dur="1.2s" repeatCount="indefinite"></animate></path></svg>
+<div><b>Therapy dogs</b><span>On the quad, or inside Lammers Hall when it's cold.</span><span class="go">Visit times →</span></div>
+</a>
+<a class="row" href="https://www.instagram.com/reachoutwsu/">
+<svg viewBox="0 0 104 104" aria-hidden="true"><rect x="14" y="20" width="76" height="74" rx="10" fill="#fff" stroke="#14211e" stroke-width="4"></rect><path d="M14 30 A10 10 0 0 1 24 20 H80 A10 10 0 0 1 90 30 V42 H14 Z" fill="#2b6b5c"></path><g stroke="#14211e" stroke-width="5" stroke-linecap="round"><line x1="34" y1="12" x2="34" y2="26"></line><line x1="70" y1="12" x2="70" y2="26"></line></g><path d="M36 66 l10 10 l22 -22" fill="none" stroke="#2b6b5c" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100"><animate attributeName="stroke-dashoffset" values="100;0;0" keyTimes="0;0.4;1" dur="3s" repeatCount="indefinite"></animate></path></svg>
+<div><b>Fresh Check Day</b><span>A spring mental health fair on campus with therapy dogs, massages and info booths.</span><span class="go">Date on @reachoutwsu →</span></div>
+</a>
+</div>
+</div>
+
+<div class="sec">
+<div style="display: flex; align-items: center; gap: 14px"><svg viewBox="0 0 44 44" aria-hidden="true" style="display: block; width: 44px; height: 44px; flex: none"><circle cx="22" cy="22" r="20" fill="#e3e1ea"></circle><circle cx="22" cy="22" r="15" fill="#2b6b5c"></circle><circle cx="22" cy="22" r="10" fill="#f6f4f0"></circle><circle cx="22" cy="22" r="10" fill="#e3e1ea"></circle><circle cx="22" cy="22" r="5" fill="#f6f4f0"></circle></svg><span class="lab">Build skills</span></div>
+<div class="rows sm">
+<a class="row" href="https://www.westfield.ma.edu/student-life/counseling-center/wellness-services">
+<svg viewBox="0 0 104 104" aria-hidden="true"><circle cx="52" cy="52" r="46" fill="none" stroke="#e3e1ea" stroke-width="2"></circle><circle cx="52" cy="52" r="20" fill="#2b6b5c"><animate attributeName="r" values="18;42;42;18" keyTimes="0;0.4;0.55;1" dur="6s" repeatCount="indefinite"></animate><animate attributeName="opacity" values="0.95;0.5;0.5;0.95" keyTimes="0;0.4;0.55;1" dur="6s" repeatCount="indefinite"></animate></circle></svg>
+<div><b>Stress coaching</b><span>Four ~30-minute sessions with a trained intern: relaxation, mindfulness, reframing.</span><span class="go">Not therapy · Sign up →</span></div>
+</a>
+<a class="row" href="https://www.westfield.ma.edu/student-life/counseling-center/wellness-services">
+<svg viewBox="0 0 104 104" aria-hidden="true"><path d="M52 30 C 30 18, 12 34, 16 58 C 20 84, 40 96, 52 88 C 64 96, 84 84, 88 58 C 92 34, 74 18, 52 30 Z" fill="#2b6b5c"></path><path d="M52 30 Q54 16 64 10" fill="none" stroke="#14211e" stroke-width="4" stroke-linecap="round"></path><path d="M58 20 Q70 8 80 16 Q70 26 58 20 Z" fill="#9fe0c9"><animateTransform attributeName="transform" type="rotate" values="-8 58 20;8 58 20;-8 58 20" dur="2.4s" repeatCount="indefinite"></animateTransform></path></svg>
+<div><b>Nutrition consults</b><span>Free, confidential time with a nutritionist.</span><span class="go">Mondays →</span></div>
+</a>
+<a class="row" href="https://www.westfield.ma.edu/student-life/counseling-center/educational-workshops-and-presentations">
+<svg viewBox="0 0 104 104" aria-hidden="true"><rect x="14" y="10" width="76" height="50" rx="6" fill="#14211e"></rect><polyline points="24,48 40,36 54,42 78,22" fill="none" stroke="#9fe0c9" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100"><animate attributeName="stroke-dashoffset" values="100;0;0;100" keyTimes="0;0.4;0.9;1" dur="4s" repeatCount="indefinite"></animate></polyline><g fill="#2b6b5c"><circle cx="26" cy="76" r="8"></circle><rect x="16" y="86" width="20" height="14" rx="7"></rect><circle cx="52" cy="76" r="8"></circle><rect x="42" y="86" width="20" height="14" rx="7"></rect><circle cx="78" cy="76" r="8"></circle><rect x="68" y="86" width="20" height="14" rx="7"></rect></g></svg>
+<div><b>Workshops for your club or team</b><span>Stress, emotions, relationships, digital wellness.</span><span class="go">3 weeks' notice →</span></div>
+</a>
+</div>
+</div>
+
+<div class="sec">
+<div style="display: flex; align-items: center; gap: 14px"><svg viewBox="0 0 44 44" aria-hidden="true" style="display: block; width: 44px; height: 44px; flex: none"><circle cx="22" cy="22" r="20" fill="#e3e1ea"></circle><circle cx="22" cy="22" r="15" fill="#f6f4f0"></circle><circle cx="22" cy="22" r="10" fill="#2b6b5c"></circle><circle cx="22" cy="22" r="5" fill="#f6f4f0"></circle><circle cx="22" cy="22" r="5" fill="#f6f4f0"></circle></svg><span class="lab">Talk to a professional</span></div>
+<div class="rows sm">
+<a class="row" href="https://www.westfield.ma.edu/student-life/counseling-center/counseling-services">
+<svg viewBox="0 0 104 104" aria-hidden="true"><path d="M8 18 H64 Q72 18 72 26 V50 Q72 58 64 58 H28 L14 70 V58 H16 Q8 58 8 50 V26 Q8 18 16 18 Z" fill="#14211e"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="4s" repeatCount="indefinite"></animate></path><path d="M96 44 H44 Q36 44 36 52 V74 Q36 82 44 82 H78 L92 94 V82 Q96 82 96 74 V52 Q96 44 88 44 Z" fill="#2b6b5c" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.3;0.45;0.85;1" dur="4s" repeatCount="indefinite"></animate></path></svg>
+<div><b>Counseling</b><span>Stress, anxiety, low mood, grief, relationships, identity, or "not sure."</span><span class="go">No referral needed →</span></div>
+</a>
+<a class="row" href="tel:4135725790">
+<svg viewBox="0 0 104 104" aria-hidden="true"><defs><clipPath id="sd"><rect x="0" y="0" width="104" height="66"></rect></clipPath></defs><g clip-path="url(#sd)"><circle cx="52" cy="66" r="24" fill="#1f8fd6"><animate attributeName="cy" values="92;48;48;92" keyTimes="0;0.5;0.85;1" dur="4s" repeatCount="indefinite"></animate></circle></g><line x1="6" y1="66" x2="98" y2="66" stroke="#14211e" stroke-width="5" stroke-linecap="round"></line><text x="52" y="94" text-anchor="middle" font-family="Lexend, sans-serif" font-size="14" font-weight="700" fill="#14211e">Today</text></svg>
+<div><b>Same-day sessions</b><span>Call early in the morning and ask if one's open today.</span><span class="go">413-572-5790 →</span></div>
+</a>
+<a class="row" href="https://www.westfield.ma.edu/student-life/counseling-center/substance-abuse-information-prevention">
+<svg viewBox="0 0 104 104" aria-hidden="true"><rect x="22" y="14" width="60" height="80" rx="8" fill="#14211e"></rect><rect x="38" y="8" width="28" height="14" rx="5" fill="#2b6b5c"></rect><g stroke="#e3e1ea" stroke-width="5" stroke-linecap="round"><line x1="50" y1="40" x2="70" y2="40"></line><line x1="50" y1="58" x2="70" y2="58"></line><line x1="50" y1="76" x2="70" y2="76"></line></g><g fill="none" stroke="#9fe0c9" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M32 40 l4 4 l7 -8" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.1;0.15;0.9;1" dur="4s" repeatCount="indefinite"></animate></path><path d="M32 58 l4 4 l7 -8" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.3;0.35;0.9;1" dur="4s" repeatCount="indefinite"></animate></path><path d="M32 76 l4 4 l7 -8" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.5;0.55;0.9;1" dur="4s" repeatCount="indefinite"></animate></path></g></svg>
+<div><b>Substance-use support</b><span>Assessments and short-term support for alcohol or weed. No lecture.</span><span class="go">Confidential →</span></div>
+</a>
+<div class="row">
+<svg viewBox="0 0 104 104" aria-hidden="true"><g><animateTransform attributeName="transform" type="rotate" values="-35 52 52;-20 52 52;-35 52 52" dur="3s" repeatCount="indefinite"></animateTransform><rect x="20" y="36" width="64" height="32" rx="16" fill="#14211e"></rect><path d="M52 36 H68 A16 16 0 0 1 68 68 H52 Z" fill="#2b6b5c"></path><rect x="28" y="42" width="14" height="5" rx="2.5" fill="#ffffff" opacity="0.5"></rect></g></svg>
+<div><b>Psychiatric services</b><span>Wondering about medication? Your counselor can refer you.</span><span class="go">By referral</span></div>
+</div>
+</div>
+</div>
+
+<div class="sec">
+<div style="display: flex; align-items: center; gap: 14px"><svg viewBox="0 0 44 44" aria-hidden="true" style="display: block; width: 44px; height: 44px; flex: none"><circle cx="22" cy="22" r="20" fill="#e3e1ea"></circle><circle cx="22" cy="22" r="15" fill="#f6f4f0"></circle><circle cx="22" cy="22" r="10" fill="#e3e1ea"></circle><circle cx="22" cy="22" r="5" fill="#1f8fd6"></circle></svg><span class="lab" style="color: #0f6aa6">Right now</span></div>
+<svg class="g" viewBox="0 0 532 210" role="img" aria-label="Crisis numbers: 988 call or text, text HOME to 741741, 413-572-5790 weekdays, 413-572-5262 after hours"><g transform="translate(5 0)"><circle cx="30" cy="30" r="28" fill="none" stroke="#1f8fd6" stroke-width="3"><animate attributeName="r" values="26;34;26" dur="1.4s" repeatCount="indefinite"></animate><animate attributeName="opacity" values="0.8;0;0.8" dur="1.4s" repeatCount="indefinite"></animate></circle><circle cx="30" cy="30" r="26" fill="#1f8fd6"></circle><g><animateTransform attributeName="transform" type="rotate" values="0 30 30;-10 30 30;10 30 30;-10 30 30;0 30 30;0 30 30" keyTimes="0;0.1;0.2;0.3;0.4;1" dur="1.4s" repeatCount="indefinite"></animateTransform><path d="M20 17 C 17 17, 15 20, 16 24 C 18 33, 26 41, 35 44 C 39 45, 42 43, 42 40 L 42 37 C 42 35.5, 41 35, 40 34.5 L 35 33 C 33.5 32.5, 32.5 33, 32 34 C 27 32, 24 29, 22 24 C 23 23.5, 24 22.5, 23.5 21 L 22 17.5 C 21.6 17.2, 21 17, 20 17 Z" fill="#ffffff"></path></g></g><text x="76" y="40" font-family="Lexend, sans-serif" font-size="40" font-weight="700" fill="#0f6aa6">988</text><text x="76" y="62" font-family="Lexend, sans-serif" font-size="13" fill="#62667a">Call or text, any time,</text><text x="76" y="79" font-family="Lexend, sans-serif" font-size="13" fill="#62667a">anywhere in the US</text><g transform="translate(276 0)"><path d="M4 8 H56 Q60 8 60 12 V40 Q60 44 56 44 H22 L10 54 V44 H8 Q4 44 4 40 V12 Q4 8 8 8 Z" fill="#14211e"></path><circle cx="20" cy="26" r="4" fill="#ffffff"><animate attributeName="opacity" values="0.25;1;0.25" dur="1.2s" begin="0s" repeatCount="indefinite"></animate></circle><circle cx="32" cy="26" r="4" fill="#ffffff"><animate attributeName="opacity" values="0.25;1;0.25" dur="1.2s" begin="0.2s" repeatCount="indefinite"></animate></circle><circle cx="44" cy="26" r="4" fill="#ffffff"><animate attributeName="opacity" values="0.25;1;0.25" dur="1.2s" begin="0.4s" repeatCount="indefinite"></animate></circle></g><text x="352" y="40" font-family="Lexend, sans-serif" font-size="40" font-weight="700" fill="#14211e">741741</text><text x="352" y="62" font-family="Lexend, sans-serif" font-size="13" fill="#62667a">Text HOME, any time</text><line x1="0" y1="104" x2="532" y2="104" stroke="#e3e1ea" stroke-width="2"></line><g transform="translate(0 124)"><circle cx="30" cy="30" r="26" fill="#2b6b5c"></circle><circle cx="30" cy="30" r="20" fill="#ffffff"></circle><line x1="30" y1="30" x2="30" y2="18" stroke="#14211e" stroke-width="4" stroke-linecap="round"></line><line x1="30" y1="30" x2="40" y2="30" stroke="#2b6b5c" stroke-width="3" stroke-linecap="round"><animateTransform attributeName="transform" type="rotate" values="0 30 30;360 30 30" dur="6s" repeatCount="indefinite"></animateTransform></line><circle cx="30" cy="30" r="3" fill="#14211e"></circle></g><text x="76" y="164" font-family="Lexend, sans-serif" font-size="23" font-weight="700" fill="#14211e">413-572-5790</text><text x="76" y="186" font-family="Lexend, sans-serif" font-size="13" fill="#62667a">Counseling Center,</text><text x="76" y="203" font-family="Lexend, sans-serif" font-size="13" fill="#62667a">weekdays 9–5</text><g transform="translate(276 124)"><path d="M38 6 A26 26 0 1 0 56 42 A20 20 0 1 1 38 6 Z" fill="#14211e"></path><path d="M50 10 l2 5 l5 2 l-5 2 l-2 5 l-2 -5 l-5 -2 l5 -2 Z" fill="#1f8fd6"><animate attributeName="opacity" values="1;0.2;1" dur="1.8s" repeatCount="indefinite"></animate></path></g><text x="352" y="164" font-family="Lexend, sans-serif" font-size="23" font-weight="700" fill="#14211e">413-572-5262</text><text x="352" y="186" font-family="Lexend, sans-serif" font-size="13" fill="#62667a">After hours:</text><text x="352" y="203" font-family="Lexend, sans-serif" font-size="13" fill="#62667a">University Police</text></svg>
+</div>
+
+<div class="sec">
+<span class="lab">Also on your side</span>
+<div class="rows sm">
+<a class="row" href="tel:4135725415">
+<svg viewBox="0 0 104 104" aria-hidden="true"><circle cx="52" cy="46" r="34" fill="#2b6b5c"></circle><path d="M45 26 H59 V39 H72 V53 H59 V66 H45 V53 H32 V39 H45 Z" fill="#ffffff"></path><polyline points="6,94 34,94 42,82 52,100 60,88 98,88" fill="none" stroke="#14211e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100"><animate attributeName="stroke-dashoffset" values="100;0;0" keyTimes="0;0.5;1" dur="2.5s" repeatCount="indefinite"></animate></polyline></svg>
+<div><b>Health Services</b><span>Sleep, headaches, stomach stuff. Walk-ins 8:30–10 a.m.</span><span class="go">413-572-5415 →</span></div>
+</a>
+<a class="row" href="https://www.westfield.ma.edu/offices/common-goods">
+<svg viewBox="0 0 104 104" aria-hidden="true"><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -7;0 0" dur="2.4s" repeatCount="indefinite"></animateTransform><circle cx="40" cy="34" r="12" fill="#9fe0c9"></circle><rect x="56" y="12" width="13" height="36" rx="6.5" fill="#4f8778" transform="rotate(14 62 30)"></rect></g><path d="M18 40 H86 L79 94 H25 Z" fill="#2b6b5c"></path><path d="M38 54 Q52 64 66 54" fill="none" stroke="#9fe0c9" stroke-width="4" stroke-linecap="round"></path></svg>
+<div><b>Common Goods food pantry</b><span>Free food and personal care items for students. Take what you need, every week if you want.</span><span class="go">487 Western Ave · Tue and Wed 12–4, Fri 1–3 →</span></div>
+</a>
+<a class="row" href="https://www.westfield.ma.edu/academics/academic-support/course-achievement">
+<svg viewBox="0 0 104 104" aria-hidden="true"><path d="M52 30 C 40 22, 22 22, 10 26 V 86 C 22 82, 40 82, 52 90 Z" fill="#2b6b5c"></path><path d="M52 30 C 64 22, 82 22, 94 26 V 86 C 82 82, 64 82, 52 90 Z" fill="#14211e"></path><g stroke="#ffffff" stroke-width="3" stroke-linecap="round" opacity="0.6"><line x1="62" y1="40" x2="84" y2="37"></line><line x1="62" y1="52" x2="84" y2="49"></line><line x1="62" y1="64" x2="78" y2="62"></line></g><g><animateTransform attributeName="transform" type="translate" values="0 0;6 4;0 0" dur="2s" repeatCount="indefinite"></animateTransform><path d="M30 70 L 74 14 L 84 22 L 40 78 L 26 82 Z" fill="#1f8fd6"></path><path d="M26 82 L30 70 L40 78 Z" fill="#14211e"></path></g></svg>
+<div><b>Tutoring Center</b><span>Free tutoring and success coaching when coursework piles up.</span><span class="go">Parenzo 150 · Drop-ins Mon–Fri, 10–3 →</span></div>
+</a>
+<a class="row" href="https://www.westfield.ma.edu/academics/academic-support/banacos-academic-center">
+<svg viewBox="0 0 104 104" aria-hidden="true"><circle cx="52" cy="40" r="30" fill="#9fe0c9" opacity="0.35"><animate attributeName="r" values="26;34;26" dur="2s" repeatCount="indefinite"></animate><animate attributeName="opacity" values="0.15;0.45;0.15" dur="2s" repeatCount="indefinite"></animate></circle><path d="M52 14 C 36 14, 28 26, 28 38 C 28 50, 38 56, 40 66 H64 C 66 56, 76 50, 76 38 C 76 26, 68 14, 52 14 Z" fill="#2b6b5c"></path><rect x="40" y="70" width="24" height="8" rx="3" fill="#14211e"></rect><rect x="42" y="82" width="20" height="8" rx="3" fill="#14211e"></rect><path d="M46 52 L52 40 L58 52" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+<div><b>Banacos Academic Center</b><span>One-on-one support for first-years with ADHD or learning disorders.</span><span class="go">First-years →</span></div>
+</a>
+<a class="row" href="https://www.westfield.ma.edu/academics/academic-support/trio-student-support-services-program">
+<svg viewBox="0 0 104 104" aria-hidden="true"><g fill="#14211e"><circle cx="22" cy="44" r="11"></circle><rect x="10" y="58" width="24" height="34" rx="11"></rect><circle cx="82" cy="44" r="11"></circle><rect x="70" y="58" width="24" height="34" rx="11"></rect></g><g fill="#2b6b5c"><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="1.6s" repeatCount="indefinite"></animateTransform><circle cx="52" cy="32" r="13"></circle><rect x="38" y="48" width="28" height="44" rx="13"></rect></g></svg>
+<div><b>TRIO</b><span>For first-generation, low-income and disabled students.</span><span class="go">If eligible →</span></div>
+</a>
+<a class="row" href="https://www.westfield.ma.edu/offices/student-affairs/office-dean-students">
+<svg viewBox="0 0 104 104" aria-hidden="true"><path d="M10 34 L52 10 L94 34 Z" fill="#2b6b5c"></path><rect x="12" y="34" width="80" height="8" fill="#14211e"></rect><g fill="#14211e"><rect x="18" y="46" width="10" height="36"></rect><rect x="38" y="46" width="10" height="36"></rect><rect x="56" y="46" width="10" height="36"></rect><rect x="76" y="46" width="10" height="36"></rect></g><rect x="8" y="84" width="88" height="10" rx="3" fill="#2b6b5c"></rect><circle cx="52" cy="25" r="4" fill="#ffffff"><animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"></animate></circle></svg>
+<div><b>Dean of Students</b><span>When life outside class is affecting class.</span><span class="go">All students →</span></div>
+</a>
+</div>
+</div>
+
+<div class="sec" style="border-bottom: 0">
+<div class="help">
+<img src="./assets/cb4b252a5950015e0194b6373ca462a6.jpg" alt="A student talking with a counselor in a counseling office">
+<div>
+<h2>Not sure where to start? Start here.</h2>
+<p>Can't tell which layer fits? Reach out to the Counseling Center. They'll help you figure out what makes sense, even if the answer is somewhere else on this list.</p>
+<a class="cta" href="tel:4135725790">Call 413-572-5790</a>
+<a class="alt" href="mailto:counseling@westfield.ma.edu">Or email counseling@westfield.ma.edu →</a>
+</div>
+</div>
+<p class="more">Screenshot this email, or star it. Future you will thank you.</p>
+<div class="crisis">Need someone right now? Call or text <b>988</b>, or text HOME to <b>741741</b>. Weekdays 9–5, call us at <b>413-572-5790</b>. After hours on campus, University Police: <b>413-572-5262</b>.</div>
+</div>
+<div class="foot">Westfield State Counseling Center · Scanlon Hall, 2nd floor · Mon–Fri, 9–5<br>Westfield State University · 577 Western Ave, Westfield, MA 01086<br><a href="https://www.westfield.ma.edu/student-life/counseling-center">Counseling Center</a> · <a href="https://www.instagram.com/reachoutwsu/">@reachoutwsu</a> · <a href="#unsubscribe">Unsubscribe</a>
+<p class="fine">Counseling is free for full-time day students; graduate and continuing education students can get consultation and referrals. Sessions are confidential except in an immediate safety concern. Clicks, self-check scores and reach-out requests are never used for discipline.</p></div>
+</div>
+</body>
+</html>

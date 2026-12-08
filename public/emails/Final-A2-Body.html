@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=600">
+<title>Your body carries stress, too</title>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#2b6b5c}a:hover{color:#14211e}
+.wrap{width:600px;min-height:3450px;box-sizing:border-box;background:#f6f4f0;font-family:Lexend,system-ui,sans-serif;color:#14211e;padding:36px 34px 40px}
+.top{display:flex;justify-content:space-between;align-items:center;font-size:15px;color:#62667a;padding-bottom:22px;border-bottom:1px solid #dedbe6}
+.top b{font-weight:600;font-size:16px;color:#14211e}
+.sec{padding:44px 0;border-bottom:1px solid #dedbe6}
+.lab{display:block;font-size:21px;line-height:1.25;font-weight:700;letter-spacing:-.01em;color:#2b6b5c}
+.lab + h2{margin-top:10px}
+.has-hero .top{margin:-30px -34px 0;padding:22px 34px;background:#2b6b5c;color:#cfe9df;border-bottom:1px solid #3f7d6e}
+.has-hero .top b{color:#fff}
+.sec.hero{margin:0 -34px;padding:32px 34px 40px;background:#2b6b5c;border-bottom:0}
+.hero .lab{color:#9fe0c9}.hero h1,.hero h2{color:#fff}.hero h1 em,.hero h2 em{color:#9fe0c9}
+.hero .lead,.hero p.t{color:#dcefe8}.hero p.t b{color:#fff}.hero .src{color:#a9d3c6}.hero a{color:#9fe0c9}
+.hero .b.r{background:#9fe0c9;color:#14211e}
+.hero .row{border-top-color:#3f7d6e;color:#fff}.hero .row span{color:#dcefe8}
+h1{margin:14px 0 0;font-size:52px;line-height:1.02;font-weight:700;letter-spacing:-.015em}
+h1 em,h2 em{font-style:normal;color:#2b6b5c}
+h2{margin:8px 0 0;font-size:36px;line-height:1.08;font-weight:700;letter-spacing:-.015em}
+.lead{margin:18px 0 0;font-size:18px;line-height:1.55;color:#3d4152}
+p.t{margin:20px 0 0;font-size:17px;line-height:1.55;color:#3d4152}
+p.t b{color:#14211e}
+.src{display:block;margin-top:10px;font-size:12px;color:#8e91a0}
+svg.g{display:block;width:100%;height:auto;margin-top:26px}
+.photo{display:block;width:100%;height:300px;object-fit:cover;border-radius:24px;margin-top:26px}
+.chat{margin-top:26px;display:flex;flex-direction:column;gap:8px}
+.b{max-width:80%;padding:12px 16px;border-radius:20px;font-size:16px;line-height:1.4;opacity:1;animation:in 11s ease-out infinite}
+.b.l{align-self:flex-start;background:#fff;border:1px solid #e3e1ea;border-bottom-left-radius:6px}
+.b.r{align-self:flex-end;background:#2b6b5c;color:#fff;border-bottom-right-radius:6px}
+.steps{margin-top:28px;display:flex;flex-direction:column}
+.st{display:grid;grid-template-columns:56px minmax(0,1fr);gap:12px;padding:16px 0;border-top:1px solid #e3e1ea}
+.st .n{font-size:38px;line-height:1;font-weight:700;color:#2b6b5c}
+.st b,.row b{display:block;font-size:19px;line-height:1.25;font-weight:600}
+.st span,.row span{display:block;margin-top:3px;font-size:15px;line-height:1.5;color:#4a4e60}
+.rows{margin-top:24px}
+.sec:not(.hero) > .rows:last-child,.sec:not(.hero) > .steps:last-child,.sec:not(.hero) > .row:last-child{margin-bottom:-44px}
+.row{display:grid;grid-template-columns:104px minmax(0,1fr);gap:20px;align-items:center;padding:16px 0;border-top:1px solid #e3e1ea;text-decoration:none;color:#14211e}
+.row svg{display:block;width:104px;height:104px}
+.row .go{color:#2b6b5c;font-weight:600}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:26px}
+.cols h3{margin:0;font-size:18px;line-height:1.3;font-weight:700}
+.ln{margin-top:8px}
+.ln div{padding:10px 0;border-top:1px solid #e3e1ea;font-size:15px;line-height:1.4;color:#3d4152}
+.ln div b{color:#14211e;font-weight:600}
+.big{font-size:20px;line-height:1.5;color:#3d4152;margin-top:22px}
+.big b{color:#14211e}
+.help{display:grid;grid-template-columns:190px minmax(0,1fr);gap:22px;align-items:center;margin-top:4px}
+.help img{width:190px;height:220px;object-fit:cover;border-radius:20px;display:block}
+.help h2{font-size:30px}
+.help p{margin:10px 0 16px;font-size:16px;line-height:1.5;color:#3d4152}
+a.cta{display:inline-flex;align-items:center;min-height:50px;padding:0 22px;border-radius:999px;background:#14211e;color:#f6f4f0;font-weight:600;font-size:16px;text-decoration:none}
+a.cta:hover{background:#2b6b5c;color:#fff}
+.help .alt{display:block;margin-top:12px;font-size:14px;font-weight:600}
+.more{margin-top:28px;font-size:15px;line-height:1.7;color:#3d4152}
+.more a{font-weight:600}
+.crisis{margin-top:30px;padding-top:22px;border-top:1px solid #dedbe6;font-size:15px;line-height:1.6;color:#3d4152}
+.crisis b{color:#14211e}
+.foot{margin-top:26px;font-size:12px;line-height:1.6;color:#8e91a0;text-align:center}
+.foot a{color:#8e91a0}
+.fine{margin:10px 0 0;font-size:11px;line-height:1.55;text-align:left}
+@keyframes in{0%{opacity:.3;transform:translateY(8px)}6%{opacity:1;transform:translateY(0)}100%{opacity:1}}
+</style>
+</head>
+<body>
+<div class="wrap has-hero">
+<div style="margin: -36px -34px 30px; padding: 18px 34px 22px; background: #e9e6df; border-bottom: 1px solid #dedbe6">
+<div style="font-size: 11px; font-weight: 600; color: #8e91a0">Inbox options · Westfield picks the sender</div>
+<div style="margin-top: 12px; font-size: 14px; font-weight: 700; color: #2b6b5c">If the Counseling Center sends it</div>
+<div style="display: grid; grid-template-columns: 84px minmax(0, 1fr); gap: 6px 12px; margin-top: 8px; font-size: 14px; line-height: 1.4">
+<span style="color: #8e91a0; font-weight: 600">From</span><span style="color: #3d4152">Westfield State Counseling Center</span>
+<span style="color: #8e91a0; font-weight: 600">Subject 1</span><span style="color: #14211e; font-weight: 700; font-size: 16px">Your body carries stress, too</span>
+<span style="color: #8e91a0; font-weight: 600">Subject 2</span><span style="color: #14211e; font-weight: 700; font-size: 16px">A 60-second reset for stress</span>
+<span style="color: #8e91a0; font-weight: 600">Preview</span><span style="color: #62667a">A quick body check, six dials you control, and a 5-minute breathing trick.</span>
+</div>
+<div style="margin-top: 16px; padding-top: 14px; border-top: 1px solid #d6d2c8; font-size: 14px; font-weight: 700; color: #2b6b5c">If Clear30 sends it</div>
+<div style="display: grid; grid-template-columns: 84px minmax(0, 1fr); gap: 6px 12px; margin-top: 8px; font-size: 14px; line-height: 1.4">
+<span style="color: #8e91a0; font-weight: 600">From</span><span style="color: #3d4152">Clear30</span>
+<span style="color: #8e91a0; font-weight: 600">Subject 1</span><span style="color: #14211e; font-weight: 700; font-size: 16px">Your body is a temple</span>
+<span style="color: #8e91a0; font-weight: 600">Subject 2</span><span style="color: #14211e; font-weight: 700; font-size: 16px">Unclench your jaw (seriously)</span>
+<span style="color: #8e91a0; font-weight: 600">Preview</span><span style="color: #62667a">Simple ways your body can help turn stress down.</span>
+</div>
+</div>
+<div class="top"><b>Westfield State Counseling Center</b><span>Mind + body</span></div>
+<div class="sec hero">
+<span class="lab">Mind + body</span>
+<h1>Your body carries <em>stress, too.</em></h1>
+<p class="lead">Tight chest, stomach in knots, jaw clenched by noon. Your body is one of the fastest ways to turn stress down.</p>
+<svg class="g" viewBox="0 0 532 400" role="img" aria-label="A body outline with spots lighting up in turn: jaw, shoulders, stomach, hands. Unclench, drop, soften, open">
+<g fill="#4f8778"><ellipse cx="150" cy="58" rx="34" ry="40"></ellipse><rect x="137" y="88" width="26" height="26" rx="8"></rect><path d="M150 108 C 120 108, 92 112, 76 124 C 60 134, 56 150, 54 170 L 44 300 C 43 318, 50 330, 60 330 C 70 330, 74 318, 72 304 L 82 196 L 94 196 C 98 240, 102 280, 100 330 L 100 400 L 200 400 L 200 330 C 198 280, 202 240, 206 196 L 218 196 L 228 304 C 226 318, 230 330, 240 330 C 250 330, 257 318, 256 300 L 246 170 C 244 150, 240 134, 224 124 C 208 112, 180 108, 150 108 Z"></path></g>
+<g stroke="#4f8778" stroke-width="2"><line x1="164" y1="88" x2="312" y2="70"></line><line x1="222" y1="130" x2="312" y2="150"></line><line x1="164" y1="250" x2="312" y2="240"></line><line x1="256" y1="316" x2="312" y2="324"></line></g>
+<circle cx="150" cy="88" r="9" fill="#9fe0c9"><animate attributeName="r" values="9;20;9" dur="1.5s" begin="0s" repeatCount="indefinite"></animate><animate attributeName="opacity" values="1;0.35;1" dur="1.5s" begin="0s" repeatCount="indefinite"></animate></circle><circle cx="88" cy="130" r="9" fill="#9fe0c9"><animate attributeName="r" values="9;20;9" dur="1.5s" begin="0.4s" repeatCount="indefinite"></animate><animate attributeName="opacity" values="1;0.35;1" dur="1.5s" begin="0.4s" repeatCount="indefinite"></animate></circle><circle cx="212" cy="130" r="9" fill="#9fe0c9"><animate attributeName="r" values="9;20;9" dur="1.5s" begin="0.4s" repeatCount="indefinite"></animate><animate attributeName="opacity" values="1;0.35;1" dur="1.5s" begin="0.4s" repeatCount="indefinite"></animate></circle><circle cx="150" cy="250" r="9" fill="#9fe0c9"><animate attributeName="r" values="9;20;9" dur="1.5s" begin="0.8s" repeatCount="indefinite"></animate><animate attributeName="opacity" values="1;0.35;1" dur="1.5s" begin="0.8s" repeatCount="indefinite"></animate></circle><circle cx="58" cy="316" r="9" fill="#9fe0c9"><animate attributeName="r" values="9;20;9" dur="1.5s" begin="1.2s" repeatCount="indefinite"></animate><animate attributeName="opacity" values="1;0.35;1" dur="1.5s" begin="1.2s" repeatCount="indefinite"></animate></circle><circle cx="242" cy="316" r="9" fill="#9fe0c9"><animate attributeName="r" values="9;20;9" dur="1.5s" begin="1.2s" repeatCount="indefinite"></animate><animate attributeName="opacity" values="1;0.35;1" dur="1.5s" begin="1.2s" repeatCount="indefinite"></animate></circle>
+<g font-family="Lexend, sans-serif">
+<text x="322" y="66" font-size="19" font-weight="700" fill="#ffffff">Unclench your jaw</text><text x="322" y="88" font-size="14" fill="#d4ebe3">Tongue off the roof</text><text x="322" y="106" font-size="14" fill="#d4ebe3">of your mouth</text>
+<text x="322" y="146" font-size="19" font-weight="700" fill="#ffffff">Drop your shoulders</text><text x="322" y="168" font-size="14" fill="#d4ebe3">Away from your ears</text>
+<text x="322" y="236" font-size="19" font-weight="700" fill="#ffffff">Soften your stomach</text><text x="322" y="258" font-size="14" fill="#d4ebe3">Let it move when you breathe</text>
+<text x="322" y="320" font-size="19" font-weight="700" fill="#ffffff">Open your hands</text><text x="322" y="342" font-size="14" fill="#d4ebe3">Uncurl your fingers</text>
+</g>
+</svg>
+<p class="t">Which one was tightest? <b>That's your stress tell.</b> Next time you notice it, you'll catch stress early.</p>
+</div>
+
+<div class="sec">
+<span class="lab">Pick the one that's furthest off</span>
+<h2>Six dials you control.</h2>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 30px 18px; margin-top: 28px">
+<div><svg viewBox="0 0 160 96" style="display: block; width: 100%"><path d="M16 86 A64 64 0 0 1 144 86" fill="none" stroke="#e3e1ea" stroke-width="16" stroke-linecap="round"></path><path d="M16 86 A64 64 0 0 1 144 86" fill="none" stroke="#2b6b5c" stroke-width="16" stroke-linecap="round" pathLength="100" stroke-dasharray="100" stroke-dashoffset="30"></path><g transform="translate(80 86)"><line y2="-52" stroke="#14211e" stroke-width="5" stroke-linecap="round" transform="rotate(36)"></line><circle r="8" fill="#14211e"></circle></g></svg><b style="display: block; margin-top: 10px; font-size: 18px">Sleep</b><span style="display: block; font-size: 14px; line-height: 1.45; color: #4a4e60">7–9 hours a night.</span></div>
+<div><svg viewBox="0 0 160 96" style="display: block; width: 100%"><path d="M16 86 A64 64 0 0 1 144 86" fill="none" stroke="#e3e1ea" stroke-width="16" stroke-linecap="round"></path><path d="M16 86 A64 64 0 0 1 144 86" fill="none" stroke="#6a4ff0" stroke-width="16" stroke-linecap="round" pathLength="100" stroke-dasharray="100" stroke-dashoffset="55"></path><g transform="translate(80 86)"><line y2="-52" stroke="#14211e" stroke-width="5" stroke-linecap="round" transform="rotate(-9)"></line><circle r="8" fill="#14211e"></circle></g></svg><b style="display: block; margin-top: 10px; font-size: 18px">Caffeine</b><span style="display: block; font-size: 14px; line-height: 1.45; color: #4a4e60">Last cup by 2 p.m.</span></div>
+<div><svg viewBox="0 0 160 96" style="display: block; width: 100%"><path d="M16 86 A64 64 0 0 1 144 86" fill="none" stroke="#e3e1ea" stroke-width="16" stroke-linecap="round"></path><path d="M16 86 A64 64 0 0 1 144 86" fill="none" stroke="#2b6b5c" stroke-width="16" stroke-linecap="round" pathLength="100" stroke-dasharray="100" stroke-dashoffset="40"></path><g transform="translate(80 86)"><line y2="-52" stroke="#14211e" stroke-width="5" stroke-linecap="round" transform="rotate(18)"></line><circle r="8" fill="#14211e"></circle></g></svg><b style="display: block; margin-top: 10px; font-size: 18px">Fuel</b><span style="display: block; font-size: 14px; line-height: 1.45; color: #4a4e60">Eat a real breakfast.</span></div>
+<div><svg viewBox="0 0 160 96" style="display: block; width: 100%"><path d="M16 86 A64 64 0 0 1 144 86" fill="none" stroke="#e3e1ea" stroke-width="16" stroke-linecap="round"></path><path d="M16 86 A64 64 0 0 1 144 86" fill="none" stroke="#6a4ff0" stroke-width="16" stroke-linecap="round" pathLength="100" stroke-dasharray="100" stroke-dashoffset="25"></path><g transform="translate(80 86)"><line y2="-52" stroke="#14211e" stroke-width="5" stroke-linecap="round" transform="rotate(45)"></line><circle r="8" fill="#14211e"></circle></g></svg><b style="display: block; margin-top: 10px; font-size: 18px">Movement</b><span style="display: block; font-size: 14px; line-height: 1.45; color: #4a4e60">A 10-minute walk counts.</span></div>
+<div><svg viewBox="0 0 160 96" style="display: block; width: 100%"><path d="M16 86 A64 64 0 0 1 144 86" fill="none" stroke="#e3e1ea" stroke-width="16" stroke-linecap="round"></path><path d="M16 86 A64 64 0 0 1 144 86" fill="none" stroke="#2b6b5c" stroke-width="16" stroke-linecap="round" pathLength="100" stroke-dasharray="100" stroke-dashoffset="10"></path><g transform="translate(80 86)"><line y2="-52" stroke="#14211e" stroke-width="5" stroke-linecap="round" transform="rotate(72)"></line><circle r="8" fill="#14211e"></circle></g></svg><b style="display: block; margin-top: 10px; font-size: 18px">Breath</b><span style="display: block; font-size: 14px; line-height: 1.45; color: #4a4e60">Try the sigh below.</span></div>
+<div><svg viewBox="0 0 160 96" style="display: block; width: 100%"><path d="M16 86 A64 64 0 0 1 144 86" fill="none" stroke="#e3e1ea" stroke-width="16" stroke-linecap="round"></path><path d="M16 86 A64 64 0 0 1 144 86" fill="none" stroke="#6a4ff0" stroke-width="16" stroke-linecap="round" pathLength="100" stroke-dasharray="100" stroke-dashoffset="48"></path><g transform="translate(80 86)"><line y2="-52" stroke="#14211e" stroke-width="5" stroke-linecap="round" transform="rotate(4)"></line><circle r="8" fill="#14211e"></circle></g></svg><b style="display: block; margin-top: 10px; font-size: 18px">Light</b><span style="display: block; font-size: 14px; line-height: 1.45; color: #4a4e60">10 minutes outside before noon.</span></div>
+</div>
+<p class="t">Nudge two or three. That's enough.</p>
+<div class="rows">
+<a class="row" href="https://www.westfield.ma.edu/student-life/fitness-centers/ely-fitness-center">
+<svg viewBox="0 0 104 104" aria-hidden="true"><line x1="10" y1="96" x2="94" y2="96" stroke="#e3e1ea" stroke-width="3"></line><g><animateTransform attributeName="transform" type="translate" values="0 34;0 0;0 34" dur="2s" repeatCount="indefinite"></animateTransform><rect x="24" y="40" width="56" height="8" rx="4" fill="#14211e"></rect><rect x="14" y="26" width="14" height="36" rx="4" fill="#2b6b5c"></rect><rect x="76" y="26" width="14" height="36" rx="4" fill="#2b6b5c"></rect></g></svg>
+<div><b>Turning up the movement dial?</b><span>The gym in the Campus Center, with group fitness classes.</span><span class="go">Bring your Westfield ID →</span></div>
+</a>
+</div>
+</div>
+
+<div class="sec">
+<span class="lab">Try it now · 5 minutes</span>
+<h2>The <em>5-minute sigh.</em></h2>
+<svg class="g" viewBox="0 0 532 330" role="img" aria-label="A breathing circle: in through your nose, a short second sip in, then a long slow breath out through your mouth">
+<circle cx="266" cy="150" r="140" fill="none" stroke="#e3e1ea" stroke-width="2"></circle>
+<circle cx="266" cy="150" r="40" fill="#2b6b5c" opacity="0.9"><animate attributeName="r" values="40;108;108;136;136;40" keyTimes="0;0.25;0.28;0.38;0.41;1" dur="9s" repeatCount="indefinite"></animate></circle>
+<circle cx="266" cy="150" r="40" fill="none" stroke="#6a4ff0" stroke-width="4" opacity="0"><animate attributeName="r" values="108;136" keyTimes="0;1" dur="0.9s" begin="2.5s;sig.end+8.1s" id="sig"></animate><animate attributeName="opacity" values="1;0" dur="0.9s" begin="sig.begin"></animate></circle>
+<g font-family="Lexend, sans-serif" font-size="22" font-weight="700" fill="#fff" text-anchor="middle">
+<text x="266" y="158" opacity="0">In through your nose<animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.25;0.26;1" dur="9s" repeatCount="indefinite"></animate></text>
+<text x="266" y="158" opacity="0">+ a short second sip<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.26;0.27;0.4;0.41;1" dur="9s" repeatCount="indefinite"></animate></text>
+<text x="266" y="158" opacity="0">Out, slow and long<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.41;0.42;0.85;1" dur="9s" repeatCount="indefinite"></animate></text>
+</g>
+<g font-family="Lexend, sans-serif" font-size="14" fill="#62667a" text-anchor="middle"><text x="266" y="318">In · Sip · Ooouuut, through your mouth</text></g>
+</svg>
+<p class="t">Repeat for 5 minutes. In a month-long Stanford study, people who did this "cyclic sighing" daily saw bigger mood boosts than people who meditated. Small study. Free experiment.</p>
+<div class="rows">
+<a class="row" href="https://www.westfield.ma.edu/student-life/counseling-center/wellness-services">
+<svg viewBox="0 0 104 104" aria-hidden="true"><ellipse cx="52" cy="86" rx="36" ry="11" fill="#14211e"></ellipse><ellipse cx="52" cy="65" rx="27" ry="10" fill="#2b6b5c"></ellipse><g><animateTransform attributeName="transform" type="rotate" values="-5 52 50;5 52 50;-5 52 50" dur="3s" repeatCount="indefinite"></animateTransform><ellipse cx="52" cy="46" rx="19" ry="8" fill="#4f8778"></ellipse><ellipse cx="52" cy="30" rx="12" ry="7" fill="#9fe0c9"></ellipse></g></svg>
+<div><b>Massage therapy and stress coaching</b><span>From the Counseling Center. Coaching teaches breathing and relaxation, one-on-one.</span><span class="go">Wellness services →</span></div>
+</a>
+</div>
+</div>
+
+<div class="sec" style="border-bottom: 0">
+<div class="help">
+<svg viewBox="0 0 190 220" role="img" aria-label="A big dial being turned up, with three smaller dials for breath, sleep and fuel" style="display: block; width: 190px; height: 220px; border-radius: 20px">
+<rect width="190" height="220" rx="20" fill="#2b6b5c"></rect>
+<path d="M35 112 A60 60 0 0 1 155 112" fill="none" stroke="#f6f4f0" stroke-opacity="0.25" stroke-width="16" stroke-linecap="round"></path>
+<path d="M35 112 A60 60 0 0 1 155 112" fill="none" stroke="#9fe0c9" stroke-width="16" stroke-linecap="round" pathLength="100" stroke-dasharray="100" stroke-dashoffset="10"></path>
+<g transform="translate(95 112)"><line y2="-46" stroke="#fff" stroke-width="5" stroke-linecap="round" transform="rotate(72)"></line><circle r="9" fill="#fff"></circle></g>
+<g font-family="Lexend, sans-serif" font-size="10" font-weight="600" fill="#f6f4f0" text-anchor="middle">
+<g transform="translate(43 168)"><path d="M-17 12 A17 17 0 0 1 17 12" fill="none" stroke="#f6f4f0" stroke-opacity="0.35" stroke-width="5" stroke-linecap="round"></path><line y2="-13" stroke="#fff" stroke-width="3" stroke-linecap="round" transform="rotate(40)"></line><text y="34">Breath</text></g>
+<g transform="translate(95 168)"><path d="M-17 12 A17 17 0 0 1 17 12" fill="none" stroke="#f6f4f0" stroke-opacity="0.35" stroke-width="5" stroke-linecap="round"></path><line y2="-13" stroke="#fff" stroke-width="3" stroke-linecap="round" transform="rotate(30)"></line><text y="34">Sleep</text></g>
+<g transform="translate(147 168)"><path d="M-17 12 A17 17 0 0 1 17 12" fill="none" stroke="#f6f4f0" stroke-opacity="0.35" stroke-width="5" stroke-linecap="round"></path><line y2="-13" stroke="#fff" stroke-width="3" stroke-linecap="round" transform="rotate(45)"></line><text y="34">Fuel</text></g>
+</g>
+<text x="95" y="36" text-anchor="middle" font-family="Lexend, sans-serif" font-size="12" font-weight="600" fill="#f6f4f0">Tune up, together</text>
+</svg>
+<div>
+<h2>Get backup for the hard dials.</h2>
+<p>The Counseling Center can help you work on stress, sleep and the habits behind them. Reach out by phone or email.</p>
+<a class="cta" href="tel:4135725790">Call 413-572-5790</a>
+<a class="alt" href="mailto:counseling@westfield.ma.edu">Or email counseling@westfield.ma.edu →</a>
+</div>
+</div>
+<p class="more">Sleep, stomach or headaches? <a href="tel:4135725415">Health Services</a> (413-572-5415) has walk-ins 8:30–10 a.m. on weekdays.</p>
+<div class="crisis">Need someone right now? Call or text <b>988</b>, any time. After hours on campus, University Police: <b>413-572-5262</b>.</div>
+</div>
+<div class="foot">Westfield State Counseling Center · Scanlon Hall, 2nd floor · Mon–Fri, 9–5<br>Westfield State University · 577 Western Ave, Westfield, MA 01086<br><a href="https://www.westfield.ma.edu/student-life/counseling-center/wellness-services">Outreach &amp; Wellness</a> · <a href="https://www.instagram.com/reachoutwsu/">@reachoutwsu</a> · <a href="#unsubscribe">Unsubscribe</a>
+<p class="fine">Sources: Drake et al., "Caffeine effects on sleep taken 0, 3, or 6 hours before going to bed," Journal of Clinical Sleep Medicine (2013); Balban et al., "Brief structured respiration practices enhance mood and reduce physiological arousal," Cell Reports Medicine (2023). Counseling is free for full-time day students and confidential except in an immediate safety concern. Clicks, self-check scores and reach-out requests are never used for discipline.</p></div>
+</div>
+</body>
+</html>

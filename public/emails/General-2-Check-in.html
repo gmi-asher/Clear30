@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=600">
+<title>Check in on your people</title>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#2b6b5c}a:hover{color:#14211e}
+.wrap{width:600px;min-height:2600px;box-sizing:border-box;background:#f6f4f0;font-family:Lexend,system-ui,sans-serif;color:#14211e;padding:36px 34px 40px}
+.top{display:flex;justify-content:space-between;align-items:center;font-size:15px;color:#62667a;padding-bottom:22px;border-bottom:1px solid #dedbe6}
+.top b{font-weight:600;font-size:16px;color:#14211e}
+.sec{padding:44px 0;border-bottom:1px solid #dedbe6}
+.lab{display:block;font-size:21px;line-height:1.25;font-weight:700;letter-spacing:-.01em;color:#2b6b5c}
+.lab + h2{margin-top:10px}
+.has-hero .top{margin:-30px -34px 0;padding:22px 34px;background:#2b6b5c;color:#cfe9df;border-bottom:1px solid #3f7d6e}
+.has-hero .top b{color:#fff}
+.sec.hero{margin:0 -34px;padding:32px 34px 40px;background:#2b6b5c;border-bottom:0}
+.hero .lab{color:#9fe0c9}.hero h1,.hero h2{color:#fff}.hero h1 em,.hero h2 em{color:#9fe0c9}
+.hero .lead,.hero p.t{color:#dcefe8}.hero p.t b{color:#fff}.hero .src{color:#a9d3c6}.hero a{color:#9fe0c9}
+.hero .b.r{background:#9fe0c9;color:#14211e}
+.hero .row{border-top-color:#3f7d6e;color:#fff}.hero .row span{color:#dcefe8}
+h1{margin:14px 0 0;font-size:52px;line-height:1.02;font-weight:700;letter-spacing:-.015em}
+h1 em,h2 em{font-style:normal;color:#2b6b5c}
+h2{margin:8px 0 0;font-size:36px;line-height:1.08;font-weight:700;letter-spacing:-.015em}
+.lead{margin:18px 0 0;font-size:18px;line-height:1.55;color:#3d4152}
+p.t{margin:20px 0 0;font-size:17px;line-height:1.55;color:#3d4152}
+p.t b{color:#14211e}
+.src{display:block;margin-top:10px;font-size:12px;color:#8e91a0}
+svg.g{display:block;width:100%;height:auto;margin-top:26px}
+.photo{display:block;width:100%;height:300px;object-fit:cover;border-radius:24px;margin-top:26px}
+.chat{margin-top:26px;display:flex;flex-direction:column;gap:8px}
+.b{max-width:80%;padding:12px 16px;border-radius:20px;font-size:16px;line-height:1.4;opacity:1;animation:in 11s ease-out infinite}
+.b.l{align-self:flex-start;background:#fff;border:1px solid #e3e1ea;border-bottom-left-radius:6px}
+.b.r{align-self:flex-end;background:#2b6b5c;color:#fff;border-bottom-right-radius:6px}
+.steps{margin-top:28px;display:flex;flex-direction:column}
+.st{display:grid;grid-template-columns:56px minmax(0,1fr);gap:12px;padding:16px 0;border-top:1px solid #e3e1ea}
+.st .n{font-size:38px;line-height:1;font-weight:700;color:#2b6b5c}
+.st b,.row b{display:block;font-size:19px;line-height:1.25;font-weight:600}
+.st span,.row span{display:block;margin-top:3px;font-size:15px;line-height:1.5;color:#4a4e60}
+.rows{margin-top:24px}
+.sec:not(.hero) > .rows:last-child,.sec:not(.hero) > .steps:last-child,.sec:not(.hero) > .row:last-child{margin-bottom:-44px}
+.row{display:grid;grid-template-columns:104px minmax(0,1fr);gap:20px;align-items:center;padding:16px 0;border-top:1px solid #e3e1ea;text-decoration:none;color:#14211e}
+.row svg{display:block;width:104px;height:104px}
+.row .go{color:#2b6b5c;font-weight:600}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:26px}
+.cols h3{margin:0;font-size:18px;line-height:1.3;font-weight:700}
+.ln{margin-top:8px}
+.ln div{padding:10px 0;border-top:1px solid #e3e1ea;font-size:15px;line-height:1.4;color:#3d4152}
+.ln div b{color:#14211e;font-weight:600}
+.big{font-size:20px;line-height:1.5;color:#3d4152;margin-top:22px}
+.big b{color:#14211e}
+.help{display:grid;grid-template-columns:190px minmax(0,1fr);gap:22px;align-items:center;margin-top:4px}
+.help img{width:190px;height:220px;object-fit:cover;border-radius:20px;display:block}
+.help h2{font-size:30px}
+.help p{margin:10px 0 16px;font-size:16px;line-height:1.5;color:#3d4152}
+a.cta{display:inline-flex;align-items:center;min-height:50px;padding:0 22px;border-radius:999px;background:#14211e;color:#f6f4f0;font-weight:600;font-size:16px;text-decoration:none}
+a.cta:hover{background:#2b6b5c;color:#fff}
+.help .alt{display:block;margin-top:12px;font-size:14px;font-weight:600}
+.more{margin-top:28px;font-size:15px;line-height:1.7;color:#3d4152}
+.more a{font-weight:600}
+.crisis{margin-top:30px;padding-top:22px;border-top:1px solid #dedbe6;font-size:15px;line-height:1.6;color:#3d4152}
+.crisis b{color:#14211e}
+.foot{margin-top:26px;font-size:12px;line-height:1.6;color:#8e91a0;text-align:center}
+.foot a{color:#8e91a0}
+.fine{margin:10px 0 0;font-size:11px;line-height:1.55;text-align:left}
+@keyframes in{0%{opacity:.3;transform:translateY(8px)}6%{opacity:1;transform:translateY(0)}100%{opacity:1}}
+</style>
+</head>
+<body>
+<div class="wrap has-hero">
+<div style="margin: -36px -34px 30px; padding: 18px 34px 22px; background: #e9e6df; border-bottom: 1px solid #dedbe6">
+<div style="font-size: 11px; font-weight: 600; color: #8e91a0">Inbox options · Westfield picks the sender</div>
+<div style="margin-top: 12px; font-size: 14px; font-weight: 700; color: #2b6b5c">If the Counseling Center sends it</div>
+<div style="display: grid; grid-template-columns: 84px minmax(0, 1fr); gap: 6px 12px; margin-top: 8px; font-size: 14px; line-height: 1.4">
+<span style="color: #8e91a0; font-weight: 600">From</span><span style="color: #3d4152">Westfield State Counseling Center</span>
+<span style="color: #8e91a0; font-weight: 600">Subject 1</span><span style="color: #14211e; font-weight: 700; font-size: 16px">Check in on your people</span>
+<span style="color: #8e91a0; font-weight: 600">Subject 2</span><span style="color: #14211e; font-weight: 700; font-size: 16px">Know someone who's been quiet lately?</span>
+<span style="color: #8e91a0; font-weight: 600">Preview</span><span style="color: #62667a">You don't need the perfect words. Three ways to show up for a friend, and where to point them.</span>
+</div>
+<div style="margin-top: 16px; padding-top: 14px; border-top: 1px solid #d6d2c8; font-size: 14px; font-weight: 700; color: #2b6b5c">If Clear30 sends it</div>
+<div style="display: grid; grid-template-columns: 84px minmax(0, 1fr); gap: 6px 12px; margin-top: 8px; font-size: 14px; line-height: 1.4">
+<span style="color: #8e91a0; font-weight: 600">From</span><span style="color: #3d4152">Clear30</span>
+<span style="color: #8e91a0; font-weight: 600">Subject 1</span><span style="color: #14211e; font-weight: 700; font-size: 16px">When did you last check on your friends?</span>
+<span style="color: #8e91a0; font-weight: 600">Subject 2</span><span style="color: #14211e; font-weight: 700; font-size: 16px">What to say when a friend seems off</span>
+<span style="color: #8e91a0; font-weight: 600">Preview</span><span style="color: #62667a">You don't need perfect words. Here's how to show up.</span>
+</div>
+</div>
+<div class="top"><b>Westfield State Counseling Center</b><span>Look out for each other</span></div>
+<div class="sec hero">
+<span class="lab">Being a good friend</span>
+<h1>Check in on <em>your people.</em></h1>
+<p class="lead">Sometimes a friend goes quiet: skipping class, staying in, or just seeming off. You don't need the perfect words. Showing up is most of it.</p>
+<div class="chat" role="img" aria-label="A text conversation: checking in on a friend who has seemed down, and offering to get food">
+<div class="b r" style="animation-delay: 0s">hey, you've seemed kinda off lately. you good?</div>
+<div class="b l" style="animation-delay: 1.2s">honestly not really</div>
+<div class="b r" style="animation-delay: 2.4s">want to grab food and talk? or not talk, either works</div>
+<div class="b l" style="animation-delay: 3.8s">yeah. that'd be nice</div>
+</div>
+<p class="t">You don't have to fix it. <b>A simple, honest check-in opens the door.</b></p>
+</div>
+
+<div class="sec">
+<span class="lab">Three ways to show up</span>
+<h2>Notice. Listen. <em>Connect.</em></h2>
+<div class="rows">
+<div class="row">
+<svg viewBox="0 0 104 104" aria-hidden="true"><path d="M8 52 Q52 10 96 52 Q52 94 8 52 Z" fill="none" stroke="#14211e" stroke-width="5" stroke-linejoin="round"></path><circle cx="52" cy="52" r="15" fill="#2b6b5c"></circle><circle cx="52" cy="52" r="6" fill="#14211e"></circle><rect x="4" y="10" width="96" height="0" fill="#f6f4f0"><animate attributeName="height" values="0;0;84;0;0" keyTimes="0;0.8;0.86;0.92;1" dur="4s" repeatCount="indefinite"></animate></rect></svg>
+<div><b>Trust your gut.</b><span>If something seems different, it's okay to say so: "Hey, you've seemed down lately."</span></div>
+</div>
+<div class="row">
+<svg viewBox="0 0 104 104" aria-hidden="true"><path d="M30 70 C 12 50, 22 14, 52 14 C 78 14, 86 40, 72 56 C 64 66, 62 74, 56 84 C 50 94, 36 92, 34 82" fill="none" stroke="#14211e" stroke-width="6" stroke-linecap="round"></path><g fill="none" stroke="#2b6b5c" stroke-width="5" stroke-linecap="round"><path d="M86 30 A28 28 0 0 1 86 66"><animate attributeName="opacity" values="0;1;0" dur="1.6s" repeatCount="indefinite"></animate></path><path d="M96 20 A42 42 0 0 1 96 76"><animate attributeName="opacity" values="0;1;0" dur="1.6s" begin="0.4s" repeatCount="indefinite"></animate></path></g></svg>
+<div><b>Listen more than you advise.</b><span>Let them talk. You don't need answers, just your attention.</span></div>
+</div>
+<div class="row">
+<svg viewBox="0 0 104 104" aria-hidden="true"><g><animateTransform attributeName="transform" type="translate" values="-6 0;6 0;-6 0" dur="2.4s" repeatCount="indefinite"></animateTransform><circle cx="34" cy="30" r="12" fill="#2b6b5c"></circle><path d="M18 88 L22 50 Q34 42 46 50 L50 88 Z" fill="#2b6b5c"></path><circle cx="70" cy="30" r="12" fill="#14211e"></circle><path d="M54 88 L58 50 Q70 42 82 50 L86 88 Z" fill="#14211e"></path></g><line x1="8" y1="94" x2="96" y2="94" stroke="#c9c6d6" stroke-width="3" stroke-linecap="round"></line></svg>
+<div><b>Walk them over.</b><span>Offer to make the call with them, or head to Scanlon Hall together.</span></div>
+</div>
+</div>
+</div>
+
+<div class="sec">
+<span class="lab">Spot a green bandana?</span>
+<div class="row" style="border-top: 0; padding-top: 6px">
+<svg viewBox="0 0 104 104" aria-hidden="true"><g><animateTransform attributeName="transform" type="rotate" values="-6 52 30;6 52 30;-6 52 30" dur="2s" repeatCount="indefinite"></animateTransform><path d="M14 30 L90 30 L52 92 Z" fill="#2b6b5c"></path><path d="M14 30 L4 22 M90 30 L100 22" stroke="#2b6b5c" stroke-width="6" stroke-linecap="round"></path><g fill="#9fe0c9"><circle cx="40" cy="44" r="4"></circle><circle cx="64" cy="44" r="4"></circle><circle cx="52" cy="62" r="4"></circle></g></g></svg>
+<div><b>That student is safe to talk to.</b><span>A green bandana on a bag means a trained volunteer with the Bandana Project. They can listen and help a friend find support.</span></div>
+</div>
+</div>
+
+<div class="sec" style="border-bottom: 0">
+<div class="help">
+<img src="./assets/cb4b252a5950015e0194b6373ca462a6.jpg" alt="A student talking with a counselor in a counseling office">
+<div>
+<h2>For your friend, or for you.</h2>
+<p>Not sure how to help a friend? Reach out to the Counseling Center and talk it through.</p>
+<a class="cta" href="tel:4135725790">Call 413-572-5790</a>
+<a class="alt" href="mailto:counseling@westfield.ma.edu">Or email counseling@westfield.ma.edu →</a>
+</div>
+</div>
+<p class="more">Want to go deeper? The <a href="https://www.westfield.ma.edu/student-life/counseling-center/bandana-project">Bandana Project</a> trains students to be a safe person to talk to. Late night? <a href="https://www.talkcampus.com/sign-up">TalkCampus</a> is there 24/7.</p>
+<div class="crisis">If a friend talks about wanting to hurt themselves, don't wait. Call or text <b>988</b>, any time. If they're in immediate danger, call <b>911</b> and stay with them. On campus after hours, University Police: <b>413-572-5262</b>.</div>
+</div>
+<div class="foot">Westfield State Counseling Center · Scanlon Hall, 2nd floor · Mon–Fri, 9–5<br>Westfield State University · 577 Western Ave, Westfield, MA 01086<br><a href="https://www.westfield.ma.edu/student-life/counseling-center">Counseling Center</a> · <a href="https://www.instagram.com/reachoutwsu/">@reachoutwsu</a> · <a href="#unsubscribe">Unsubscribe</a>
+<p class="fine">The chat is a fictional example. Counseling is free for full-time day students and confidential except in an immediate safety concern. Clicks, self-check scores and reach-out requests are never used for discipline.</p></div>
+</div>
+</body>
+</html>

@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=600">
+<title>What to say when you reach out</title>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#c7c1ff}a:hover{color:#f5f1e6}
+.wrap{width:600px;min-height:3800px;box-sizing:border-box;padding:28px 18px 36px;background:#0f1533;font-family:Inter,system-ui,sans-serif;color:#f5f1e6;display:flex;flex-direction:column;gap:26px}
+.serif{font-family:'Instrument Serif',Georgia,serif;font-weight:400}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:0 6px}
+.brand{display:flex;align-items:center;gap:10px;font-size:13px;line-height:1.3;color:#aab0d4}
+.brand svg{width:28px;height:28px;color:#ffcba4}
+.brand b{display:block;font-size:14px;font-weight:600;color:#f5f1e6}
+.chip{border:1px solid #3a4580;color:#c7c1ff;border-radius:999px;padding:7px 14px;font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase}
+.hero{position:relative;overflow:hidden;border-radius:32px;background:#151c42;padding:56px 32px 36px;min-height:440px;box-sizing:border-box}
+.st{position:absolute;border-radius:50%;background:#f5f1e6}
+.moon{position:absolute;right:28px;top:26px;width:120px;height:120px}
+.hin{position:relative;display:flex;flex-direction:column;gap:18px;margin-top:70px}
+.eb{font-size:12px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:#ffcba4}
+.hl{margin:0;font-size:64px;line-height:.98;letter-spacing:-.01em;color:#f5f1e6}
+.hl em{color:#c7c1ff}
+.intro{margin:0;font-size:17px;line-height:1.65;color:#c3c8e6;max-width:470px}
+.ways{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.way{background:#19214a;border:1px solid #2f3970;border-radius:22px;padding:18px 16px;display:flex;flex-direction:column;gap:8px;text-decoration:none;color:#f5f1e6}
+.way:hover{border-color:#c7c1ff;color:#f5f1e6}
+.way svg{width:26px;height:26px;color:#ffcba4}
+.way b{font-size:16px;font-weight:600}
+.way span{font-size:13px;line-height:1.45;color:#aab0d4}
+.sec{margin:14px 6px 0;font-size:42px;line-height:1.05;color:#f5f1e6}
+.sec em{color:#ffcba4}
+.card{border-radius:28px;background:#19214a;border:1px solid #2f3970;overflow:hidden}
+.ch{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 22px;background:#222b5c;border-bottom:1px solid #2f3970}
+.ch span{display:flex;align-items:center;gap:10px;font-size:13px;font-weight:600;letter-spacing:.06em;color:#c7c1ff;text-transform:uppercase}
+.ch svg{width:18px;height:18px}
+.ch small{font-size:12px;color:#aab0d4}
+.cb{padding:22px 24px 24px;display:flex;flex-direction:column;gap:14px}
+.say{margin:0;font-size:30px;line-height:1.25;color:#f5f1e6}
+.say mark{background:transparent;color:#ffcba4;border-bottom:1.5px dashed #ffcba4}
+.note{display:flex;gap:10px;align-items:flex-start;font-size:14px;line-height:1.55;color:#c3c8e6}
+.note svg{width:18px;height:18px;flex:none;margin-top:2px;color:#c7c1ff}
+a.btn{align-self:flex-start;display:inline-flex;align-items:center;gap:10px;min-height:50px;padding:0 22px;border-radius:999px;background:#c7c1ff;color:#0f1533;font-weight:600;font-size:15px;text-decoration:none}
+a.btn:hover{background:#f5f1e6;color:#0f1533}
+a.btn svg{width:18px;height:18px}
+.mail{background:#0f1533;border:1px solid #2f3970;border-radius:18px;overflow:hidden}
+.mr{display:grid;grid-template-columns:70px minmax(0,1fr);gap:8px;padding:10px 16px;border-bottom:1px solid #2f3970;font-size:14px}
+.mr b{color:#aab0d4;font-weight:500}
+.mbody{padding:16px 16px 18px;font-size:15px;line-height:1.65;color:#f5f1e6}
+.mbody mark{background:transparent;color:#ffcba4;border-bottom:1.5px dashed #ffcba4}
+.loc{display:flex;flex-wrap:wrap;gap:8px}
+.loc span{background:#222b5c;border-radius:999px;padding:7px 13px;font-size:13px;font-weight:500;color:#e2e4f5}
+.today{border-radius:28px;background:#ffcba4;color:#1b1630;padding:26px 26px;display:flex;gap:18px;align-items:center}
+.today svg{width:46px;height:46px;flex:none}
+.today h3{margin:0 0 4px;font-size:30px;line-height:1.05;color:#1b1630}
+.today p{margin:0;font-size:15px;line-height:1.55;color:#3a2d33}
+.faq{display:flex;flex-direction:column;border-top:1px solid #2f3970}
+.q{padding:18px 6px;border-bottom:1px solid #2f3970;display:flex;flex-direction:column;gap:6px}
+.q h3{margin:0;font-size:24px;line-height:1.2;color:#f5f1e6}
+.q p{margin:0;font-size:15px;line-height:1.6;color:#c3c8e6}
+.breathe{border-radius:28px;background:#151c42;border:1px solid #2f3970;padding:26px 24px;display:grid;grid-template-columns:150px minmax(0,1fr);gap:20px;align-items:center}
+.breathe svg{width:150px;height:150px}
+.breathe .k{font-size:12px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:#ffcba4}
+.breathe h3{margin:6px 0 8px;font-size:30px;line-height:1.1;color:#f5f1e6}
+.breathe p{margin:0;font-size:15px;line-height:1.6;color:#c3c8e6}
+.coach{border-radius:28px;border:1.5px dashed #c7c1ff;padding:24px 24px;display:flex;flex-direction:column;gap:8px}
+.coach .k{font-size:12px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:#c7c1ff}
+.coach h3{margin:0;font-size:30px;line-height:1.1;color:#f5f1e6}
+.coach p{margin:0;font-size:15px;line-height:1.6;color:#c3c8e6}
+.night{border-radius:28px;background:#05081c;padding:24px 24px;display:flex;flex-direction:column;gap:14px}
+.night h3{margin:0;font-size:26px;color:#f5f1e6}
+.ng{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.nc{background:#151c42;border-radius:16px;padding:14px 14px;display:flex;flex-direction:column;gap:4px}
+.nc b{font-size:22px;font-weight:700;color:#ffcba4}
+.nc span{font-size:13px;line-height:1.45;color:#c3c8e6}
+.nc a{color:#c7c1ff}
+.sign{padding:4px 6px 0;display:flex;flex-direction:column;gap:8px}
+.sign p{margin:0;font-size:38px;line-height:1.1;color:#f5f1e6}
+.sign p em{color:#c7c1ff}
+.sign strong{font-size:14px;font-weight:600;color:#aab0d4}
+.foot{border-top:1px solid #2f3970;padding:18px 6px 0;text-align:center;font-size:12px;line-height:1.6;color:#8d93b8}
+.foot a{color:#aab0d4}
+.fine{margin:8px 0 0;font-size:11px;line-height:1.55;color:#8d93b8}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="top">
+<div class="brand"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><div><b>Westfield State University</b>Counseling Center</div></div>
+<span class="chip">Calm space</span>
+</div>
+<div class="hero">
+<span class="st" aria-hidden="true" style="width: 3px; height: 3px; left: 40px; top: 40px"></span>
+<span class="st" aria-hidden="true" style="width: 2px; height: 2px; left: 110px; top: 90px; opacity: .7"></span>
+<span class="st" aria-hidden="true" style="width: 4px; height: 4px; left: 190px; top: 30px"></span>
+<span class="st" aria-hidden="true" style="width: 2px; height: 2px; left: 260px; top: 120px; opacity: .6"></span>
+<span class="st" aria-hidden="true" style="width: 3px; height: 3px; left: 330px; top: 60px; opacity: .8"></span>
+<span class="st" aria-hidden="true" style="width: 2px; height: 2px; left: 80px; top: 150px; opacity: .5"></span>
+<span class="st" aria-hidden="true" style="width: 3px; height: 3px; left: 400px; top: 160px; opacity: .7"></span>
+<span class="st" aria-hidden="true" style="width: 2px; height: 2px; left: 520px; top: 190px; opacity: .6"></span>
+<svg class="moon" viewBox="0 0 120 120" fill="none" aria-hidden="true"><circle cx="60" cy="60" r="56" fill="#ffcba4" opacity=".12"/><circle cx="60" cy="60" r="40" fill="#ffcba4"/><circle cx="76" cy="50" r="34" fill="#151c42"/></svg>
+<div class="hin">
+<span class="eb">Reaching out</span>
+<h1 class="hl serif">The hardest part is the <em>first message.</em></h1>
+<p class="intro">If picking up the phone feels like a lot, you're in good company. So we wrote the words for you. Copy them, change them, or just read them off your screen.</p>
+</div>
+</div>
+<div class="ways">
+<a class="way" href="#call"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><b>Call</b><span>One sentence, read off the screen</span></a>
+<a class="way" href="#email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><b>Email</b><span>Already written. Tap and send.</span></a>
+<a class="way" href="#walk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><b>Walk in</b><span>Scanlon Hall, 2nd floor</span></a>
+</div>
+<h2 class="sec serif">Pick one. <em>Here's your script.</em></h2>
+<div class="card" id="call">
+<div class="ch"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>If you call</span><small>413-572-5790</small></div>
+<div class="cb">
+<p class="say serif">"Hi, I'm a student and I'd like to make a counseling appointment. My name is <mark>your name</mark>, and the best number for me is <mark>your number</mark>."</p>
+<div class="note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg><span>Get voicemail? That's normal. Say the same thing and someone will call you back.</span></div>
+<a class="btn" href="tel:4135725790"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>Call 413-572-5790</a>
+</div>
+</div>
+<div class="card" id="email">
+<div class="ch"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>If you email</span><small>For scheduling and questions</small></div>
+<div class="cb">
+<div class="mail">
+<div class="mr"><b>To</b><span>counseling@westfield.ma.edu</span></div>
+<div class="mr"><b>Subject</b><span>Counseling appointment</span></div>
+<div class="mbody">Hi, I'm a Westfield State student and I'd like to set up a counseling appointment. I'm usually free <mark>days and times</mark>.<br><br>Thanks,<br><mark>Your name</mark></div>
+</div>
+<a class="btn" href="mailto:counseling@westfield.ma.edu?subject=Counseling%20appointment&amp;body=Hi%2C%20I%27m%20a%20Westfield%20State%20student%20and%20I%27d%20like%20to%20set%20up%20a%20counseling%20appointment.%20I%27m%20usually%20free%20%5Bdays%20and%20times%5D.%0A%0AThanks%2C%0A%5BYour%20name%5D"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12 16-8-6 16-2-7z"/></svg>Open this email, already written</a>
+</div>
+</div>
+<div class="card" id="walk">
+<div class="ch"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>If you walk in</span><small>Main office</small></div>
+<div class="cb">
+<p class="say serif">"I'd like to make a counseling appointment."</p>
+<div class="note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>That's the whole sentence. The front desk takes it from there.</span></div>
+<div class="loc"><span>Scanlon Hall, 2nd floor</span><span>Mon–Fri, 9–5</span><span>Accessible offices</span></div>
+</div>
+</div>
+<div class="today">
+<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><circle cx="24" cy="24" r="10" fill="#1b1630"/><path d="M24 4v6M24 38v6M4 24h6M38 24h6M9.9 9.9l4.2 4.2M33.9 33.9l4.2 4.2M9.9 38.1l4.2-4.2M33.9 14.1l4.2-4.2" stroke="#1b1630" stroke-width="3" stroke-linecap="round"/></svg>
+<div><h3 class="serif">Need to talk today?</h3><p>Call early in the morning and ask for a same-day session. If today's are full, they'll help you book the next one.</p></div>
+</div>
+<h2 class="sec serif">Things people <em>worry about asking</em></h2>
+<div class="faq">
+<div class="q"><h3 class="serif">Will anyone find out?</h3><p>Sessions are confidential. Nothing is shared without your written permission, except if there's an immediate safety concern.</p></div>
+<div class="q"><h3 class="serif">What if I don't know what to say?</h3><p>You don't need a clear goal to start. "I'm not sure, things just feel like a lot" is a real, complete answer.</p></div>
+<div class="q"><h3 class="serif">What if I don't click with my counselor?</h3><p>You can ask to work with someone different, anytime. No explanation needed.</p></div>
+<div class="q"><h3 class="serif">Does it cost anything?</h3><p>No. Counseling is free for full-time day students.</p></div>
+</div>
+<div class="breathe">
+<svg viewBox="0 0 150 150" fill="none" aria-hidden="true"><circle cx="75" cy="75" r="72" stroke="#2f3970" stroke-width="2"/><circle cx="75" cy="75" r="54" fill="#c7c1ff" opacity=".12"/><circle cx="75" cy="75" r="36" fill="#c7c1ff" opacity=".28"/><circle cx="75" cy="75" r="18" fill="#c7c1ff"/></svg>
+<div><span class="k">Before you hit call</span><h3 class="serif">In for 4. Out for 6.</h3><p>Do it three times. A longer exhale tells your body it's safe to slow down, which makes the call feel smaller.</p></div>
+</div>
+<div class="coach">
+<span class="k">Not ready for counseling?</span>
+<h3 class="serif">Try stress coaching instead.</h3>
+<p>Four one-on-one sessions, about 30 minutes each, with a trained intern. You'll practice real tools for anxiety, like relaxation, mindfulness and rethinking stressful thoughts, with something to try each week. <a href="https://www.westfield.ma.edu/student-life/counseling-center/wellness-services">How it works →</a></p>
+</div>
+<div class="night">
+<h3 class="serif">After 5 p.m., or anytime</h3>
+<div class="ng">
+<div class="nc"><b>988</b><span>Call or text, 24/7</span></div>
+<div class="nc"><b>App</b><span><a href="https://www.talkcampus.com/sign-up">TalkCampus</a> clinical helpline, 24/7</span></div>
+<div class="nc"><b>Police</b><span>On campus after hours: 413-572-5262</span></div>
+</div>
+</div>
+<div class="sign">
+<p class="serif">Send the message. <em>We'll take it from there.</em></p>
+<strong>Westfield State Counseling Center</strong>
+</div>
+<div class="foot">Westfield State University · 577 Western Ave, Westfield, MA 01086<br><a href="https://www.westfield.ma.edu/student-life/counseling-center/counseling-services">How to book</a> · <a href="https://www.instagram.com/reachoutwsu/">@reachoutwsu</a> · <a href="#unsubscribe">Unsubscribe</a>
+<p class="fine">Counseling is free for full-time day students; graduate and continuing education students can get consultation and referrals.</p></div>
+</div>
+</body>
+</html>

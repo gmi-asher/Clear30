@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=600">
+<title>Series brief</title>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#2b6b5c}a:hover{color:#14211e}
+.wrap{width:600px;min-height:3750px;box-sizing:border-box;background:#f6f4f0;font-family:Lexend,system-ui,sans-serif;color:#14211e;padding:36px 34px 40px}
+.top{display:flex;justify-content:space-between;align-items:center;font-size:15px;color:#62667a;padding-bottom:22px;border-bottom:1px solid #dedbe6}
+.top b{font-weight:600;font-size:16px;color:#14211e}
+.sec{padding:44px 0;border-bottom:1px solid #dedbe6}
+.lab{display:block;font-size:21px;line-height:1.25;font-weight:700;letter-spacing:-.01em;color:#2b6b5c}
+.lab + h2{margin-top:10px}
+.has-hero .top{margin:-30px -34px 0;padding:22px 34px;background:#2b6b5c;color:#cfe9df;border-bottom:1px solid #3f7d6e}
+.has-hero .top b{color:#fff}
+.sec.hero{margin:0 -34px;padding:32px 34px 40px;background:#2b6b5c;border-bottom:0}
+.hero .lab{color:#9fe0c9}.hero h1,.hero h2{color:#fff}.hero h1 em,.hero h2 em{color:#9fe0c9}
+.hero .lead,.hero p.t{color:#dcefe8}.hero p.t b{color:#fff}.hero .src{color:#a9d3c6}.hero a{color:#9fe0c9}
+.hero .b.r{background:#9fe0c9;color:#14211e}
+.hero .row{border-top-color:#3f7d6e;color:#fff}.hero .row span{color:#dcefe8}
+h1{margin:14px 0 0;font-size:52px;line-height:1.02;font-weight:700;letter-spacing:-.015em}
+h1 em,h2 em{font-style:normal;color:#2b6b5c}
+h2{margin:8px 0 0;font-size:36px;line-height:1.08;font-weight:700;letter-spacing:-.015em}
+.lead{margin:18px 0 0;font-size:18px;line-height:1.55;color:#3d4152}
+p.t{margin:20px 0 0;font-size:17px;line-height:1.55;color:#3d4152}
+p.t b{color:#14211e}
+.src{display:block;margin-top:10px;font-size:12px;color:#8e91a0}
+svg.g{display:block;width:100%;height:auto;margin-top:26px}
+.photo{display:block;width:100%;height:300px;object-fit:cover;border-radius:24px;margin-top:26px}
+.chat{margin-top:26px;display:flex;flex-direction:column;gap:8px}
+.b{max-width:80%;padding:12px 16px;border-radius:20px;font-size:16px;line-height:1.4;opacity:1;animation:in 11s ease-out infinite}
+.b.l{align-self:flex-start;background:#fff;border:1px solid #e3e1ea;border-bottom-left-radius:6px}
+.b.r{align-self:flex-end;background:#2b6b5c;color:#fff;border-bottom-right-radius:6px}
+.steps{margin-top:28px;display:flex;flex-direction:column}
+.st{display:grid;grid-template-columns:56px minmax(0,1fr);gap:12px;padding:16px 0;border-top:1px solid #e3e1ea}
+.st .n{font-size:38px;line-height:1;font-weight:700;color:#2b6b5c}
+.st b,.row b{display:block;font-size:19px;line-height:1.25;font-weight:600}
+.st span,.row span{display:block;margin-top:3px;font-size:15px;line-height:1.5;color:#4a4e60}
+.rows{margin-top:24px}
+.sec:not(.hero) > .rows:last-child,.sec:not(.hero) > .steps:last-child,.sec:not(.hero) > .row:last-child{margin-bottom:-44px}
+.row{display:grid;grid-template-columns:104px minmax(0,1fr);gap:20px;align-items:center;padding:16px 0;border-top:1px solid #e3e1ea;text-decoration:none;color:#14211e}
+.row svg{display:block;width:104px;height:104px}
+.row .go{color:#2b6b5c;font-weight:600}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:26px}
+.cols h3{margin:0;font-size:18px;line-height:1.3;font-weight:700}
+.ln{margin-top:8px}
+.ln div{padding:10px 0;border-top:1px solid #e3e1ea;font-size:15px;line-height:1.4;color:#3d4152}
+.ln div b{color:#14211e;font-weight:600}
+.big{font-size:20px;line-height:1.5;color:#3d4152;margin-top:22px}
+.big b{color:#14211e}
+.help{display:grid;grid-template-columns:190px minmax(0,1fr);gap:22px;align-items:center;margin-top:4px}
+.help img{width:190px;height:220px;object-fit:cover;border-radius:20px;display:block}
+.help h2{font-size:30px}
+.help p{margin:10px 0 16px;font-size:16px;line-height:1.5;color:#3d4152}
+a.cta{display:inline-flex;align-items:center;min-height:50px;padding:0 22px;border-radius:999px;background:#14211e;color:#f6f4f0;font-weight:600;font-size:16px;text-decoration:none}
+a.cta:hover{background:#2b6b5c;color:#fff}
+.help .alt{display:block;margin-top:12px;font-size:14px;font-weight:600}
+.more{margin-top:28px;font-size:15px;line-height:1.7;color:#3d4152}
+.more a{font-weight:600}
+.crisis{margin-top:30px;padding-top:22px;border-top:1px solid #dedbe6;font-size:15px;line-height:1.6;color:#3d4152}
+.crisis b{color:#14211e}
+.foot{margin-top:26px;font-size:12px;line-height:1.6;color:#8e91a0;text-align:center}
+.foot a{color:#8e91a0}
+.fine{margin:10px 0 0;font-size:11px;line-height:1.55;text-align:left}
+@keyframes in{0%{opacity:.3;transform:translateY(8px)}6%{opacity:1;transform:translateY(0)}100%{opacity:1}}
+</style>
+<style>
+.goal{display:grid;grid-template-columns:44px minmax(0,1fr);gap:10px;padding:14px 0;border-top:1px solid #e3e1ea}
+.goal .n{font-size:28px;line-height:1;font-weight:700;color:#2b6b5c}
+.goal b{display:block;font-size:18px;line-height:1.3;font-weight:600}
+.goal span{display:block;margin-top:4px;font-size:15px;line-height:1.5;color:#4a4e60}
+.aud div{display:grid;grid-template-columns:200px minmax(0,1fr);gap:14px;padding:12px 0;border-top:1px solid #e3e1ea;font-size:15px;line-height:1.45;color:#3d4152}
+.aud b{color:#14211e;font-weight:600}
+</style>
+</head>
+<body>
+<div class="wrap has-hero">
+<div class="top"><b>Counseling email series</b><span>For Westfield State</span></div>
+<div class="sec hero">
+<span class="lab">Start here</span>
+<h1>15 emails. <em>You pick who sends them.</em></h1>
+<p class="lead">Each email teaches one true, useful thing, then points students to support Westfield already offers. Built by Clear30 for Westfield State students.</p>
+</div>
+
+<div class="sec">
+<span class="lab">What the series is for</span>
+<h2>Eight goals.</h2>
+<div class="steps">
+<div class="goal"><span class="n">1</span><div><b>Make sure high-risk students have a next step.</b><span>Every email gives every student one clear action: call, book, take the self-check or open the Clear30 app.</span><span>Students flagged as high-risk get a stronger sequence: a direct call to action, a reminder, then a personal check-in from staff if they still haven't acted.</span><span>Main measure: what share of high-risk students took a next step, and how fast.</span></div></div>
+<div class="goal"><span class="n">2</span><div><b>Give Westfield a way to reach students, with consent.</b><span>A one-tap “Have someone reach out to me” button sends that student's name and email to the Counseling Center.</span><span>Self-check results point to the right next step for the score.</span><span>Westfield only learns about a student when that student chooses to share.</span></div></div>
+<div class="goal"><span class="n">3</span><div><b>Connect students to resources that already exist.</b><span>The Counseling Center, same-day sessions, stress coaching, TalkCampus, the Clear30 app and campus programs.</span><span>These emails reach students who skip the university's own email.</span></div></div>
+<div class="goal"><span class="n">4</span><div><b>Amplify what's happening on campus.</b><span>Promote specific events and dates, like pet therapy days, workshops and the weeks before 4/20 or finals, to build awareness and turnout.</span></div></div>
+<div class="goal"><span class="n">5</span><div><b>Teach in a way that's quick, engaging and accurate.</b><span>Animated graphics and short copy.</span><span>Every claim has a credible source. No made-up scenes or unsupported lines.</span><span>A professional, credible tone, especially in subject lines.</span></div></div>
+<div class="goal"><span class="n">6</span><div><b>Show Westfield the value in numbers.</b><span>Open rates compared with Westfield's own emails, which topics get opened, which resources get clicked, self-check starts, click-to-call taps and event-day turnout.</span><span>Later: one-question surveys.</span><span>Totals only, never names.</span></div></div>
+<div class="goal"><span class="n">7</span><div><b>Protect students' privacy and trust.</b><span>Clicks, scores and reach-out requests are never used for discipline, and every email says so.</span><span>Everyone in a group gets the same email, so no one is singled out.</span><span>Neutral subject lines, a privacy notice in the footer, and 988 in every email.</span><span>Minimum data, under a written data agreement reviewed by Westfield's counsel. Someone monitors replies.</span></div></div>
+<div class="goal"><span class="n">8</span><div><b>Respect Westfield's brand, and leave the sender flexible.</b><span>Westfield picks: from the Counseling Center, co-branded with Clear30, or under a neutral name.</span><span>For high-risk outreach, the Counseling Center or a co-brand builds the most trust.</span></div></div>
+</div>
+</div>
+
+<div class="sec">
+<span class="lab">Who sends it</span>
+<h2>Three ways to send it.</h2>
+<div class="aud" style="margin-top: 22px">
+<div><b>Counseling Center</b><span>From: Westfield State Counseling Center. Clear, direct subject lines. Best for high-risk outreach.</span></div>
+<div><b>Co-branded</b><span>From: Westfield State Counseling Center and Clear30. Same trust, with Clear30 named as the partner.</span></div>
+<div><b>Neutral name</b><span>From: Clear30, or a name Westfield picks. More casual subject lines.</span></div>
+</div>
+<p class="t">The gray box at the top of each email shows subject lines for the Counseling Center and Clear30 versions. The body, resources and phone numbers stay the same.</p>
+</div>
+
+<div class="sec">
+<span class="lab">Who each email is for</span>
+<h2>Five audiences.</h2>
+<div class="aud" style="margin-top: 22px">
+<div><b>Cannabis · 5</b><span>Students who use weed or vapes. T-break, habit check, weed and mood, New Year's, 4/20.</span></div>
+<div><b>Anxiety · 2</b><span>Finals tools, and stress in the body.</span></div>
+<div><b>Depression · 2</b><span>Winter light, and going home for break.</span></div>
+<div><b>Anxiety + depression · 2</b><span>Campus support net, and when to try counseling.</span></div>
+<div><b>All students · 4</b><span>Finals habits, checking on friends, winter break, free campus services.</span></div>
+</div>
+</div>
+
+<div class="sec" style="border-bottom: 0">
+<span class="lab">Decisions for Westfield</span>
+<h2>Five things to settle.</h2>
+<div class="steps">
+<div class="goal"><span class="n">1</span><div><b>Sender.</b><span>Counseling Center, co-branded or a neutral name, per email or for the whole series.</span></div></div>
+<div class="goal"><span class="n">2</span><div><b>High-risk follow-up.</b><span>How students are flagged, and who on staff makes the personal check-in.</span></div></div>
+<div class="goal"><span class="n">3</span><div><b>Reach-out button and data.</b><span>The data agreement, reviewed by counsel, and who monitors replies.</span></div></div>
+<div class="goal"><span class="n">4</span><div><b>Campus events.</b><span>Which events to feature, and who keeps dates current.</span></div></div>
+<div class="goal"><span class="n">5</span><div><b>Review.</b><span>Brand and legal sign-off, including the privacy line, before anything goes out.</span></div></div>
+</div>
+</div>
+</div>
+</body>
+</html>
